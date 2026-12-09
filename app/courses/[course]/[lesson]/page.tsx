@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 import { DocsSidebar, MobileCourseNav } from '@/components/docs/CourseNav'
 import { LessonContent } from '@/components/docs/LessonContent'
 import { Pager } from '@/components/docs/Pager'
+import { MarkComplete } from '@/components/learn/MarkComplete'
 import { TableOfContents } from '@/components/docs/TableOfContents'
 import { allLessons, getLesson } from '@/lib/curriculum'
 import { pathClasses } from '@/lib/path-colors'
@@ -76,6 +77,8 @@ export default async function LessonPage({ params }: Props) {
           <div className="mt-10">
             <LessonContent blocks={lesson.blocks} color={course.color} />
           </div>
+
+          <MarkComplete id={`${course.slug}/${lesson.slug}`} />
 
           <Pager previous={previous} next={next} />
         </div>

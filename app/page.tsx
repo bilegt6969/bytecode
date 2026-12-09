@@ -3,8 +3,10 @@ import { CssDemo } from '@/components/home/CssDemo'
 import { CurriculumTabs, type TabCourse } from '@/components/home/CurriculumTabs'
 import { Faq } from '@/components/home/Faq'
 import { Hero } from '@/components/home/Hero'
+import { Impact } from '@/components/home/Impact'
 import { JsDemo } from '@/components/home/JsDemo'
 import { LessonMap } from '@/components/home/LessonMap'
+import { Roadmap } from '@/components/home/Roadmap'
 import { SectionHeading } from '@/components/home/SectionHeading'
 import { courses, getCourse, lessonHref, stats } from '@/lib/curriculum'
 import { formatMinutes } from '@/lib/format'
@@ -26,6 +28,19 @@ export default function HomePage() {
   return (
     <>
       <Hero lessonCount={stats.lessons} firstLessonHref={lessonHref(first)} />
+
+      <section id="impact" aria-labelledby="impact-title" className="scroll-mt-20 px-4 pt-16 sm:px-6 sm:pt-24">
+        <SectionHeading
+          id="impact-title"
+          size="title"
+          title="2023 оноос хойш."
+          quiet="Бидний хийсэн ажил."
+          lead="Bytecode-ийг залуучууд үүсгэн байгуулсан. Вэбсайтаас эхэлж, анги танхим, улсын сургууль хүртэл хүрсэн."
+        />
+        <div className="mt-12">
+          <Impact lessonCount={stats.lessons} courseNames={courses.filter((c) => c.lessons.length).map((c) => c.name)} />
+        </div>
+      </section>
 
       <section aria-labelledby="step-html" className="px-4 pt-24 sm:px-6 sm:pt-36">
         <SectionHeading
@@ -76,6 +91,19 @@ export default function HomePage() {
         />
         <div className="mt-12">
           <CurriculumTabs courses={tabCourses} />
+        </div>
+      </section>
+
+      <section id="ultra" aria-labelledby="ultra-title" className="scroll-mt-20 px-4 pt-28 sm:px-6 sm:pt-40">
+        <SectionHeading
+          id="ultra-title"
+          size="title"
+          title="Bytecode Ultra."
+          quiet="Дараагийн шат."
+          lead="Хичээлийн цуглуулгаас бүрэн сургалтын орчин руу. Ихэнх нь төлөвлөгөө тул хийгдсэн, хийгдэж буй ажлыг тусад нь тэмдэглэв."
+        />
+        <div className="mt-12">
+          <Roadmap />
         </div>
       </section>
 

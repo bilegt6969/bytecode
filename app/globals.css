@@ -90,3 +90,14 @@
     transform: none;
   }
 }
+
+/* Blog post body */
+.prose-post > * + * { margin-top: 1.25rem; }
+.prose-post p, .prose-post li { font-size: 1.0625rem; line-height: 1.75; color: #9A9CA8; }
+.prose-post h2 { margin-top: 2.75rem; font-size: clamp(1.375rem, 2.2vw, 1.625rem); line-height: 1.25; letter-spacing: -0.02em; font-weight: 600; color: #F5F5F7; }
+.prose-post ul { list-style: disc; padding-left: 1.25rem; }
+.prose-post li + li { margin-top: 0.5rem; }
+.prose-post a { color: #F5F5F7; text-decoration: underline; text-decoration-color: #2C2C33; text-underline-offset: 4px; }
+.prose-post a:hover { text-decoration-color: #F5F5F7; }
+.prose-post i { color: #F5F5F7; font-style: italic; }
+.prose-post .refs li { font-size: 0.875rem; line-height: 1.6; }

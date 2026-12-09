@@ -25,14 +25,22 @@ export function SiteFooter() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/progress" className="transition-colors duration-200 hover:text-fg">Миний ахиц</Link>
+            </li>
           </ul>
         </nav>
 
         <nav aria-label="Bytecode">
           <h2 className="text-small font-medium text-fg">Bytecode</h2>
           <ul className="mt-4 space-y-2.5 text-small">
+            <li><Link href="/schools" className="transition-colors duration-200 hover:text-fg">Сургуулиуд</Link></li>
+            <li><Link href="/impact" className="transition-colors duration-200 hover:text-fg">Нөлөө</Link></li>
+            <li><Link href="/blog" className="transition-colors duration-200 hover:text-fg">Блог</Link></li>
             <li><Link href="/about-us" className="transition-colors duration-200 hover:text-fg">Бидний тухай</Link></li>
             <li><Link href="/contact-us" className="transition-colors duration-200 hover:text-fg">Холбоо барих</Link></li>
+            <li><Link href="/en" className="transition-colors duration-200 hover:text-fg">English</Link></li>
+            <li><Link href="/privacy" className="transition-colors duration-200 hover:text-fg">Нууцлал</Link></li>
           </ul>
         </nav>
 
@@ -49,7 +57,7 @@ export function SiteFooter() {
       </div>
       <div className="mx-auto max-w-page px-4 sm:px-6">
         <div className="flex flex-col justify-between gap-1 border-t border-hairline py-6 text-[0.8125rem] text-faint sm:flex-row">
-          <p>© 2023–{year} Bytecode</p>
+          <p>© 2023–{year} Bytecode™. Хичээлийн агуулгын бүх эрх хуулиар хамгаалагдсан.</p>
           <p>Монголдоо хайртайгаар бүтээв.</p>
         </div>
       </div>

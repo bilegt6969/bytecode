@@ -7,8 +7,10 @@ import { Logo } from '@/components/brand/Logo'
 
 const links = [
   { href: '/courses', label: 'Хичээлүүд' },
+  { href: '/schools', label: 'Сургуулиуд' },
+  { href: '/impact', label: 'Нөлөө' },
+  { href: '/blog', label: 'Блог' },
   { href: '/about-us', label: 'Бидний тухай' },
-  { href: '/contact-us', label: 'Холбоо барих' },
 ]
 
 const START = '/courses/html/html-introduction'
@@ -41,7 +43,7 @@ export function SiteHeader() {
       <div className="mx-auto flex h-full max-w-page items-center justify-between px-4 sm:px-6">
         <Logo />
 
-        <nav aria-label="Үндсэн цэс" className="hidden items-center gap-1 md:flex">
+        <nav aria-label="Үндсэн цэс" className="hidden items-center gap-1 lg:flex">
           {links.map((link) => (
             <Link
               key={link.href}
@@ -54,7 +56,10 @@ export function SiteHeader() {
               {link.label}
             </Link>
           ))}
-          <Link href={START} className="press ml-3 inline-flex h-9 items-center rounded-full bg-fg px-4 text-small font-medium text-canvas hover:bg-white">
+          <Link href="/en" lang="en" className="rounded-full px-3 py-2 text-small font-medium text-muted transition-colors duration-200 hover:text-fg">
+            EN
+          </Link>
+          <Link href={START} className="press ml-2 inline-flex h-9 items-center rounded-full bg-fg px-4 text-small font-medium text-canvas hover:bg-white">
             Суралцаж эхлэх
           </Link>
         </nav>
@@ -62,7 +67,7 @@ export function SiteHeader() {
         <button
           ref={buttonRef}
           type="button"
-          className="press -mr-2 inline-flex h-11 w-11 items-center justify-center rounded-full md:hidden"
+          className="press -mr-2 inline-flex h-11 w-11 items-center justify-center rounded-full lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           onClick={() => setOpen((v) => !v)}
@@ -79,7 +84,7 @@ export function SiteHeader() {
       </div>
 
       {open && (
-        <div id="mobile-menu" className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto bg-canvas px-4 pb-10 pt-4 md:hidden">
+        <div id="mobile-menu" className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto bg-canvas px-4 pb-10 pt-4 lg:hidden">
           <nav aria-label="Гар утасны цэс" className="flex flex-col">
             {links.map((link) => (
               <Link
@@ -92,6 +97,12 @@ export function SiteHeader() {
                 {link.label}
               </Link>
             ))}
+            <Link href="/contact-us" onClick={() => setOpen(false)} className="border-b border-hairline py-4 text-h2">
+              Холбоо барих
+            </Link>
+            <Link href="/en" lang="en" onClick={() => setOpen(false)} className="border-b border-hairline py-4 text-h2">
+              English
+            </Link>
             <Link href={START} onClick={() => setOpen(false)} className="btn-primary mt-8 h-12">
               Суралцаж эхлэх
             </Link>
