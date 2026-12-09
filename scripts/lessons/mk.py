@@ -7,6 +7,7 @@ stored, so a lesson can never show output its code does not produce.
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -51,7 +52,7 @@ def T(head, rows):
     return {"type": "table", "head": [inl(h) for h in head], "rows": [[inl(c) for c in r] for r in rows]}
 
 
-RUNNABLE = ("python", "cpp")
+RUNNABLE = ("python", "cpp", "csharp")
 
 
 class _Result:
@@ -74,9 +75,44 @@ def _run_cpp(code, stdin=None):
         return _Result(r.returncode, r.stdout, r.stderr)
 
 
+def _dotnet():
+    exe = shutil.which("dotnet") or os.path.expanduser("~/.dotnet/dotnet")
+    if not os.path.exists(exe):
+        raise SystemExit("C# lessons need the .NET 10 SDK (dotnet) to run their examples")
+    return exe
+
+
+def _run_csharp(code, stdin=None):
+    """Build a .NET 10 file-based app and run it. A compile error comes back as returncode 1 and
+    stderr holding only 'error CS....: message'; an uncaught exception keeps its
+    'Unhandled exception. ...' line. Invariant culture keeps number formatting the same everywhere."""
+    env = {**os.environ, "DOTNET_CLI_TELEMETRY_OPTOUT": "1", "DOTNET_NOLOGO": "1",
+           "DOTNET_SYSTEM_GLOBALIZATION_INVARIANT": "1"}
+    with tempfile.TemporaryDirectory() as d:
+        src, out = os.path.join(d, "Program.cs"), os.path.join(d, "out")
+        with open(src, "w", encoding="utf-8") as f:
+            f.write(code)
+        b = subprocess.run([_dotnet(), "build", src, "-o", out, "-v", "q", "-nologo", "-clp:NoSummary"],
+                           capture_output=True, text=True, timeout=180, env=env)
+        if b.returncode != 0:
+            text = b.stdout + b.stderr
+            m = re.search(r"error (CS\d+: [^\[\n]*)", text)
+            return _Result(1, "", ("error " + m.group(1).strip()) if m else text.strip())
+        dll = os.path.join(out, "Program.dll")
+        r = subprocess.run([_dotnet(), dll], input=stdin or "", capture_output=True, text=True, timeout=20, env=env)
+        err = r.stderr
+        if r.returncode != 0:
+            first = next((l for l in err.splitlines() if l.startswith("Unhandled exception.")), None)
+            if first:
+                err = first
+        return _Result(r.returncode, r.stdout, err)
+
+
 def _run(code, stdin=None, language="python"):
     if language == "cpp":
         return _run_cpp(code, stdin)
+    if language == "csharp":
+        return _run_csharp(code, stdin)
     return subprocess.run([sys.executable, "-c", code], input=stdin or "", capture_output=True, text=True, timeout=10)
 
 
@@ -89,7 +125,8 @@ def C(code, language="python", stdin=None, run=True, output=None, error=False):
     run=False: show the code without running it (shell commands, infinite loops).
     """
     block = {"type": "code", "language": language, "code": code}
-    reads_input = ("cin" in code or "getline" in code) if language == "cpp" else "input(" in code
+    reads_input = {"cpp": "cin" in code or "getline" in code,
+                   "csharp": "Console.Read" in code}.get(language, "input(" in code)
     if language in RUNNABLE and run and not error and reads_input and stdin is None:
         raise SystemExit(f"this example reads input: give stdin= and the transcript as output=\n{code}")
     if language in RUNNABLE and run and stdin is not None:
@@ -112,7 +149,7 @@ def C(code, language="python", stdin=None, run=True, output=None, error=False):
         if error:
             if r.returncode == 0:
                 raise SystemExit(f"expected an error, got none:\n{code}")
-            output = r.stderr.strip().splitlines()[-1]
+            output = r.stderr.strip().splitlines()[-1] if language != "csharp" else r.stderr.strip().splitlines()[0]
         else:
             if r.returncode != 0:
                 raise SystemExit(f"code failed:\n{code}\n{r.stderr}")

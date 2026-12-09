@@ -1,6 +1,6 @@
 """Build content/curriculum/<course>.lessons.json from the lesson sources in <course>/.
 
-Usage: python3 scripts/lessons/build.py python|cpp
+Usage: python3 scripts/lessons/build.py python|cpp|csharp
 Every Python and C++ example is executed (C++ with clang++ -std=c++17); the build stops if
 one fails or its output is wrong.
 """

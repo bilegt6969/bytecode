@@ -1,0 +1,23 @@
+CONTEXT:
+- You are writing C# lessons in Mongolian (Khalkha Cyrillic) for secondary-school students (13-18). Many want to make games with Unity later.
+- Files are Python modules that use the helper ../mk.py: H (heading, PLAIN TEXT ONLY, never backticks), P (paragraph), N (note), L (list), T (table), C (code block), lesson(). Inline markup `code` and **bold** works in P, N, L and T.
+- Every C# example: C(r'''...program...''', language="csharp"). Programs use TOP-LEVEL STATEMENTS (.NET 10): no namespace, no class Program, no Main; `using System;` is not needed. Methods in lesson 9+ are local functions written after the statements that call them; classes (lesson 11+) go AFTER all top-level statements. The helper BUILDS and RUNS each block when the lesson is built and stores the real output, so never write output by hand. Use error=True for a deliberate compile error (the lesson shows "error CS....: message") or an uncaught exception (shows "Unhandled exception. ..."). Programs that read input (Console.ReadLine) need stdin="..." AND output="..." with the full terminal transcript including what the learner typed, each answer on its own line (read ../mk.py C()). Shell commands use language="bash", run=False.
+- Read ../mk.py and l01_introduction.py (the model lesson by the senior developer) first. Match its structure, tone and length (25-35 blocks). Only use concepts taught in earlier lessons plus the new topic. The course outline (slug in brackets):
+  1 Оршил [csharp-introduction] (done) | 2 Хувьсагч ба өгөгдлийн төрөл [csharp-variables] (int, double, string, bool, char, var, const, string interpolation $"...") | 3 Оролт ба төрөл хөрвүүлэх [csharp-input] (Console.ReadLine, int.Parse, double.Parse, int.TryParse) | 4 Оператор [csharp-operators] | 5 Нөхцөл [csharp-conditions] (if/else, switch, ternary) | 6 Давталт [csharp-loops] (while, for, do-while, break/continue) | 7 Массив [csharp-arrays] (incl. foreach, Length) | 8 Тэмдэгт мөр [csharp-strings] | 9 Метод [csharp-methods] (local functions, parameters, return, overloading not needed) | 10 List ба Dictionary [csharp-collections] | 11 Класс ба объект [csharp-classes] (fields/properties, constructor, methods; mention Unity uses classes) | 12 Алдаа барих ба жижиг төсөл [csharp-project] (try/catch with int.Parse, then a small grade-book program that reads input)
+- lesson(slug, title, term, navTitle, blocks): title Mongolian (e.g. "Хувьсагч ба өгөгдлийн төрөл"), term the English name ("Variables and Data Types"), navTitle short English ("C# Variables").
+
+C# TRAPS TO HANDLE CORRECTLY:
+- Integer division: 7 / 2 is 3; show 7.0 / 2.
+- double prints like 3.5 and 0.1 + 0.2 prints 0.30000000000000004; avoid such sums unless you explain them. Use :F2 formatting when showing money/averages.
+- C# strings are UTF-16, so "Сайн".Length is 4 and indexing Mongolian letters works (contrast with C++ is fine to mention once in the strings lesson).
+- Output must be deterministic: no Random, no DateTime.Now, no Dictionary order dependence beyond insertion order of a fresh Dictionary (avoid removing then adding).
+- int.Parse on bad input throws FormatException: show that with error=True (no stdin needed: parse a literal like int.Parse("abc")).
+- Never use features newer than C# 14 / .NET 10 or older styles (no class Program/static void Main).
+
+STYLE:
+- Mongolian like a good Mongolian teacher wrote it: real verbs (not noun + хийх/хийгдэх), no plural after quantifiers, no strings of sentences starting with Мөн / Иймд, no chatbot phrases, no "текстэн", no calques like "орон нутгийн" for local. Dative of хаалт is "хаалтад". Keep English only for code, keywords and error messages.
+- Variable names English in camelCase, the C# convention (n, sum, totalScore); class, method and property names PascalCase. Printed text may be Mongolian.
+- End each lesson with H("Дүгнэлт") and a 3-item L([...]).
+- Each file defines a module-level LESSON. Do not modify existing files. Create only the files listed. No shell, no network.
+
+PYTHON STRING ESCAPING (important): write every C# block as a Python RAW triple-quoted string r'''...''' so \n and \" stay exactly as in C#.
