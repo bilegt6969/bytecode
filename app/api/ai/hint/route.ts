@@ -1,12 +1,11 @@
 import { OpenAI } from 'openai'
 import { NextResponse } from 'next/server'
 
-const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY,
-})
-
 export async function POST(request: Request) {
   try {
+    const openai = new OpenAI({
+      apiKey: process.env.OPENAI_API_KEY,
+    })
     const { code, error, testCase } = await request.json()
 
     const systemPrompt = `You are a Socratic coding mentor. Your role is to help students debug their code WITHOUT giving direct answers or fixed code snippets.
