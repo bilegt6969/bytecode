@@ -1,0 +1,4355 @@
+[
+  {
+    "slug": "js-introduction",
+    "title": "JS Танилцуулга",
+    "term": "Introduction",
+    "navTitle": "JS Танилцуулга",
+    "legacyPath": "/cources/javascript/js-introduction",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "JavaScript нь HTML элементийн агуулгыг өөрчлөх боломжтой"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-н HTML элементэд хандах олон аргуудын нэг нь "
+          },
+          {
+            "type": "code",
+            "text": "getElementById()"
+          },
+          {
+            "type": "text",
+            "text": "юм.Доорх жишээ нь (id=\"test\") утгатай элементийг олж "
+          },
+          {
+            "type": "code",
+            "text": "(inner.HTML)"
+          },
+          {
+            "type": "text",
+            "text": "функцийн тусламжтай элементийн контентийг \"Сайн уу JavaScript\" болгож үзье."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/quirky-ellis-lmpx5f?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "document.getElementById(\"test\").innerHTML = \"Сайн уу? JavaScript!\";"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript нь давхар \" \" болон дан ' ' хашилтийг зөвшөөрнө."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/pedantic-napier-6j5z8s?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "document.getElementById('test' ).innerHTML = ' Сайн уу' JavaScript!'"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript нь HTML атрибутын утгыг өөрчлөх боломжтой"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ жишээгээр JavaScript нь "
+          },
+          {
+            "type": "code",
+            "text": "<img>"
+          },
+          {
+            "type": "text",
+            "text": " tag-н "
+          },
+          {
+            "type": "code",
+            "text": "<src>"
+          },
+          {
+            "type": "text",
+            "text": " атрибутын утгыг өөрчилж үзье."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<img>"
+          },
+          {
+            "type": "code",
+            "text": "<src>"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Үр дүнг харах"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript нь HTML-н хэв маягийг өөрчлөх боломжтой"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элементийн хэв маягийг өөрчлөх нь HTML-н шинж чанарыг өөрчлөхтэй утга нэг юм."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sad-pond-zdhvsv?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "document.getElementById(' test' ).style.fontSize=' 40px' ;"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript нь HTML элементийг нууж чадна"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элементийг нуухын тулд бид style-н "
+          },
+          {
+            "type": "code",
+            "text": "display"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарын утгыг өөрчилнө."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/broken-frost-h7dx3z?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "document.getElementById(' test' ).style.display=' none' ;"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Буурах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "-- оператор нь тоог бууруулж буцаах болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "--"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/condescending-feynman-cvz9mr?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "var x = 15; x--; var z = x;"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "js-where",
+    "title": "JS Хаана байрлах вэ",
+    "navTitle": "JS Хаана байрлах вэ",
+    "legacyPath": "/cources/javascript/js-where",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "<script> tag"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д JavaScript кодыг "
+          },
+          {
+            "type": "code",
+            "text": "<script>"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": "</script>"
+          },
+          {
+            "type": "text",
+            "text": "-н хооронд бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/flamboyant-voice-mmgkcp?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өмнөх загварууд дээр JavaScript-г HTML-д ашиглахад type атрибутад "
+          },
+          {
+            "type": "code",
+            "text": "<script type=\"text/javascript\">"
+          },
+          {
+            "type": "text",
+            "text": " гэж зааж өгдөг байсан. Одоо бол тэгэх шаардлагагүй, JavaScript нь HTML-н үндсэн скрипт хэл юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Функц ба Үйл явдал"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript функц гэдэг нь JavaScript-г \"дуудсан\" үед гүйцэтгэх боломжтой блок код юм.Жишээ нь функцийг ямар нэгэн үйл явдал тохиолдоход эсвэл хэрэглэгч товчлуур дээр дарахад дуудаж болно. Функцийн талаар дараагийн хичээлээр тусад нь авч үзэх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript кодыг <head> эвсэл <body>-д байрлуулах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML документэд хүссэн хэмжээгээр скриптийг байрлуулж болно. Скриптүүдийг "
+          },
+          {
+            "type": "code",
+            "text": "<body>"
+          },
+          {
+            "type": "text",
+            "text": ", эсвэл HTML хуудасны "
+          },
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " хэсэгт байрлуулах боломжтой эсвэл хоёуланд нь байрлуулсан ч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript кодыг <head> хэсэгт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ жишээнд JavaScript функцийг HTML хуудасны "
+          },
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " хэсэгт байрлууллаа. Товч дээр дарахад функцийг дуудана"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/black-mountain-q2ks4s?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript кодыг <body> хэсэгт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ жишээнд JavaScript функцийг HTML хуудасны "
+          },
+          {
+            "type": "code",
+            "text": "<body>"
+          },
+          {
+            "type": "text",
+            "text": " хэсэгт байрлууллаа. Товч дээр дарахад функцийг дуудана"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/focused-clarke-w4y6zh?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Script interpretation буюу скрипт тайлагч нь дэлгэцийг удаашруулдаг тул скриптийг "
+          },
+          {
+            "type": "code",
+            "text": "<body>"
+          },
+          {
+            "type": "text",
+            "text": " элементийн доод хэсэгт байрлуулж байхыг зөвлөж байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "External JavaScript"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Скриптийг гадаад файл дээр бичиж болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/funny-leftpad-n4yxgr?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Гадаад файл: app.js"
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "function myFunction() {\n  document.getElementById(\"test\").innerHTML = \"External javascript код.\";\n}"
+      },
+      {
+        "type": "heading",
+        "text": "External JavaScript"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Скриптийг гадаад файл дээр бичсэнээр ижил үүрэг гүйцэтгэдэг нэг кодыг олон веб хуудсан дээр ашиглах боломжтой болно.JavaScript файлууд нь .js файлын өргөтгөлтэй байдаг.Гаднах скриптийг ашиглахын тулд скриптийн файлын нэрийг "
+          },
+          {
+            "type": "code",
+            "text": "<script>"
+          },
+          {
+            "type": "text",
+            "text": " тагийн src (source) атрибутад зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<script src=\"/static/js/lesson/app.js\"></script>"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": "<body>"
+          },
+          {
+            "type": "text",
+            "text": "-н хүссэн газартаа гадаад скриптийг байрлуулж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гадаад CSS-д "
+          },
+          {
+            "type": "code",
+            "text": "<script>"
+          },
+          {
+            "type": "text",
+            "text": " тагийг ашигладаггүй болохыг анхаарна уу."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Гадаад JavaScript-н давуу талууд"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML ба Кодыг ялгадаг.HTML болон JavaScript кодтой ажиллахад илүү хялбар байдаг.Нэг хуудсанд хэд хэдэн скрипт файл нэмж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<script src=\"/static/js/lesson/app1.js\"></script><script src=\"/static/js/lesson/app2.js\"></script>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "js-output",
+    "title": "JS Гаралт",
+    "term": "Output",
+    "navTitle": "JS Output",
+    "legacyPath": "/cources/javascript/js-output",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript нь өгөгдлийг хэд хэдэн ялгаатай аргаар дэлгэцэд \"display\" харуулах боломжтой."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "inner.HTML"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "document.write()"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "windows.alert()"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "console.log()"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "innerHTML-г ашиглаж үзье"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элементэд нэвтэрхийн тулд JavaScript-н "
+          },
+          {
+            "type": "code",
+            "text": "document.getElementById(id)"
+          },
+          {
+            "type": "text",
+            "text": "аргыг ашиглана. Энэ арга нь HTML элементийг ID-р нь хайж олох болно. "
+          },
+          {
+            "type": "code",
+            "text": "inner.HTML"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанар нь тухайн ID тай HTML элементэд байрлах контентийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/restless-brook-7d69dn?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элементийн агуулж буй өгөгдлийг "
+          },
+          {
+            "type": "code",
+            "text": "innerHTML"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарыг ашиглан өөрчлөн харуулах нь нийтлэг хэрэглэгддэг арга юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "document.write()-г ашиглаж үзье"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Туршилтын зорилгоор "
+          },
+          {
+            "type": "code",
+            "text": "document.write()"
+          },
+          {
+            "type": "text",
+            "text": "-г ашиглахад тохиромжтой."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/reverent-wiles-68rzjp?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML хуудсанд "
+          },
+          {
+            "type": "code",
+            "text": "document.write()"
+          },
+          {
+            "type": "text",
+            "text": "-г ачаалж дуудвал HTML хуудсыг бүхэлд нь устгаж үр дүнг харуулах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/dry-silence-zp7hyc?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "console.log()-г ашиглаж үзье"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "debug буюу алдаа засах зорилгоор console.log()-г ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Debug-н талаар илүү дэлгэрэнгүй дараагийн хичээл дээр үзэх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/pensive-voice-r6jsvn?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "js-statement",
+    "title": "JS Мэдэгдэл",
+    "term": "Statement",
+    "navTitle": "JS Statement",
+    "legacyPath": "/cources/javascript/js-statement",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/wonderful-rumple-qm4tnh?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Компьютерын гүйцэтгэх зааврын жагсаалтыг програм гэдэг.Програмын хэлээр эдгээр зааврын дагуу хийгдэж буй програмыг \"statement\" гэнэ.JavaScript програм бол \"statement\" буюу зааврын дагуу ажилладаг програм юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Мэдэгдэл /Statement/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript Statement нь дараах зүйлийг агуулдаг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Values буюу утга,"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Operators,"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Expressions буюу Илэрхийлэл,"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Keywords буюу Түлхүүр үг,"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Comments буюу тайлбар."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/zen-lamport-kd67xj?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Statement буюу Мэдэгдэл нь хөтөчид \"Сайн уу Javascript\" гэж хэвлэх болно. id=\"test\" элементэд."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript програм нь маш олон statement-с бүрдэх бөгөөд, statement буюу мэдэгдэл нь нэг нэгээр нь бичигдсэн дарааллын дагуу ажиллах болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript програм (мөн JavaScript мэдэгдэл)-г ихэвчлэн JavaScript код гэж дууддаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Цэг таслал /Semicolons ;/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript statements буюу мэдэгдэлүүд нь таслалаар тусгаарласан байдаг бөгөөд харин мэдэгдэлийн төгсгөлд цэг таслал нэмнэ."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/fast-haze-cwjxlx?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Цэг таслалаар тусгаарлан нэг мөрөнд олон statement байж болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/html-07tose?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Хоосон зай /White Space/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д хоосон зай авахад ямар нэгэн алдааг өгөхгүй бөгөөд хоосон зайг ашигласнаар програмын кодыг уншихад илүү хялбар байх болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Доорх кодын үр дүн нь ижил байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "function myFunction() {\n  document.getElementById(\"test\").innerHTML = \"External javascript код.\";\n}"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Мөрийн урт ба Мөр шилжих"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Програмын кодыг нэг мөрөнд 80-н тэмдэгтээс хэтрүүлэхгүй бичих нь програмын кодыг уншихад хамгийн тохиромжтой гэж үздэг юм байна"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв 80-н тэмдэгтээс урт болж байгаа тохиолдол (+ - * / =) гэх мэт операторуудын араас дараагийн мөрөнд шилжүүлэх нь хамгийн тохиромжтой гэж зөвлөж байна."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/unruffled-paper-ml42c7?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "document.getElementById(\"test\").innerHTML = \"Сайн байна уу\";"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Блок код"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript мэдэгдэлд кодын суман хаалтад буюу блокод бүлэглэж болно. U+007B...U+007DКодын блокуудын зорилго нь хамт хэрэгжүүлэх мэдэгдлийг тодорхойлж байна гэсэн үг юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/gracious-pine-4wqfd5?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "js-syntax",
+    "title": "JS Бичиглэл",
+    "term": "Syntax",
+    "navTitle": "JS Syntax",
+    "legacyPath": "/cources/javascript/js-syntax",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript дээр хэрхэн програм бүтээдэг вэ? ямар дүрэм үйлчилдэг вэ? гэдэг талаар JavaScript Syntax хичээлээс бид олж мэдэх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Утга /Value/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript syntax нь тогтмол ба хувьсах гэсэн хоёр төрлийн утгыг тодорхойлдог.Тогтмол утгыг УТГА гэж нэрлэдэг бол хувьсах утгыг ХУВЬСАГЧ гэж нэрлэдэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Тогтмол Утга"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д тогтмол утга бичих дүрэм.Number буюу ТОО эсвэл АРАВТЫН БУТАРХАЙ-г бичихэд хоорондоо ялгаа байхгүй бөгөөд доорх байдлаар бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/festive-kirch-4jhrht?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "document.getElementById(\"test1\").innerHTML = 1010; document.getElementById(\"test2\").innerHTML = 10.10;"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "String буюу ТЕКСТ-г \"хоёр\" эсвэл 'нэг' quote-д бичиж болох бөгөөд үр дүн нь адил байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/trusting-wilson-544mff?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "document.getElementById(\"test1\").innerHTML = \"Сур сур бас дахин сур\"; document.getElementById(\"test2\").innerHTML = 'Сур сур бас дахин сур';"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Хувьсагч /Variables/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Програмчлалын хэлэнд өгөгдлийн утгыг хадгалах зорилгоор хувьсагчийг ашигладаг.JavaScript-д хувьсагчийг зарлахдаа var түлхүүр үгийн ашигладаг бол, тэнцүүгийн тэмдгийг хувьсагчид утга олгоход ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/jolly-https-v8gslt?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "x хувьсагч зарлаад зарласан хувьсагчид 15 гэсэн утга олгож байна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "var x; x = 15;"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Оператор /Operators/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript нь арифметик операторуудыг (+ - * /) ашиглан утгыг тооцоолж чадна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/tender-jerry-8n8lwj?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "document.getElementById(\"test\").innerHTML = (15 + 6) * 10;"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript нь хувьсагчид утга олгохын тулд (=) операторыг ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nervous-sid-n3s2ll?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Илэрхийлэл /Expressions/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Илэрхийлэл гэдэг нь утга, хувьсагч ба операторын нийлбэр бөгөөд утгыг ТООЦООЛЖ өгдөг. Тооцооллыг ҮНЭЛГЭЭ гэж нэрлэдэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/thirsty-hertz-ffv7fc?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "15 * 11 үр дүн 165 буюу үнэлгээ нь 165 байна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "document.getElementById(\"test\").innerHTML = 15 * 11;"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Илэрхийлэл нь хувьсагчийн агуулсан утгыг илэрхийлж чадна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/eager-mountain-dw8tlh?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Утга нь тоо, текст гэх мэт өөр өөр төрөлтэй байж болох бөгөөд илэрхийллийн үнэлгээг гаргаж болно.Доорх жишээнд: \"Болд\" + \"\" + \"Дорж\" гэвэл үнэлгээ нь \"Болд Дорж\" буюу хоёр string-г залгаж харуулдаг. STRING төрөл дээр NUMBER төрлийг нэмэхэд тоон төрлийг текст төрөлд хувиргаж \"Болд\" + \" \" + 5; -н ҮНЭЛГЭЭ нь \"Болд 5\" буюу утгуудыг залгаж буцаана."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Харин STRING төрлөөс NUMBER төрлийг хасах \"Болд\" + \" \" - 5; үед JavaScript нь NaN буюу /Not-a-Number/ тоо биш байна гэсэн утга буцаадаг."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/determined-lamport-y4pg86?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Түлхүүр үг /Keywords/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д түлхүүр үг нь гүйцэтгэх үйлдлийг тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "var"
+          },
+          {
+            "type": "text",
+            "text": "түлхүүр үгийг бид хувьсагч зарлаж байна гэж хардаг бол JavaScript нь хөтчид хэлж өгдөг юм байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/exciting-chebyshev-ppk549?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Тайлбар /Comments/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Commnet-г бид програмчлалын хэлэнд кодын тайлбарт ашигладаг бөгөөд JavaScript-д тайлбарыг slash буюу налуу зураасны араас // эсвэл /* хооронд */ бичдэг бөгөөд тайлбар нь програмын кодод ямар нэгэн нөлөө үзүүлэхгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hungry-feistel-tn5zmj?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Тодорхойлогч /Identifiers/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д тодорхойлогч нь хувьсагч, функцийг нэрлэхэд ашигладаг. Ингэснээр регистр цаанаа хувьсагч, функц, түлхүүр үг болон бусад элементийг таньдаг гэж ойлгож болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д эхний тэмдэгт нь үсэг, доогуур зураас (_) эсвэл долларын тэмдэг ($) байж болно. Мөн нэрийн дунд үсэг, цифр, доогуур зураас эсвэл долларын тэмдэг байж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Анхаар: Эхний тэмдэгт нь тоо байж болохгүй. Ингэснээр JavaScript тоон утгаас ялгаж авч үздэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Мэдрэмтгий /Case Sensitive/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript нь том болон жижиг үсгийг ялгаатай гэж авч үздэг. Иймд "
+          },
+          {
+            "type": "code",
+            "text": "var"
+          },
+          {
+            "type": "text",
+            "text": "хувьсагчийг "
+          },
+          {
+            "type": "code",
+            "text": "var"
+          },
+          {
+            "type": "text",
+            "text": "эсвэл VAR гэх мэт бичвэл ажиллахгүй. Учир нь JavaScript-н танигч регистрээс зөвхөн жижиг var тай тэнцүү утга хайх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript ба Camel Case"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өнгөрсөн хугацаан програмистууд олон үгнээс бүрдсэн хувьсагчийн нэрийг нэгтгэх өөр өөр арга ашиглаж байжээ."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Доогуур зураас: first_name, last_name, inter_city, ..."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дундуур зураас: first-name, last-name, inter-city, ..."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Анхаар: JavaScript нь хувьсагчийн нэрэнд дундуур зураас ашиглахыг зөвшөөрдөггүй. Учир нь JavaScript дундуур зураасыг хасах тэмдгээр ойлгох болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Том Camel Case: FirstName, LastName, InterCity, ..."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Жижиг Camel Case: firstName, lastName, interCity, ..."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эдгээр аргууд нь бүгд програмистуудад кодыг уншихад хялбар болгож өгдөг бөгөөд сүүлийн үеийн хандлага Жижиг Camel Case болсон байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Tэмдэгтийн багц /Character Set/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript нь Юникод /Unicode/ тэмдэгтүүдийн багцыг ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Юникод гэдэг нь дэлхий дээрх тэмдэг, тэмдэглэгээ, цэг, цэг таслал, ... гэх мэт бүх тэмдэгтийг хамардаг стандарт гэж ойлгож болно."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "js-comments",
+    "title": "JS Тайлбар",
+    "term": "Comments",
+    "navTitle": "JS Comments",
+    "legacyPath": "/cources/javascript/js-comments",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Коммент нь програмын кодыг тайлбарлаж, уншихад хялбар болгож өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Мөн кодыг туршиж үзэхэд тайлбар чухал үүрэг гүйцэтгэдэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нэг мөрийн тайлбар"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг мөрийн тайлбар нь "
+          },
+          {
+            "type": "code",
+            "text": "//"
+          },
+          {
+            "type": "text",
+            "text": "аар эхэлдэг. "
+          },
+          {
+            "type": "code",
+            "text": "//"
+          },
+          {
+            "type": "text",
+            "text": "бичсэн текст нь кодод хамаарахгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/peaceful-knuth-ywz76d?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Кодын мөр бүрийн араас тайлбар өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hungry-haze-xrvwly?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Олон мөрийн тайлбар"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Олон мөрийн тайлбар нь "
+          },
+          {
+            "type": "code",
+            "text": "/*"
+          },
+          {
+            "type": "text",
+            "text": "хооронд "
+          },
+          {
+            "type": "code",
+            "text": "*/"
+          },
+          {
+            "type": "text",
+            "text": "бичигдэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hungry-johnson-wq25lm?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Кодыг тайлбар болгох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Кодыг туршиж үзэхэд тайлбар чухал үүрэг гүйцэтгэдэг бөгөөд тухайн кодын урд "
+          },
+          {
+            "type": "code",
+            "text": "//"
+          },
+          {
+            "type": "text",
+            "text": "нэмж өгснөөр тухайн код тайлбар болж програмын кодод нөлөөлж чадахгүй болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sad-dew-5rvlpq?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "//document.getElementById(\"test1\").innerHTML = \"Энэ бол тогтмол утга\"; document.getElementById(\"test2\").innerHTML = \"Энэ бол javascript код\";"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг хэсэг буюу блок кодыг тайлбар болгох үед "
+          },
+          {
+            "type": "code",
+            "text": "/* ... */"
+          },
+          {
+            "type": "text",
+            "text": "ашиглана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/cranky-browser-zttfdt?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "js-variables",
+    "title": "JS Хувьсагч",
+    "term": "Variables",
+    "navTitle": "JS Variables",
+    "legacyPath": "/cources/javascript/js-variables",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript нь өгөгдлийн утгыг хадгалах савыг хувьсагч гэдэг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Доорх жишээнд "
+          },
+          {
+            "type": "code",
+            "text": "x"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "y"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "z"
+          },
+          {
+            "type": "text",
+            "text": "гэсэн гурван төрлийн сав буюу хувьсагчийг зарласан байна. Цаашид бид Хувьсагч гэдэг нэрийг ашиглах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/aged-lake-8h8clp?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дээрх жишээнд:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "x"
+          },
+          {
+            "type": "code",
+            "text": "y"
+          },
+          {
+            "type": "code",
+            "text": "z"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Алгебртай адилхан"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "АЛГЕБРЫН талаар ерөнхий ойлголтоо хамтдаа сэргээе."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Алгебр бол ерөнхийлөл, хийсвэрлэлийн үндсэн дээр ТЭМДЭГТЭЭР СЭТГЭХ УХААН юм.Хаалт, үйлдлийн тэмдгээр холбогдсон, үсэг ба тооноос тогтох илэрхийллийг Алгебрын илэрхийлэл гэнэ."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "ЖИШЭЭ НЬ"
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "a + b = b + a,\na + (b + c) = (a + b) + c,\na(bc) = (ab)c , ... гэх мэт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "huu, ohin болон niit хувьсагчийг зарлаж байгаад жишээн дээр туршиж үзье."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/ancient-hooks-8vqg2v?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Алгебрийн нэгэн адил програмчлалын хувьд бид хувьсагчийг илэрхийлэл болгон ашигладаг. (niit = huu + ohin)."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Тодорхойлогч /Identifiers/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д хувьсагчийг өвөрмөц нэрээ тодорхойлж болно.Хувьсагчид богино нэр (x, y) эсвэл илүү тодорхой нэр (ner, nas, huis) өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчид нэр өгөх дүрэм:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript нь том болон жижиг үсгийг ялгаатайд авч үздэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Даалгаврын оператор /Assignment Operator/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д тэнцүү ( "
+          },
+          {
+            "type": "code",
+            "text": "="
+          },
+          {
+            "type": "text",
+            "text": ") тэмдэг нь \"Assignment\" буюу даалгаврын оператор юм. \"тэнцүү\" тэмдэг биш юм. Үүгээр алгебраас ялгаатай юм. Доорх жишээ нь алгебр дээр утгаггүй ойлголт юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sleepy-sun-39prsx?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дээрх жишээнд даалгаврын оператор нь x хувьсагчийн утгыг 20 -р нэмэгдүүлээд буцаад x хувьсагчид нийт утгыг олгож байна. Энэ нь алгебраас ялгаатай програмчлалын хэлний томоохон шийдлүүдийн нэг юм."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript \"тэнцүү\" операторыг "
+          },
+          {
+            "type": "code",
+            "text": "=="
+          },
+          {
+            "type": "text",
+            "text": "гэж бичдэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Өгөгдлийн төрөл /Data Type/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-н хувьсагчид тоон болон текст төрлийн утга олгож болно.програмчлалын хувьд текст төрлийн утгатай хувьсагчийг text strings гэж дууддаг.JavaScript нь олон төрлийн өгөгдлийг зохицуулж чаддаг. Бид дараагийн хичээлээр дэлгэрэнгүй үзэх болно.String-г \" \" буюу ' ' quote-д бичнэ. Харин тоог quote-гүй шууд бичнэ.Хэрэв \" \" буюу ' ' quote-д тоог бичиж өгвөл string төрлийн хувьсагч гэж ойлгох болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Өгөгдлийн төрөл /Data Type/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-н хувьсагчид тоон болон текст төрлийн утга олгож болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/pedantic-galois-flgx8w?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "heading",
+        "text": "Хувьсагч үүсгэх буюу тунхаглах /Declaring (Creating)/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript дээр хувьсагч үүсгэхийг \"declaring\" буюу тунхаглах гэж нэрлэдэг бөгөөд var түлхүүр үгээр зарлана:"
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "var = schoolName"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тунхагласны дараа хувьсагч ямар ч утгагүй хоосон байдаг бөгөөд үүнийг техникийн хувьд тодорхойгүй утгатай байна гэж ойлгож болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчид утга ХУВААРИЛАХ буюу бидний ярьж сурснаар ОЛГОХ-д \"тэнцүү\" тэмдгийг ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "schoolName = \"ШУТИС-КТМС\""
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчийг зарлаж байх үед утга олгож болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "var schoolName = \"ШУТИС-КТМС\""
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML "
+          },
+          {
+            "type": "code",
+            "text": "<p>"
+          },
+          {
+            "type": "text",
+            "text": " элементийг id-р нь олж хувьсагчийн утгыг дэлгэцэд гаргаж үзье."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hungry-grothendieck-hwcgnx?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Нэг мэдэгдэлд олон хувьсагч зарлах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг \"statment\" буюу мэдэгдэлд олон хувьсагчийг таслалаар тусгаарлан зарлаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sad-bash-hgc5h8?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "var schoolName = \"ШУТИС-КТМС\", student = \"Болд\", credit = 3.5;"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчийг олон мөрөнд зарлаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/serene-ritchie-2qy5zf?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Утга тодорхойгүй /Value = Undefined/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Компьютерын програм нь хувьсагчийг анх зарлахдаа ямар нэгэн утгагүй зарладаг. Хувьсагчийн утга нь ямар нэгэн тооцоолол хийдэг бөгөөд, хэрэглэгчийн гараас утгыг сүүлд нь авч болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Ямар нэгэн утаггүй зарласан хувьсагчийн утга нь \"Undefined\" буюу тодорхойгүй байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/jovial-euclid-cv4dwd?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "var schoolName;"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хувьсагчийг дахин зарлах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Их хэмжээний код бичих явцад, эсвэл өөр хүний програмыг цааш хөгжүүлэх шаардлага гарах үед өмнө зарласан хувьсагчийг дахин зарлах тохиолдол програмистын хувьд багагүй тохиолддог."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гэвч javascript-д өмнөх хувьсагчийн утга хэвээр байх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/zealous-maria-s2d2vl?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript арифметик"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "+"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "-"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "*"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "/"
+          },
+          {
+            "type": "text",
+            "text": "болон "
+          },
+          {
+            "type": "code",
+            "text": "="
+          },
+          {
+            "type": "text",
+            "text": "операторуудыг ашиглан арифметик үйлдэл хийж үр дүнг хувьсагчид олгож болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nervous-cookies-v68kzk?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Текст буюу string дээр string-г нэмж болно, энэ нь нэгтгэх буюу хоёр string-г "
+          },
+          {
+            "type": "code",
+            "text": "+"
+          },
+          {
+            "type": "text",
+            "text": "тэмдэг ашиглан залгаж харуулж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/html-07tose?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчид \"15\" гэсэн утга олговол JavaScript үүнийг тоо биш текст төрлийн хувьсагч гэж ойлгох болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/blue-pine-f7jxnn?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д (тоон + текст) үед тоог текст төрөлд шилжүүлж хоёр утгыг нэгтгэж харуулдаг. иймд дээрх жишээний үр дүн үйлдлийн дарааллаас хамаарч 1578 байна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв string төрлийг тоон утгын ард (7 + 8 + \"15\") оруулах үед үйлдлийн дарааллын дагуу эхний хоёр арифметик үйлдэл хийгдсэний дараа үр дүнг сүүлийн утгатай залгаж харуулах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/red-forest-pjkjj4?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "js-type",
+    "title": "JS Өгөгдлийн төрөл",
+    "navTitle": "JS Өгөгдлийн төрөл",
+    "legacyPath": "/cources/javascript/js-type",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript хувьсагч нь олон төрлийн хувьсагч хадгалах боломжтой: тоо, тэмдэгт, объект, ... гэх мэт."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "  var nas = 55;                           // Number\nvar ovog = \"Дорж\";                      // String\nvar x = {ner:\"Болд\", ovog:\"Дондог\"};    // Object"
+      },
+      {
+        "type": "heading",
+        "text": "Өгөгдлийн төрлийн тухай ойлголт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Програмчлалын хувьд өгөгдлийн төрөл гэдэг зүйл чухал ойлголт байдаг бөгөөд хувьсагчтай ажиллахын тулд өгөгдлийн төрлийг зайлшгүй мэдэж байх шаардлагатай."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өгөгдлийн төрлийг мэдэхгүйгээр компьютер асуудлыг аюулгүй шийдвэрлэж чадахгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "var x = 18 + \"ШУТИС-КТМС\""
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "18 + \"ШУТИС-КТМС\" нь алдаа гарах уу? эсвэл үр дүнд хүрэх үү?"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дээрх жишээ нь доорх байдалтай байна"
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "var x = \"18\" + \"ШУТИС-КТМС\""
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Javascript нь тоо + тэмдэг буюу /number + string/ үед тоог тэмдэгт гэж үздэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/damp-sun-rx2fhr?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sparkling-wildflower-7klfnh?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д илэрхийллийн үйлдлийн дарааллыг зүүнээс баруунд чиглэлд гүйцэтгэдэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/elegant-river-t6ts3n?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/tender-kare-3sccjx?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний жишээнд, Үйлдлийн дарааллын дагуу 18 + 6 үйлдлийг гүйцэтгээд, гарсан үр дүн 24 + ШУТИС-КТМС үйлдлийг гүйцэтгэнэ."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хоёр дахь жишээнд, Үйлдлийн дарааллын дагуу ШУТИС-КТМС + 18 үйлдлийг гүйцэтгээд, гарсан үр дүн ШУТИС-КТМС18 + 6 үйлдлийг гүйцэтгэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript-н төрлүүд нь динамик"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг хувьсагчид өөр өөр төрлийн өгөгдөл хадгалах боломжтой бөгөөд үүнийг Динамик Төрлүүдтэй гэж үздэг байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/distracted-einstein-znwscc?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript String"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "String нь тэмдэгтээс бүрдэнэ: \"Дорж овогтой Болд\""
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "String-г qoute-д бичнэ. Qoute нь дан ' ' эсвэл давхар \" \" байж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/divine-cloud-d3pdq5?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв та String-д qoute ашиглах шаардлага гарвал Qoute нь дан ' ' үед давхар \" \", давхар үед дан qoute ашиглах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/broken-architecture-tzmnjp?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Тоо буюу Number"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д тоон төрлүүд нь бүгд number төрөлд хамаарна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sharp-sound-k5vdty?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэт их эсвэл хэт бага тоог шинжлэх ухааны (exponential)-г тэмдэглэгээгээр бичиж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/loving-shirley-2nqcc9?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Үнэн эсвэл Худал буюу Booleans"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Booleans нь "
+          },
+          {
+            "type": "code",
+            "text": "true"
+          },
+          {
+            "type": "text",
+            "text": "буюу үнэн эсвэл "
+          },
+          {
+            "type": "code",
+            "text": "false"
+          },
+          {
+            "type": "text",
+            "text": "буюу худал гэсэн хоёр утгын аль нэгийг буцаадаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/bold-flower-k8764r?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Booleans-г нөхцөл шалгахад түлхүү ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Arrays буюу Массив"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д массив-г [] хаалтад бичдэг"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Массивийн item-ууд таслалаар тусгаарлагдана."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Доорх код нь schools нэртэй гурван items-тай массив зарласан бөгөөд items-ууд нь сургуулийн нэрийг агуулж байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/stupefied-cray-xm32lq?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Массивын индекс хаяг нь 0 ээс эхэлдэг. Тэгэхлээр эхний item [0] хоёр дахь [1], ... гэх мэт байрлах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript Objects буюу Объект"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д массив-г  хаалтад бичдэг"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Объектыг name:value гэж шинж чанар болон утгыг хосоор нь бичдэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/long-sea-vl3hmk?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дээрх Жишээнд (schools) объект нь schoolName, startDate, color гэсэн гурван шинж чанартай байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Typeof оператор"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript хувьсагчийн төрлийг "
+          },
+          {
+            "type": "code",
+            "text": "typeof"
+          },
+          {
+            "type": "text",
+            "text": "ашиглан олж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "typeof"
+          },
+          {
+            "type": "text",
+            "text": "оператор нь хувьсагчийн төрлийг буцаадаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/wizardly-montalcini-w9v92j?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Undefined"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д хувьсагч зарлаад утга олгоогүй байх үед утга нь нь "
+          },
+          {
+            "type": "code",
+            "text": "undefined"
+          },
+          {
+            "type": "text",
+            "text": "буюу утга тодорхойгүй байна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ үед хувьсагчийн төрөл ч мөн адил "
+          },
+          {
+            "type": "code",
+            "text": "undefined"
+          },
+          {
+            "type": "text",
+            "text": "буюу төрөл тодорхойгүй байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/amazing-hooks-7yzm32?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Аливаа хувьсагчид "
+          },
+          {
+            "type": "code",
+            "text": "undefined"
+          },
+          {
+            "type": "text",
+            "text": "утга олгох замаар хувьсагчийн утгыг хоосолж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/modest-mendel-mgnf6h?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Хоосон утга /Empty Value/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хоосон утга нь "
+          },
+          {
+            "type": "code",
+            "text": "undefined"
+          },
+          {
+            "type": "text",
+            "text": "буюу тодорхойгүй гэсэн үг биш юм."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хоосон утга нь утга болон төрлийг хоёууланг нь агуулж байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/brave-archimedes-53924h?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Null"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Javascript-д "
+          },
+          {
+            "type": "code",
+            "text": "null"
+          },
+          {
+            "type": "text",
+            "text": "нь хоосон буюу 0 гэсэн утгыг илэрхийлдэг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "null"
+          },
+          {
+            "type": "text",
+            "text": "утга тодорхой, хоосон гэсэн санааг илэрхийлж байгаа тул өгөгдлийн төрөл нь object байдаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/winter-butterfly-58fnxf?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Undefined болон Null-н ялгаа."
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "undefined"
+          },
+          {
+            "type": "text",
+            "text": "болон "
+          },
+          {
+            "type": "code",
+            "text": "null"
+          },
+          {
+            "type": "text",
+            "text": "-н утга нь тэнцүү боловч төрөл нь ялгаатай байна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "undefined"
+          },
+          {
+            "type": "text",
+            "text": "хоосон зарласан хувьсагчийн анхны утга бол, хэрэглэж байгаад дууссан гэж үзсэн үед хувьсагчид "
+          },
+          {
+            "type": "code",
+            "text": "null"
+          },
+          {
+            "type": "text",
+            "text": "утга олгодог байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/stoic-pike-xxwv3g?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Complex Data."
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "typeof"
+          },
+          {
+            "type": "text",
+            "text": "оператор нь хоёр комплекс төрлийн аль нэгийг буцаах болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "object"
+          },
+          {
+            "type": "code",
+            "text": "function"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "object"
+          },
+          {
+            "type": "text",
+            "text": "төрөлд объект, массив болон null хамаарна. Функц нь "
+          },
+          {
+            "type": "code",
+            "text": "object"
+          },
+          {
+            "type": "text",
+            "text": "төрөлд хамаарахгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/relaxed-jackson-rhn4xs?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "js-function",
+    "title": "JS Функц",
+    "term": "Function",
+    "navTitle": "JS Function",
+    "legacyPath": "/cources/javascript/js-function",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript функц нь тодорхой үүргийг гүйцэтгэхэд зориулагдсан блок код юм."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript Функцийг дуудах үед функц нь ямар нэгэн үүргийг гүйцэтгэдэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/unruffled-jang-wvwlwt?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript функцийн бичиглэл."
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д фунцийн "
+          },
+          {
+            "type": "code",
+            "text": "function"
+          },
+          {
+            "type": "text",
+            "text": "түлхүүр үгээр тодорхойлж, араас нь нэр, () хаалт байна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Фунцийн нэр нь үсэг, тоо, доогуур зураас, долларын тэмдэгийг агуулж болно. /Хувьсагчтай адил/"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "() хаалтад параметрийн нэр байж болно. (parameter1, parameter2, ...)"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "функцийн гүйцэтгэх кодыг  Хаалтад бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "function ner(parameter1, parameter2) {\n   // Гүйцэтгэх кодын энд бичнэ\n }"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "функцийн параметрийг () хаалтад бичиж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функцийн аргумент гэдэг нь функц дуудагдах үед хүлээн авсан утга юм."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Аргументууд нь функц дотроо хувьсагч хэлбэрээр ажилладаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функц нь бусад програмчлалын хэлний нэгэн адил Процедур буюу Дэд програмтай ижил юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Функц дуудах."
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "функцийг дуудах үед функц доторх код ажиллах болно."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Хэрэглэгч товч дарах үед,"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "JavaScript кодоос автоматаар дуудах үед... гэх мэт."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дараагийн хичээлээр функц дуудах талаар үзэх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Функц буцаах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript нь "
+          },
+          {
+            "type": "code",
+            "text": "return"
+          },
+          {
+            "type": "text",
+            "text": "мэдэгдэл буюу statement-д хүрэхэд функц ажиллахаа болино."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв мэдэгдэл буюу statement-с функцийг дуудсан бол JavaScript нь кодыг гүйцэтгэж үр дүнг буцаах болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функцүүд нь ихэвчлэн буцах утгыг тооцоолдог бөгөөд дуудлага руу утгыг буцаадаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/naughty-kilby-ms3w9p?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Яагаад функц ашиглах ёстой вэ?"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Кодыг нэг удаа тодорхойлж, дахин дахин ашиглах боломжийг функц бидэнд өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өөрөөр хэлбэл та нэг кодыг ашиглан олон янзын аргументаар олон удаа ашиглаж, өөр өөр үр дүнг авч чадна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hungry-rubin-rf5rlz?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Fahrenheit-г Celsius рүү шилжүүлэх функц бичиж үзье"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Функцийн үүргийг () оператор гүйцэтгэдэг"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дээрх жишээн дээр тайлбарлавал "
+          },
+          {
+            "type": "code",
+            "text": "toCels"
+          },
+          {
+            "type": "text",
+            "text": "нь функцийн объектыг, "
+          },
+          {
+            "type": "code",
+            "text": "toCels()"
+          },
+          {
+            "type": "text",
+            "text": "функцийн үр дүнг илэрхийлдэг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв () операторгүй функцэд хандахад функцийн үр дүнг биш харин функцийн тодорхойлолтыг буцаах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nameless-tree-dcwnt7?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Функцийг хувьсагчийн утга болгон ашиглах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчийг бүх төрлийн томьёо, даалгавар, тооцоонд ашигладагтай адил функцийг ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/compassionate-tess-7qfrfn?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Та илүү ихийн манай дараа дараагийн хичээлээс үзэх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Local Хувьсагч"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функц дотор зарлагдсан хувьсагчийг LOCAL хувьсагч гэдэг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "LOCAL хувьсагчид зөвхөн функцээс хандах боломжтой."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/quizzical-ramanujan-9mq25k?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Локал хувьсагчдыг зөвхөн тухайн функц дотор хүлээн зөвшөөрдөг тул ижил нэртэй хувьсагчдыг өөр өөр функцэд ашиглаж болно. Функц эхлэх үед локал хувьсагчууд үүсч, функц дууссаны дараа устдаг."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "js-objects",
+    "title": "JS Обьект",
+    "term": "Objects",
+    "navTitle": "JS Objects",
+    "legacyPath": "/cources/javascript/js-objects",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д хувьсагч нь өгөгдлийн утгыг хадгалах сав гэдгийг бид өмнөх хичээлээс мэдэж авсан."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Доорх кодод car гэсэн хувьсагчид (pickup) гэсэн энгийн утга олгож байна"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hardcore-browser-j32p3w?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Объект нь мөн адил хувьсагч бөгөөд, энгийн хувьсагчаас ялгаатай нь олон тооны утгыг хувьсагчид олгож чадна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Javascript-д объект нь {key: value, key: value, ... } бүтэцтэй бичигддэг. (эхний key: value оруулаад таслалаар тусгаарлаж дараагийн key: value оруулна.)"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sad-stallman-kmrtrm?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Объект тодорхойлох /Үүсгэх/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript объектыг тодорхойлох буюу үүсгэхэд шууд шугаман хэлбэртэй байж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "var car = {type:\"Pickup\", model:\"55\", color:\"red\"};"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эсвэл ийм байж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "var car = {\n    type:\"Pickup\",\n    model:\"55\",\n    color:\"red\"\n    };"
+      },
+      {
+        "type": "heading",
+        "text": "Объектын шинж чанар"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Объектын key:value хослолыг шинж чанар гэж нэрлэдэг."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "type": "text",
+              "text": "ШИНЖ ЧАНАР"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "УТГА"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "type": "text",
+                "text": "type"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Pickup"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "model"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "55"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "color"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "red"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Объектын шинж чанар хандах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Объектын шинж чанарт хандах хоёр арга байдаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "objectName.keyName"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эсвэл"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "objectName[\"keyName\"]"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/goofy-curie-mryhr6?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "car[\"color\"];"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Объектын аргууд"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Объектууд нь method буюу аргуудтай байж болно. Объектод гүйцэтгэх боломжтой үйлдлийг арга гэж ойлгох бөгөөд функцийг тодорхойлолт болгон шинж чанарт хадгалах боломжтой."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "type": "text",
+              "text": "ШИНЖ ЧАНАР"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "УТГА"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "type": "text",
+                "text": "ovog"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Дорж"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "ner"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Болд"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "nas"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "20"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "huis"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Эр"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "ovog ner"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "function() {return this.ovog + \" \" + this.ner;}"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Объектын аргууд"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Объектууд нь method буюу аргуудтай байж болно. Объектод гүйцэтгэх боломжтой үйлдийг арга гэж ойлгох бөгөөд функцийг тодорхойлолт болгон шинж чанарт хадгалах боломжтой."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/admiring-brook-y2zzw6?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "This түлхүүр үг"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функцийн тодорхойлолтод "
+          },
+          {
+            "type": "code",
+            "text": "This"
+          },
+          {
+            "type": "text",
+            "text": "түлхүүр үг нь тухайн функцийн эзэмшигчийг хэлдэг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дээрх жишээнд "
+          },
+          {
+            "type": "code",
+            "text": "hun"
+          },
+          {
+            "type": "text",
+            "text": "объектын "
+          },
+          {
+            "type": "code",
+            "text": "ovogNer"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарт функц агуулагдаж байгаа болохоор эзэмшигч нь "
+          },
+          {
+            "type": "code",
+            "text": "hun"
+          },
+          {
+            "type": "text",
+            "text": "объект юм."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өөрөөр хэлбэл "
+          },
+          {
+            "type": "code",
+            "text": "this.ovog"
+          },
+          {
+            "type": "text",
+            "text": "гэдэг нь объектын "
+          },
+          {
+            "type": "code",
+            "text": "ovog"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарыг илэрхийлнэ."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "This"
+          },
+          {
+            "type": "text",
+            "text": "түлхүүр үгийн талаар дараагийн хичээлээр дэлгэрэнгүй үзэх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Объектын арга буюу Method-д хандах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Объектын арга буюу Method-д хандах бичиглэл."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "objectName.methodName()"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/epic-sound-d8l534?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Эдгээр нь бүгд объект байна"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д хувьсагчийг "
+          },
+          {
+            "type": "code",
+            "text": "new"
+          },
+          {
+            "type": "text",
+            "text": "гэсэн түлхүүр үгээр зарлавал хувьсагчийг объект болгон үүсгэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "js",
+        "code": "var x = new String();        // x-г String объект гэж зарлав\n    var y = new Number();        // x-г Number объект гэж зарлав\n    var z = new Boolean();       // x-г Boolean объект гэж зарлав"
+      }
+    ]
+  },
+  {
+    "slug": "js-strings",
+    "title": "JS Тэмдэгт",
+    "term": "Strings",
+    "navTitle": "JS Strings",
+    "legacyPath": "/cources/javascript/js-strings",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д String нь текстийг хадгалах, удирдахад ашиглагддаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Javascript string нь тэг буюу түүнээс олон тэмдэгтийг дан ' ' эсвэл \" \" хашилт дотор бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nifty-tdd-z7qd94?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Тэмдэгтийн урт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "length"
+          },
+          {
+            "type": "text",
+            "text": "түлхүүр үгийн тусламжтай мөрийн уртыг олж чадна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/bold-heyrovsky-cglt84?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Escape тэмдэгт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Quote буюу давхар \" \" болон ' ' дан ишлэлийг string-д бичих шаардлага гардаг, энэ үед javascript буруу ойлгодог."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "var x = \"String гэдэг нь \"програмчлалын\" хэлний хувь тэмдэг юм.\";"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ тохиолдолд ( "
+          },
+          {
+            "type": "code",
+            "text": "\\"
+          },
+          {
+            "type": "text",
+            "text": ") буюу backslash тэмдэгтийг ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэгтэд "
+          },
+          {
+            "type": "code",
+            "text": "\\\""
+          },
+          {
+            "type": "text",
+            "text": "\" давхар ишлэл оруулж үзье"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/unruffled-torvalds-d32vgt?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "var x = \"String гэдэг нь \\\"програмчлалын\\\" хэлний хувь тэмдэг юм.\";"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "String нь обьект байж чадна"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энгийн javascript string нь нэг тэмдэгт, нэг үгнээс үүсдэг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "var firstName = \"John\";"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гэхдээ string-г "
+          },
+          {
+            "type": "code",
+            "text": "new"
+          },
+          {
+            "type": "text",
+            "text": "түлхүүр үгийн тусламжтай обьект болгож болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "var firstName = new String(\"John\");"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nameless-framework-myzwdt?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэгт мөрийг объект болгон ашиглах нь тохиромжгүй байдаг бөгөөд гүйцэтгэх хурдыг удаашруулдаг. Мөн "
+          },
+          {
+            "type": "code",
+            "text": "new"
+          },
+          {
+            "type": "text",
+            "text": "түлхүүр үг тооцоолоогүй гэнэтийн үр дүнд хүргэдэг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэгвэл тэмдэгтүүд тэнцүү "
+          },
+          {
+            "type": "code",
+            "text": "=="
+          },
+          {
+            "type": "text",
+            "text": "байж чадах уу?"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/ecstatic-wood-xsqy5m?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэгвэл "
+          },
+          {
+            "type": "code",
+            "text": "==="
+          },
+          {
+            "type": "text",
+            "text": "ийм үед тэнцүү байж чадахгүй. Учир нь утга болон төрлийн хувь "
+          },
+          {
+            "type": "code",
+            "text": "==="
+          },
+          {
+            "type": "text",
+            "text": " оператор нь авч үздэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/elated-firefly-khvc3m?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript-д объектуудыг харьцуулах боломжгүй байдаг"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/wizardly-lake-mphfnx?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "js-stringmethods",
+    "title": "JS Тэмдэгтийн аргууд",
+    "term": "String Methods",
+    "navTitle": "JS String Methods",
+    "legacyPath": "/cources/javascript/js-stringmethods",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэгтийн аргууд нь Тэмдэгттэй ажиллахад тань туслах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тэмдэгтийн урт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "length"
+          },
+          {
+            "type": "text",
+            "text": "аргыг ашиглан тэмдэгтийн уртыг буцааж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hardcore-browser-j32p3w?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "String-с string-г хайх /Find/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "IndexOf ()"
+          },
+          {
+            "type": "text",
+            "text": "аргыг ашиглан string-с string-г хайж болно. String-н байрлалыг олоод эхний тэмдэгтийн индекс хаягийг буцаана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sad-stallman-kmrtrm?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "lastIndexOf()"
+          },
+          {
+            "type": "text",
+            "text": "аргыг ашиглавал string-с string-г хойноос нь хайж олоод индекс хаягыг буцаах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/goofy-curie-mryhr6?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв string-д байхгүй утгыг хайвал "
+          },
+          {
+            "type": "code",
+            "text": "lastIndexOf()"
+          },
+          {
+            "type": "text",
+            "text": "болон "
+          },
+          {
+            "type": "code",
+            "text": "indexOf()"
+          },
+          {
+            "type": "text",
+            "text": "нь -1 утга буцаана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/admiring-brook-y2zzw6?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "lastIndexOf()"
+          },
+          {
+            "type": "text",
+            "text": "болон "
+          },
+          {
+            "type": "code",
+            "text": "indexOf()"
+          },
+          {
+            "type": "text",
+            "text": "арга нь string-г хайж эхлэх байрлалыг параметрээр зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/epic-sound-d8l534?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "String-с string-г хайх /Search/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Search()"
+          },
+          {
+            "type": "text",
+            "text": "арга нь заасан утгын string-г хайж олоод тохирох байрлалыг буцаана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hungry-goodall-93hg6g?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Search()"
+          },
+          {
+            "type": "text",
+            "text": "нь параметрээр дамжуулсан утгыг хайж эхний тохиолдлыг буцаадаг бол "
+          },
+          {
+            "type": "code",
+            "text": "indexOf()"
+          },
+          {
+            "type": "text",
+            "text": "нь дараагийн тохиолдлыг буцаах боломжтой байдгаараа хоорондоо ялгаатай юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "String-г задлах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "String-г задлах 3 арга байдаг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "slice(эхлэл, төгсгөл)"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "substring(эхлэл, төгсгөл)"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "substr(эхлэл, урт)"
+            }
+          ]
+        ]
+      }
+    ]
+  }
+]

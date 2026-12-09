@@ -1,0 +1,4641 @@
+[
+  {
+    "slug": "html-introduction",
+    "title": "HTML Оршил",
+    "navTitle": "HTML Introduction",
+    "legacyPath": "/cources/html/html-introduction",
+    "blocks": [
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "HTML гэдэг нь Hyper Text Markup Language гэсэн үгний товчлол бөгөөд вэб хуудасны стандарт тэмдэглэгээний хэл юм."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HTML-ийн тусламжтайгаар та өөрийн Вебсайт үүсгэх болно."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HTML хэл сурахад хялбар байдаг тул танд сонирхолтой байх болов уу!"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ код:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/charming-haze-vo1wwo?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "<!DOCTYPE html>"
+            },
+            {
+              "type": "text",
+              "text": " HTML5-ийг тунхаглан зарлаж байна."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "<html lang=\"en&ldquo;>"
+            },
+            {
+              "type": "text",
+              "text": " элемент нь HTML хуудас эхэлснийг илэрхийлнэ."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "<head>"
+            },
+            {
+              "type": "text",
+              "text": " элемент нь мета мэдээллийг агуулна."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "<title>"
+            },
+            {
+              "type": "text",
+              "text": " элементэд гарчгийг зааж өгнө."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "<body>"
+            },
+            {
+              "type": "text",
+              "text": " элемент нь дэлгэцэд харагдах хуудасны агуулгыг агуулна."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "тайлбар:"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "<h1>"
+            },
+            {
+              "type": "text",
+              "text": " элементэд гарчгийг тодорхойлно."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "<p>"
+            },
+            {
+              "type": "text",
+              "text": " элементэд догол мөрийг тодорхойлно."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML -ийн хувилбар"
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "type": "text",
+              "text": "HTML Version"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Release Year"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "type": "text",
+                "text": "HTML 2.0"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "1995"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "HTML 3.2"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "1997"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "HTML 4.01"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "1999"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "XHTML 1.0"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "2000"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "HTML5"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "2014"
+              }
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "html-editor",
+    "title": "HTML Editor",
+    "navTitle": "HTML Editor",
+    "legacyPath": "/cources/html/html-editor",
+    "blocks": [
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Хамгийн энгийн editor нь windows үйлдэлийн системийн \"Notepad&ldquo; юм."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "\"Notepad&ldquo; Бичсэн HTML файлаа firstHtml гэсэн нэртэй хадгалаад ажилуулж үзье."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Notepad дээр нэрийг өгхөд анхны утга нь index.txt байх бөгөөд үүнийг бид index.html гэж хадгална."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Хадгалсан файл дээрээ 2 дархад таны интернет хөтөч нээгдэж таны бичсэн код ажиллах болно."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "1-р алхам: Notepad нээх."
+      },
+      {
+        "type": "heading",
+        "text": "2-р алхам: код бичэх."
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "доорх кодыг хуулж аваад Notepad -дээр буулгаарай"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ код:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/charming-haze-vo1wwo?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "3-р алхам: хадгалах."
+      },
+      {
+        "type": "image",
+        "src": "https://www.w3schools.com/html/img_saveas.png",
+        "alt": "",
+        "width": 150,
+        "height": 150
+      },
+      {
+        "type": "heading",
+        "text": "4-р алхам: хуудсыг үзэх."
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/charming-haze-vo1wwo?fontsize=14&hidenavigation=1&theme=dark&editorsize=0"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "link",
+            "href": "https://code.visualstudio.com/",
+            "text": "Visual Studio кодыг татаж авах"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "html-basic",
+    "title": "HTML Үндсэн ойлголт",
+    "navTitle": "HTML Үндсэн ойлголт",
+    "legacyPath": "/cources/html/html-basic",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ хичээлээр бид үндсэн HTML кодыг авч үзэх болно. Дараа дараагийн хичээлээр бид HTML хэлийг алхам алхмаар судалсаар бүрэн ойлголтыг эзэмших болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML код нь <"
+          },
+          {
+            "type": "code",
+            "text": "html"
+          },
+          {
+            "type": "text",
+            "text": ">-ээр эхэлж <"
+          },
+          {
+            "type": "code",
+            "text": "/html"
+          },
+          {
+            "type": "text",
+            "text": ">-ээр төгсөх болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "хуудсан дээрх үзэгдэх хэсэг <"
+          },
+          {
+            "type": "code",
+            "text": "body"
+          },
+          {
+            "type": "text",
+            "text": "> -ээс <"
+          },
+          {
+            "type": "code",
+            "text": "/body"
+          },
+          {
+            "type": "text",
+            "text": "> -ны хооронд бичигдэн."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<!DOCTYPE html> Тунхаглал нь HTML эхэлж буйг зарлан тунхаглаж байна гэж ойлгож болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/charming-haze-vo1wwo?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML Headings:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML гарчиг нь ямар ч төрлийн таг байдаг бөгөөд <"
+          },
+          {
+            "type": "code",
+            "text": "h1"
+          },
+          {
+            "type": "text",
+            "text": "> ээс <"
+          },
+          {
+            "type": "code",
+            "text": "h6"
+          },
+          {
+            "type": "text",
+            "text": "> хооронд зураасан төрлийн таг аар бичигдэн."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/quiet-sun-wmez75?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML Paragraphs:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML догол мөрийг <"
+          },
+          {
+            "type": "code",
+            "text": "p"
+          },
+          {
+            "type": "text",
+            "text": "> tag тодорхойлж бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/loving-night-bsfixd?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML Links:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML холболтыг<"
+          },
+          {
+            "type": "code",
+            "text": "a"
+          },
+          {
+            "type": "text",
+            "text": ">tag тодорхойлж бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/naughty-rhodes-sqg0yl?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML Images:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML зургийг эх файлыг src, зургийн тайлбар текстийг "
+          },
+          {
+            "type": "code",
+            "text": "alt"
+          },
+          {
+            "type": "text",
+            "text": ", зургийн өргөнийг "
+          },
+          {
+            "type": "code",
+            "text": "width"
+          },
+          {
+            "type": "text",
+            "text": ", өндрийг "
+          },
+          {
+            "type": "code",
+            "text": "height"
+          },
+          {
+            "type": "text",
+            "text": " атрибутуудад тус тус тодорхойлж бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/musing-blackwell-5jhn7e?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-element",
+    "title": "HTML Elements",
+    "navTitle": "HTML Element",
+    "legacyPath": "/cources/html/html-element",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элемент гэж эхлэлийн tag болон төгсгөлийн tag-н хооронд байрлах бүх контентыг хэлнэ."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "type": "text",
+              "text": "ЭХЛЭХ TAG"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "утга"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "ТӨГСГӨЛИЙН TAG"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "type": "text",
+                "text": "<"
+              },
+              {
+                "type": "code",
+                "text": "h1"
+              },
+              {
+                "type": "text",
+                "text": ">"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Энэ бол гарчиг"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "<"
+              },
+              {
+                "type": "code",
+                "text": "/h1"
+              },
+              {
+                "type": "text",
+                "text": ">"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "<"
+              },
+              {
+                "type": "code",
+                "text": "p"
+              },
+              {
+                "type": "text",
+                "text": ">"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Энэ бол догол мөр"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "<"
+              },
+              {
+                "type": "code",
+                "text": "/h1"
+              },
+              {
+                "type": "text",
+                "text": ">"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ код:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/charming-haze-vo1wwo?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Жишээг тайлбарлавал"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Дээрх жишээ нь зургаан нь HTML элементийг агуулсан бөгөөд <html> тагаар эхэлж, </html> таг-д дууссан байна. Тэгвэл <body> таг нь <html> таг дотор агуулагдаж байгаа тул тус таг-ийн элемент гэж ойлгоно. Харин <body> таг-н элемент нь <h1> болон <p> таг-ууд байна."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хаах Tag-ийг мартаж болохгүй"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/stoic-bush-o4ehwp?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Гэсэн хэдий ч үүнд хэзээ ч бүү найд! Хэрэв та хаах tag-г мартсан бол гэнэтийн алдаа гарч болзошгүй! тул иймд хэзээ ч хаах tag-г бүү март"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML <br>"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "br"
+          },
+          {
+            "type": "text",
+            "text": ">-д хаалтын tag байдгүй ба үүрэг нь мөр таслах буюу мөр шилжихэд ашиглагдана."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hopeful-chihiro-nhxzps?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-attributes",
+    "title": "HTML Attributes",
+    "navTitle": "HTML Attributes",
+    "legacyPath": "/cources/html/html-attributes",
+    "blocks": [
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Бүх HTML элементүүд нь атрибуттай байдаг."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Атрибутууд нь элементийн талаар нэмэлт мэдээлэл өгдөг."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Атрибутууд нь үргэлж эхлэх tag-т бичигддэг."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HTML-д холбоосыг <a> tag-д тодорхойлогддог. Холбоосыг href атрибутад зааж өгнө."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "href"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д холбоосыг "
+          },
+          {
+            "type": "code",
+            "text": "<a>"
+          },
+          {
+            "type": "text",
+            "text": " tag-д тодорхойлогддог. Холбоосыг "
+          },
+          {
+            "type": "code",
+            "text": "href"
+          },
+          {
+            "type": "text",
+            "text": " атрибутад зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ код:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/naughty-rhodes-sqg0yl?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "src"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д зургийг "
+          },
+          {
+            "type": "code",
+            "text": "<img>"
+          },
+          {
+            "type": "text",
+            "text": " tag-д тодорхойлдог. Зургийн файлын байршлыг "
+          },
+          {
+            "type": "code",
+            "text": "src"
+          },
+          {
+            "type": "text",
+            "text": " атрибутад зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ код:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/musing-blackwell-5jhn7e?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "width, height"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д зургийн өргөн болон өндрийг "
+          },
+          {
+            "type": "code",
+            "text": "<width>"
+          },
+          {
+            "type": "text",
+            "text": ","
+          },
+          {
+            "type": "code",
+            "text": "<height>"
+          },
+          {
+            "type": "text",
+            "text": " атрибутад зааж өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/throbbing-moon-h95j89?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өргөн болон өндрийн анхдагч утгыг цэгээр зааж өгсөн байдаг. height=\"400&ldquo; гэдэг нь зургийн өргөн 400 pixels гэсэн үг юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "alt"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " атрибутад зургийг харуулах боломжгүй үед оронд нь гарч ирэх тайлбар текcтыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/fervent-mopsa-5e5961?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "style"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<style>"
+          },
+          {
+            "type": "text",
+            "text": " атрибутад өнгө, үсгийн хэмжээ гэх мэт маш олон утгыг зааж өгч болдог. өнгө, үсгийн хэмжээ гэх мэт маш олон утгыг зааж өгч болдог."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hardcore-lichterman-86vsxy?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Lang"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<lang>"
+          },
+          {
+            "type": "text",
+            "text": " атрибутад "
+          },
+          {
+            "type": "code",
+            "text": "<html>"
+          },
+          {
+            "type": "text",
+            "text": " хуудасны хэлийг зааж өгнө. Хэлийг зарлах нь хайлтын системд чухал ач холбогдолтой байдаг"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/rough-paper-0jku5d?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Title"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<p>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд "
+          },
+          {
+            "type": "code",
+            "text": "<title>"
+          },
+          {
+            "type": "text",
+            "text": " атрибутыг ашиглаж үзье. Догол мөрд бичсэн текст дээр mouse очиход Title-ийн утга tooltip хэлбэрээр бидэнд харагдах болно"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/winter-grass-6i6n9o?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-headings",
+    "title": "HTML Headings",
+    "navTitle": "HTML Headings",
+    "legacyPath": "/cources/html/html-headings",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML нь гарчгийг <"
+          },
+          {
+            "type": "code",
+            "text": "/h1"
+          },
+          {
+            "type": "text",
+            "text": "> ээс <"
+          },
+          {
+            "type": "code",
+            "text": "/h6"
+          },
+          {
+            "type": "text",
+            "text": "> зургаан tag-д тодорохойлдог бөгөөд <"
+          },
+          {
+            "type": "code",
+            "text": "/h1"
+          },
+          {
+            "type": "text",
+            "text": ">-г хамгийн чухал ач холбогдолтой гэж үздэг бөгөөд хамгийн том нь бадаг бол <"
+          },
+          {
+            "type": "code",
+            "text": "/h6"
+          },
+          {
+            "type": "text",
+            "text": ">-г хамгийн бага ач холбогдолтой буюу хамгийн жижиг гарчиг гэж үздэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/quiet-sun-wmez75?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "HTML хуудсанд гарчиг байх газарт л гарчгийг ашиглана уу. Харин ямар нэгэн текстийг тод эсвэл том харуулахын тулд </h1>-ээс </h6> tag-ийг ашиглахгүй байхыг зөвлөж байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Илүү том гарчиг"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гарчиг бүр нь өөрийн үндсэн хэмжээтэй байдаг. Гэхдээ санаа зоволтгүй бид "
+          },
+          {
+            "type": "code",
+            "text": "style"
+          },
+          {
+            "type": "text",
+            "text": " атрибутын "
+          },
+          {
+            "type": "code",
+            "text": "font-size"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарыг ашиглан гарчгийг хүссэн хэмжээгээрэй өөрчилж болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nice-fast-i44zy1?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML Horizontal Rules"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "hr"
+          },
+          {
+            "type": "text",
+            "text": "> элемент нь HTML хуудасны контентын хувааж бүлэглэн харуулахад ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/distracted-neumann-bdniez?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-paragraph",
+    "title": "HTML Paragraphs",
+    "navTitle": "HTML Paragraph",
+    "legacyPath": "/cources/html/html-paragraph",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML <"
+          },
+          {
+            "type": "code",
+            "text": "p"
+          },
+          {
+            "type": "text",
+            "text": "> элемент нь догол мөрийг тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/modern-glitter-ekvmq5?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML дэлгэц"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-ийг дэлгцэд хэрхэн харагдахыг бид мэдэхгүй. Учир нь том болон жижиг дэлгэцээс хамаарч хэмжээ нь өөр өөр байх болно. Хоосон зай авах, мөр шилжих зэргээр үр дүнг өөрчлөх боломжгүй. Интернет хөтөч нь хуудсыг ачаалах үед хоосон зай, нэмэлт мөрийг мэдэрч устгах болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/blissful-glade-qy0vo3?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Хаалын tag-ийг мартаж болохгүй"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хаалтын tag-ийг мартлаа гээд ихэнх хөтөч дээр хэвийн ажиллах байх. Гэвч та үүнд хэзээч найдаж болохгүй гэдгийг хэлмээр байна."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/happy-wozniak-k75f2u?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Хэрэв та хаалтын tag-ийг мартсан бол гэнэтийн замбараагүй үр дүн гарах эсвэл алдаа үүсгэх болно. Иймд хаалтын Tag маш чухал гэдгийг сайн санах хэрэгтэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML Line Breaks"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "br"
+          },
+          {
+            "type": "text",
+            "text": "> элемент нь шугамыг таслах буюу шинэ догол мөр эхлүүлэхгүйгээр шинэ мөр эхлүүлнэ."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/divine-wind-ywq2vi?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <pre> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "pre"
+          },
+          {
+            "type": "text",
+            "text": "> элемент нь урьдчилсан форматалсан текстийг тодорхойлдог. "
+          },
+          {
+            "type": "break"
+          },
+          {
+            "type": "text",
+            "text": " Pre нь preformatted гэсэн үг бөгөөд өөрөөр хэлбэл <"
+          },
+          {
+            "type": "code",
+            "text": "pre"
+          },
+          {
+            "type": "text",
+            "text": "> элемент нь хоосон зай, мөр шилжилт зэрэг бичиглэлийг шууд байгаагаар нь дамжуулдаг гэсэн үг юм."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/competent-bell-60sx9k?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-style",
+    "title": "HTML Style",
+    "navTitle": "HTML Style",
+    "legacyPath": "/cources/html/html-style",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "style"
+          },
+          {
+            "type": "text",
+            "text": "> атрибутад HTML-ийн загварыг тодорхойлж өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "style"
+          },
+          {
+            "type": "text",
+            "text": "> атрибутын бичиглэл буюу syntax нь дараах байдалтай байна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-ийн <"
+          },
+          {
+            "type": "code",
+            "text": "style"
+          },
+          {
+            "type": "text",
+            "text": "> атрибутад бичигдэж байгаа property болон value нь бүгд CSS-д хамаарах бөгөөд энэхүү хичээл дээр товчхон авч үзэх болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "CSS-ийн хичээлээс илүү дэлгэрэнгүй гүн судлах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дэвсгэр өнгө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д дэвсгэр өнгө нь "
+          },
+          {
+            "type": "code",
+            "text": "background-color"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт тодорхойлогддог бөгөөд HTML элементийн арын өнгийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/crazy-microservice-whpqh0?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Текстын өнгө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д текстийн өнгө нь "
+          },
+          {
+            "type": "code",
+            "text": "color"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт тодорхойлогддог бөгөөд HTML элементийн текстийн өнгийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/wonderful-dewdney-rtzxqs?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML фонт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д үсгийн фонтыг нь "
+          },
+          {
+            "type": "code",
+            "text": "font-family"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт тодорхойлогддог бөгөөд HTML элементийн үсгийн фонтыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/happy-wozniak-k75f2u?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Текстийн хэмжээ"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д текстийн хэмжээг "
+          },
+          {
+            "type": "code",
+            "text": "font-size"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт тодорхойлогддог бөгөөд HTML элементийн текстийн хэмжээг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/dry-firefly-px30il?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Текстийн хэмжээ"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д текстийг зэрэгцүүлэхэд "
+          },
+          {
+            "type": "code",
+            "text": "text-align"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт тодорхойлогддог бөгөөд HTML элементийн текстийг хэвтээ шугамын дагуу тодорхойлно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sad-cdn-3gzqwi?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-text",
+    "title": "HTML текст формат",
+    "navTitle": "HTML Text Formatting",
+    "legacyPath": "/cources/html/html-text",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д тусгай утгатай текстүүдийг тодорхойлдог элементүүд байдаг. Үүнд:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "b"
+          },
+          {
+            "type": "text",
+            "text": "> Тод текст"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "strong"
+          },
+          {
+            "type": "text",
+            "text": "> Чухал текст"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "i"
+          },
+          {
+            "type": "text",
+            "text": "> Налуу текст"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "em"
+          },
+          {
+            "type": "text",
+            "text": "> Тодруулсан текст"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "mark"
+          },
+          {
+            "type": "text",
+            "text": "> Тэмлэглэгдсэн текст"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "small"
+          },
+          {
+            "type": "text",
+            "text": "> Жижиг текст"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "del"
+          },
+          {
+            "type": "text",
+            "text": "> Утстгасан текст"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "ins"
+          },
+          {
+            "type": "text",
+            "text": "> Нэмсэн текст"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "sub"
+          },
+          {
+            "type": "text",
+            "text": "> Дэд текст"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<"
+          },
+          {
+            "type": "code",
+            "text": "sup"
+          },
+          {
+            "type": "text",
+            "text": "> Дээд текст"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML <b> ба <strong> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д текст тодруулахыг <"
+          },
+          {
+            "type": "code",
+            "text": "b"
+          },
+          {
+            "type": "text",
+            "text": "> элементэд тодорхойлдог бол чухал гэж үзсэн тохиолдолд <"
+          },
+          {
+            "type": "code",
+            "text": "strong"
+          },
+          {
+            "type": "text",
+            "text": "> элементэд тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/clever-wave-bmzip7?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <i> ба <em> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д налуу текстийг <"
+          },
+          {
+            "type": "code",
+            "text": "i"
+          },
+          {
+            "type": "text",
+            "text": "> элементэд тодорхойлдог бол илүү ач холбогдолтой гэж үзсэн тохиолдолд <"
+          },
+          {
+            "type": "code",
+            "text": "em"
+          },
+          {
+            "type": "text",
+            "text": "> элементэд тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/funny-hertz-92vg7q?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Хөтөч бидэнд хоорондоо бараг ялгаагүй зүйлийг харуулж байгаа боловч цаанаа <b> болон <i> нь тод болон налууг тодорхойлж байдаг бөгөөд <strong> болон <em> нь чухалыг тодорхойлж байна гэж ойлгодог байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML <small> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д жижиг текстийг <"
+          },
+          {
+            "type": "code",
+            "text": "small"
+          },
+          {
+            "type": "text",
+            "text": "> элементэд тодорхойлдог"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/lucid-snow-d1qnst?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <small> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д жижиг текстийг <"
+          },
+          {
+            "type": "code",
+            "text": "small"
+          },
+          {
+            "type": "text",
+            "text": "> элементэд тодорхойлдог"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/lucid-snow-d1qnst?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <mark> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д Тэмлэглэгдсэн текстийг <"
+          },
+          {
+            "type": "code",
+            "text": "mark"
+          },
+          {
+            "type": "text",
+            "text": "> элементэд тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nice-neumann-yy0fe4?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <del> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д устгасан текстийг <"
+          },
+          {
+            "type": "code",
+            "text": "del"
+          },
+          {
+            "type": "text",
+            "text": "> элементэд тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/serene-gates-0myjm5?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <sub> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д subscripted текстийг <"
+          },
+          {
+            "type": "code",
+            "text": "sub"
+          },
+          {
+            "type": "text",
+            "text": "> элементэд тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/lingering-bird-7u1eqi?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <sup> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д superscripted текстийг <"
+          },
+          {
+            "type": "code",
+            "text": "sup"
+          },
+          {
+            "type": "text",
+            "text": "> элементэд тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/compassionate-bassi-zspv9l?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-quotation",
+    "title": "HTML Quotation болон Citation элемент",
+    "navTitle": "HTML Quotation",
+    "legacyPath": "/cources/html/html-quotation",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өөр эх сурвалжаас иш татсан эсэхийг "
+          },
+          {
+            "type": "code",
+            "text": "<blockquote>"
+          },
+          {
+            "type": "text",
+            "text": " элемент нь догол мөрийг тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/eloquent-swartz-41djff?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <q> Short Quotations"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д богино хэмжээний ишлэлийг "
+          },
+          {
+            "type": "code",
+            "text": "<q>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/falling-frog-jj90he?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <abbr> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д товчлолыг "
+          },
+          {
+            "type": "code",
+            "text": "<abbr>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд тодорхойлдог. abbr гэдэг нь /товчлол-abbreviation/ гэсэг үгний товчлол юм."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/xenodochial-lalande-rz46uf?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <address> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д холбоо барих мэдээллийг "
+          },
+          {
+            "type": "code",
+            "text": "<address>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд тодорхойлдог. Тус элемент нь ихэнх хөтөч дээр налуу байдалтай харуулдаг."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/quirky-mendel-wjf7ih?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <cite> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д ямар нэгэн ажлын гарчгийг "
+          },
+          {
+            "type": "code",
+            "text": "<cite>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд тодорхойлдог. Тус элэемент нь ихэвчлэн налуу байдалтай байдаг."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/bold-borg-vdni2q?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML <bdo> элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д чиглэл өөрчлөхийг "
+          },
+          {
+            "type": "code",
+            "text": "<bdo>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд тодорхойлдог. Тус элементийг таны хөтөч дэмждэг бол доорх элемент баруунаас зүүн рүү бичигдэнэ."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/funny-http-gewp3w?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-comments",
+    "title": "HTML Comments",
+    "navTitle": "HTML Comments",
+    "legacyPath": "/cources/html/html-comments",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML кодонд тайлбар оруулах бичиглэл нь дараах хэлбэртэй байна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Тайлбар нь дэлгэцэд харагдахгүй. HTML кодыг тайлбарлахад ашиглана."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тайлбарын тусламжтай мэдэгдэл болон сануулгыг байнга авах боломжтой."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/mystifying-snow-mxb75m?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML кодыг тайлбар болгох боломжтой. Их хэмжээний код бичих үед алдаа гарах тохиолдол их гардаг."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/misty-bush-jlpee7?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-colors",
+    "title": "HTML Colors",
+    "navTitle": "HTML Colors",
+    "legacyPath": "/cources/html/html-colors",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д өнгийг урьдчилан тодорхойлсон нэр эсвэл RGB, HEX, HSL, RGBA, HSLA -ийн утгуудыг ашиглан тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Өнгийг нэрээр тодорхойлох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Aqua"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Lime"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "OrangeRed"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Yellow"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "RoyalBlue"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Purple"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Magenta"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "SlateGrey"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/trusting-brook-zeif1w?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Дэвсгэр өнгө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-ийн элементэд дэвсгэр өнгийг зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Энэ бол гарчиг"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ бол текст"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/jovial-easley-8lqd1x?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Текстийн өнгө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Текстийг хүссэн өнгөөр бичиж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Зөвлөгөө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Вэб сайт хийх нь сонирхолтой энгийн зүйл. Өдөр бүр бага багаар хичээлээ үзээд, сайтаа хөгжүүл... Нэг л өдөр та хамгийн хүчирхэг сайттай болсон байна"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML, СSS, JAVASCRIPT + Python хамгийн хүчирхэг хуудас бий болно"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/elegant-mccarthy-plffk7?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Хүрээний өнгө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-ийн элементийн хүрээнд өнгө зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Зөвлөгөө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Вэб сайт хийх нь сонирхолтой энгийн зүйл."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML, СSS, JAVASCRIPT + Python хамгийн хүчирхэг хуудас бий болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/elegant-mccarthy-plffk7?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Хүрээний өнгө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д өнгө нь RGB, HEX, HSL, RGBA болон HSLA -н эдгээрийн утгыг ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Жишээ нь \"slateblue\" өнгний хувьд авч үзвэл:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "rgb(106, 90, 205)"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "#6a5acd"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "hsl(248, 53%, 58%)"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өнгийг илүү тунгалга болгож болно. 40% болон 50%-ийн тунгалга болгож үзье."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "rgba(106, 90, 205, 0.4)"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "hsla(248, 53%, 58%, 0.5)"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/zealous-black-htv6jw?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-css",
+    "title": "HTML Css",
+    "navTitle": "HTML CSS",
+    "legacyPath": "/cources/html/html-css",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS - гэдэг нь Cascading Style Sheets гэсэн үгний товчлол юм."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS нь HTML-н элементүүдийг дэлгэцэд хэрхэн харагдахыг тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS нь маш их ажлыг хэмнэж өгдөг. Өөрөөр хэлбэл вэб сайтын маш олон хуудасны загварыг нэг газраас хянах боломжийг олгодог."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-г HTML-н элементэд гурван аргаар нэмж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Inline - Html-н элементэд style атрибутад нэг бүрчлэн бичиж өгөх"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Internal - "
+          },
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " tag-н элементэд "
+          },
+          {
+            "type": "code",
+            "text": "<style>"
+          },
+          {
+            "type": "text",
+            "text": " элементийг ашиглаж болно"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "External - CSS файл ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS файлыг HTML-д дуудаж оруулж ирж ашиглах нь хамгийн түгээмэл хэрэглэгддэг арга юм. Гэхдээ бид энэ хичээлээр зөвхөн туршиж үзэх болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Хэрэв та CSS-н талаа илүү дэлгэрэнгүй үзэхийг хүсвэл CSS сурцгаая А-Я хичээлийг үзнэ үү"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Inline Css"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Inline CSS нь нэг HTML элементэд өвөрмөц хэв маягтай харуулахд ихэвчлэн ашигладаг"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Inline CSS нь HTML "
+          },
+          {
+            "type": "code",
+            "text": "<style>"
+          },
+          {
+            "type": "text",
+            "text": "атрибутыг ашигладаг"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<h1>"
+          },
+          {
+            "type": "text",
+            "text": "элементийн текстийн өнгийг улаан болгож үзье"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/condescending-rui-52n4xx?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Internal Css"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML хуудасны хэв маягийг дотоод CSS ашиглан тодорхойлж болно, үүнийг Internal CSS гэдэг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дотоод CSS-ийг HTML хуудасны "
+          },
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " хэсэгт "
+          },
+          {
+            "type": "code",
+            "text": "<style>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд тодорхойлж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/misty-fast-nddzbk?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "External Css"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гадаад CSS нь олон HTML хуудасны загварыг тодорхойлдог бөгөөд ганц CSS файлаас вэб сайтын өнгө төрхийг өөрчилж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гадаад CSS-г ашиглахын тулд HTML хуудасны "
+          },
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " хэсэгт холболт хийнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/misty-fast-nddzbk?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-links",
+    "title": "HTML Links",
+    "navTitle": "HTML links",
+    "legacyPath": "/cources/html/html-links",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бүх вэб хуудас холбоостой байдаг. Холбоос нь нэг вэб хуудаснаас нөгөөд дамжих холболтыг хийж өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML Hyperlinks"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Холбоос дээр хулгана аваачихад гар болон хувьрах бөгөөд нэг дархад өөр хуудасруу шилжнэ."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Мэдэгдэл: Холбоос нь заавал текст байх албагүй, зураг эсвэл HTML элемент байж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML Syntax"
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hidden-fog-kymh3f?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Тэмдэглэл: Холбоосны сүүлийн slash / бичихгүй байж болно. slash / нь дэд хавтсыг илэрхийлдэг бөгөөд холбоос серверт ачаалахад автоматаар сүүлийн slash / үүсгэж дэд хавтсанд хандах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML Local Links"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тухай нэг Вэб сайт өөрийн хуудас хоорон дамжихыг локал холбоос гэж ойлгоно"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/priceless-snowflake-f8dvqh?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML Холбоос Target атрибут"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "target"
+          },
+          {
+            "type": "text",
+            "text": "атрибут нь холбосон хуудсыг хэрхэн яаж нээхийг зааж өгдөг. Үүнд:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "_blank"
+          },
+          {
+            "type": "text",
+            "text": " Холбосон хуудсыг шинэ цонх, tab-д нээнэ."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "_self"
+          },
+          {
+            "type": "text",
+            "text": " нь анхдагч утга бөгөөд холбосон хуудсыг өөр дээрээ нээнэ."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "_parent"
+          },
+          {
+            "type": "text",
+            "text": " вэб хуудсанд frame ашиглах үед parent frame хуудсыг ачаална."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "_top"
+          },
+          {
+            "type": "text",
+            "text": "Холбоос хуудсыг цонхонд тухайн цонхонд бүтэн ачаална."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/romantic-diffie-6q4py3?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML Image"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зургийг холбоос болгон ашиглах нь өргөн хүрээнд хэрэглэгддэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/busy-cloud-c2yql9?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Тэмдэглэл: border:0; Гэж зааж өгсөн нь Internet Explorer 9 болон түүнээс өмнөх хувьлбарууд автоматаар border авдаг тул утгыг нь 0 гэж зааж өгсөн болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Button Холбоос"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Button-г холбоос болгох ашиглахад JavaScript код нэмж өгдөг. Button дээр дархад яахыг JavaScript-д тодорхойлж өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/elegant-field-89ykq8?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Тэмдэглэл: JavaScript-ийн талаар илүү ихийг JavaScript-аас үзээрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Холбоост гарчиг өгч болно"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "title"
+          },
+          {
+            "type": "text",
+            "text": " атрибутад элемтентийн нэмэлт мэдээллийг зааж өгдөг. Хулганаа элемент дээр аваачих үз tooltip текст хэлбэрээр харуулдаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/cocky-meadow-tptxft?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-images",
+    "title": "HTML Images",
+    "navTitle": "HTML Images",
+    "legacyPath": "/cources/html/html-images",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зураг нь вэб хуудасны өнгө төрхийг гоё сайхан харагдуулдгаас гадна маш их мэдээлэл өгч чаддаг хүчирхэг хэрэгсэл юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML image syntax"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д зургийг <"
+          },
+          {
+            "type": "code",
+            "text": "img"
+          },
+          {
+            "type": "text",
+            "text": "> tag-д тодорхойлдог. <"
+          },
+          {
+            "type": "code",
+            "text": "img"
+          },
+          {
+            "type": "text",
+            "text": "> tag-д хаалтын tag байдаггүй. Зургийн байршлыг "
+          },
+          {
+            "type": "code",
+            "text": "src"
+          },
+          {
+            "type": "text",
+            "text": " атрибутад зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "html",
+        "code": "<img src=\"url\">"
+      },
+      {
+        "type": "heading",
+        "text": "Alt атрибут"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Вэб хуудсыг хэт удаан ачаалах, эсвэл зурагт ямар нэгэн алдаа гарсан тохиолдолд alt атрибутад зааж өгсөн зурагтай холбоотой текстийг дэлгэцэд харуулна. Өөрөөр хэлбэл "
+          },
+          {
+            "type": "code",
+            "text": "alt"
+          },
+          {
+            "type": "text",
+            "text": " атрибутын утга нь зургийг дүрсэлсэн текст байх ёстой."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зурагт ямар нэгэн алдаа гараагүй тохиолдол зөвхөн зураг дэлгэцэд харагдах болно"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/practical-boyd-hzwhvs?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Алдаа гарвал дараах байдалтай харагдана"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/purple-worker-66gg93?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Зургийн хэмжээ Өндөр ба Өргөн"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зургийн өндөр, өргөнийг тодорхойлохдоо "
+          },
+          {
+            "type": "code",
+            "text": "style"
+          },
+          {
+            "type": "text",
+            "text": " атрибутыг ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/distracted-mountain-5j9r3v?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эсвэл HTML-ийн өөрийн "
+          },
+          {
+            "type": "code",
+            "text": "width"
+          },
+          {
+            "type": "text",
+            "text": " ба "
+          },
+          {
+            "type": "code",
+            "text": "height"
+          },
+          {
+            "type": "text",
+            "text": " атрибутыг ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/quiet-haze-hp4pc5?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Анхаар: width ба height атрибут нь үргэж pixel-ээр тодорхойлогдсон байдаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Тэмдэглэл: Зургийн өргөн, өндрийг зааж өгч байхыг зөвлөж байна. Хэрэв зааж өгөхгүй бол таны хүссэнээс өөр хэмжээтэй дэлгэцэд харагдах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Өргөн, өндөр атрибутыг сонгох уу? Style-г сонгох уу?"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "width"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "height"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": "style"
+          },
+          {
+            "type": "text",
+            "text": " атрибутууд нь бүгд HTML-ийн атрибут юм. Өргөн ба өндрийг "
+          },
+          {
+            "type": "code",
+            "text": "style"
+          },
+          {
+            "type": "text",
+            "text": " атрибутад зааж өгч байхыг зөвлөж байна. Хэрвээ CSS-ээс зургийн хэмжээг өөрчилөх комманд өгвөл HTML атрибутад зааж өгсөн зургийн хэмжээ хүчингүй болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/elegant-oskar-fc4s3d?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Хөдөлгөөнт зураг"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML хөдөлгөөнт зургийг зөвшөөрдөг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/quirky-williamson-896jry?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Image Floating"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-ийн "
+          },
+          {
+            "type": "code",
+            "text": "float"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарыг ашиглан зургийг текстийн баруун эсвэл зүүн тал руу зэрэгцүүлж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/weathered-cookies-qwqvhg?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Background-image"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д бараг бүх элемент дэвсгэр зураг авдаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML нь дэвсгэр зургийг авахдаа CSS-ийн "
+          },
+          {
+            "type": "code",
+            "text": "background-image"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарыг ашиглана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дэвсгэр зургийг HTML элементэд авч үзье"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "style"
+          },
+          {
+            "type": "text",
+            "text": " атрибутыг ашиглан HTML элементэд дэвсгэр зураг авч үзье."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/competent-glade-ll2778?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Background repeat"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дэвсгэр зураг нь HTML элементээс жижиг бол зураг хэвтээ болон босоо тэнхлэгт давтдаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/condescending-snowflake-zmz3h9?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "background-repeat"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарын тусламжтайгаар давталтаас татгалзаж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "жишээ:"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/shy-glade-9hsr65?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Background cover"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Таны оруулсан дэвсгэр зураг давталт ашиглахгүй HTML элементийг бүхэлд нь хамрахыг хүс байвал "
+          },
+          {
+            "type": "code",
+            "text": "background-size"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт хамрах утгыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/broken-shadow-7n9vkj?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Background Stretch"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Таны оруулсан дэвсгэр зураг элементийг бүхэлд нь давталтгүй хамрах өөр нэг арга бол "
+          },
+          {
+            "type": "code",
+            "text": "background-size"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт хамрах утгыг 100% 100% гэж урт болон өргөнийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/friendly-frog-957gvv?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-class",
+    "title": "HTML Class",
+    "navTitle": "HTML Class",
+    "legacyPath": "/cources/html/html-class",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д класс атрибут нь ижил загвартай элементүүдийн загварыг тодорхойлдог. CSS-д классыг тодорхойлохдоо (.) тэмдэгтийн араас классын нэрийг бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энд нэг ижил загвартай хоёр <"
+          },
+          {
+            "type": "code",
+            "text": "div"
+          },
+          {
+            "type": "text",
+            "text": "> элементээр жишээ авч үзье."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/crazy-joji-n357l3?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Inline элементэд класс атрибутын хэрэглээ"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "class"
+          },
+          {
+            "type": "text",
+            "text": " атрибутыг inline элементэд хэрэглэж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/romantic-platform-vs63d2?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Multiple Classes"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML класс нь нэгээс олон утга авч болно. Нэгээс олон утгыг авахдаа классын нэр хооронд хоосон зай авна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sad-ride-776rxn?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Жишээн дээр h1 нь \"zurwas\" болон \"garchig\" класст хаарч байгаа бол h2 нь зөвхөн \"zurwas\" класст хамаарч байгааг анзаарна уу."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хоёр өөр tag нэг классыг ашиглаж болно"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML хөдөлгөөнт зургийг зөвшөөрдөг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/objective-kalam-hjmjjh?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Javascript-д Класс атрибутыг ашиглах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Классын нэрийг ашиглан Javascript-ийн тодорохой даалгаварыг гүйцэтгэж болно"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Классын нэрийг ашиглан Javascript-ийн тодорохой даалгаварыг гүйцэтгэж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэглэгч товчлуур дээр дархад \"zurwas\" гэсэн нэртэй бүх классыг нууж болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/cool-tree-97m922?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-id",
+    "title": "HTML Id",
+    "navTitle": "HTML id",
+    "legacyPath": "/cources/html/html-id",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элемент дотор оо "
+          },
+          {
+            "type": "code",
+            "text": "id"
+          },
+          {
+            "type": "text",
+            "text": " атрибут нь дахин давтагдашгүй байна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS болон JavaScript нь "
+          },
+          {
+            "type": "code",
+            "text": "id"
+          },
+          {
+            "type": "text",
+            "text": " атрибутын утгыг ашиглан тодорхой даалгаврыг гүйцэтгэж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "СSS-д "
+          },
+          {
+            "type": "code",
+            "text": "id"
+          },
+          {
+            "type": "text",
+            "text": " атрибутыг # тэмдэгтийн араас элементийн нэрийг өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-ийн style элементэд id атрибутыг хэрэглэж үзье."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sleepy-murdock-l2hds8?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Class болон Id-н ялгаа"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Класс нь хэд хэдэн элементэд хэрэглэж байхад, HTML элементдэх дан элемент бүр нь дахин давтагдашгүй "
+          },
+          {
+            "type": "code",
+            "text": "id"
+          },
+          {
+            "type": "text",
+            "text": "-тай байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/musing-panini-mmtkjs?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScrpit-д Id атрибутыг ашиглах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScrpit нь "
+          },
+          {
+            "type": "code",
+            "text": "getElementById()"
+          },
+          {
+            "type": "text",
+            "text": " функцийн тусламжтай тодорхой ID тай элементэд нэвтрэх боломжтой."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/fervent-leavitt-zvwph6?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Жишээн дээр h1 нь \"zurwas\" болон \"garchig\" класст хаарч байгаа бол h2 нь зөвхөн \"zurwas\" класст хамаарч байгааг анзаарна уу."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хоёр өөр tag нэг классыг ашиглаж болно"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML хөдөлгөөнт зургийг зөвшөөрдөг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/objective-kalam-hjmjjh?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Javascript-д Класс атрибутыг ашиглах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Классын нэрийг ашиглан Javascript-ийн тодорохой даалгаварыг гүйцэтгэж болно"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Классын нэрийг ашиглан Javascript-ийн тодорохой даалгаварыг гүйцэтгэж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэглэгч товчлуур дээр дархад \"zurwas\" гэсэн нэртэй бүх классыг нууж болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/cool-tree-97m922?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-iframe",
+    "title": "HTML Iframe",
+    "navTitle": "HTML Iframe",
+    "legacyPath": "/cources/html/html-iframe",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Iframe нь вэб хуудсанд өөр вэб хуудсыг харуулна."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "bytecode-smoky.vercel.app",
+        "src": "https://bytecode-smoky.vercel.app/"
+      },
+      {
+        "type": "heading",
+        "text": "Iframe Бичиглэл /Syntax/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML нь iframe-г iframe <"
+          },
+          {
+            "type": "code",
+            "text": "iframe"
+          },
+          {
+            "type": "text",
+            "text": ">tag-д тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "html",
+        "code": "<iframe src='URL'></iframe>"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "src"
+          },
+          {
+            "type": "text",
+            "text": " атрибутад вэб хуудасны холбоос хаягийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Iframe Өндөр ба Өргөн"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Iframe-д өндөр ба өргөнийг "
+          },
+          {
+            "type": "code",
+            "text": "height"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": "width"
+          },
+          {
+            "type": "text",
+            "text": "th атрибутад зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өргөн ба Өндрийн анхны утга нь цэг буюу пиксел байна"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/tender-ioana-6kgtpl?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эсвэл өндөр ба өргөнийг CSS-ийн style атрибутад зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өргөн ба Өндрийн анхны утга нь цэг буюу пиксел байна"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/quirky-thunder-n4qjfq?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Iframe-н Хүрээг арилгах /Remove the Border/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Iframe-н анхдаг утга нь border буюу хүрээтэй байдаг бөгөөд хүрээг CSS-н "
+          },
+          {
+            "type": "code",
+            "text": "border"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанараар арилгах буюу өөрчилж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хүрээг арилгаж үзье."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nervous-elgamal-kwdrzr?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хүрээг өөрчилж үзье"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hardcore-gates-hcs8lq?fontsize=14&hidenavigation=1&theme=dark&ediitorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Iframe - Target for a Link"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Iframe нь холбоосыг ачаалж чадна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Ингэхийн тулд <"
+          },
+          {
+            "type": "code",
+            "text": "a"
+          },
+          {
+            "type": "text",
+            "text": "> tag-н "
+          },
+          {
+            "type": "code",
+            "text": "target"
+          },
+          {
+            "type": "text",
+            "text": " атрибутад "
+          },
+          {
+            "type": "code",
+            "text": "iframe"
+          },
+          {
+            "type": "text",
+            "text": "-н name атрибутын утгыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хүрээг арилгаж үзье."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sad-ully-3kyfln?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-js",
+    "title": "HTML JavaScript",
+    "navTitle": "HTML JavaScript",
+    "legacyPath": "/cources/html/html-js",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript нь HTML-г динамик, интерактив болгодог."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "script"
+          },
+          {
+            "type": "text",
+            "text": " нь клиент талын хэл бөгөөд HTML-д <"
+          },
+          {
+            "type": "code",
+            "text": "script"
+          },
+          {
+            "type": "text",
+            "text": "> tag-д тодорхойлогдоно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эсвэл бид "
+          },
+          {
+            "type": "code",
+            "text": "src"
+          },
+          {
+            "type": "text",
+            "text": " атрибутыг ашиглан гадна байрлах нь скрипт файлыг ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элементийг сонгохын тулд JavaScript нь ихэвчилэн "
+          },
+          {
+            "type": "code",
+            "text": "document.getElementById()"
+          },
+          {
+            "type": "text",
+            "text": " функцийг ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "test гэсэн id-тай элементэд \"Энэ бол JavaScript\" текстийг бичиж үзье."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/stoic-bash-r64wc2?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "JavaScript-ийн боломжоос сонирхвол"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "JavaScript юу хийж чаддаг вэ? Товчхон жишээнээс үзье."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML-ийн контентыг өөрчилж чадна"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/crazy-sara-shgg6c?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML-элементийн загварыг өөрчилж чадна"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/compassionate-water-hckn6p?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-filePath",
+    "title": "HTML Файлын байршил",
+    "term": "File Paths",
+    "navTitle": "HTML File Paths",
+    "legacyPath": "/cources/html/html-filePath",
+    "blocks": [
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "type": "text",
+              "text": "Код"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Тайлбар"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "type": "text",
+                "text": "<img src=\"zurag.jpg\">"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "zurag.jpg файл болон файлыг дуудсан HTML хуудас нэг хавтсанд байна"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "<img src=\"img/zurag.jpg\">"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "HTML хуудас байрлаж буй хавтсанд байрлах img хавтсанд zurag.jpg файл байна"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "<img src=\"/img/zurag.jpg\">"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Вэб сайтын үндсэн хэсэн буюу index.html байрлаж буй хавтсанд байрлах img хавтсанд zurag.jpg файл байна"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "text",
+                "text": "<img src=\"../zurag.jpg\">"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "HTML файл байрлаж буй хавтастай зэрэгцэн zurag.jpg файл байрлаж байна"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML Файлын зам /File Paths/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Вэб сайт нь хэд хэдэн хавтсанд файлуудаа ангилан байршуулж хадгалдаг бөгөөд тухайн хуудсанд шаардлагатай файлыг дээрх хэлбэрээр File Paths буюу файлын замыг зааж өгч ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "File Paths-г дараах файлуудтай холбоход ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Вэб хуудас /HTML файл/"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "css файл /Загварыг тодорхойлох/"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "js файл /JavaScript файл/"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "images Файл /Зургийн файл/"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Интернет файлын зам /Absolute File Paths/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "URL хаягаар файлын замыг зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/green-voice-y4mmvj?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-head",
+    "title": "HTML Толгой хэсэг",
+    "term": "Head",
+    "navTitle": "HTML Head",
+    "legacyPath": "/cources/html/html-head",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML "
+          },
+          {
+            "type": "code",
+            "text": "head"
+          },
+          {
+            "type": "text",
+            "text": " элемент нь метадата өгөгдлийг агуулдаг ба "
+          },
+          {
+            "type": "code",
+            "text": "html"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": "body"
+          },
+          {
+            "type": "text",
+            "text": " элементийн хооронд бичигдэнэ."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML метадата гэдэг таны HTML хуудасны тухай өгүүлнэ. Метадата нь дэлгэцэд харагдахгүй."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Метадатад HTML хуудасны нэр, загвар, скрипт,... болон бусад мэдээллийг тодорхойлно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "html",
+        "code": "<title>, <style>, <meta>, <link>, <script>, болон <base> тагуудад мета өгөгдлийг зааж өгнө."
+      },
+      {
+        "type": "heading",
+        "text": "HTML Title элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<title>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд HTML хуудасны гарчгийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Гарчгийг зааж өгснөөр интернет хөтчийн таб-д гарчиг гарч ирнэ."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Гарчгийг зааж өгснөөр favorites-д хуудсыг нэмж болно."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Гарчгийг зааж өгснөөр хайлтын системийн илэрцэд тухайн хуудасны гарчгийг харуулах болно"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/inspiring-hill-mqq456?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML Style элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<style>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд тухайн HTML хуудасны элементийн загварыг тодорхойлно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/adoring-elion-q3ldpk?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML meta элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<meta>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд хуудасны тайлбар, түлхүүр үг, зохиогч болон бусад өгөгдлийг зааж өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hidden-lake-k2cc7f?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "HTML Base элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<base>"
+          },
+          {
+            "type": "text",
+            "text": " элемент нь хуудасны бүх холбоосын "
+          },
+          {
+            "type": "code",
+            "text": "target"
+          },
+          {
+            "type": "text",
+            "text": " утгыг тодорхойлно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/admiring-firefly-9ywtfq?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "html-layout",
+    "title": "HTML Зохион байгуулалт",
+    "term": "Layout",
+    "navTitle": "HTML Layout",
+    "legacyPath": "/cources/html/html-layout",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "html-д вэб хуудсыг зохион байгуулдаг үндсэн таван арга байдаг бөгөөд эдгээр нь өөрийн гэсэн давуу болон сул талуудтай байдаг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "HTML tables"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CSS float"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CSS flexbox"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CSS framework"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "CSS grid"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "HTML Table"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Table элементийг ашиглан HTML хуудсыг зохион байгуулж болно. Гэвч тодорхой хугацааны дараа бид вэб хуудсанд жижигхэн өөрчлөлт оруулах, хуудсыг бага багаар сайжруулах хэрэгцээ гардаг бөгөөд энэ үед л table элементээр зохион байгуулсан вэб хуудас маань том асуудал болдог. Жишээ нь таны оруулсан жижигхэн өөрчлөлт HTML хуудсыг бүхэлд нь өөрчлөх, хүсээгүй үр дүнг үзүүлэх, кодыг эвдэх зэрэг том асуудал болон хувирдаг. Иймд table элементийг хүснэгтэн мэдээлэлд ашиглаж байхыг зөвлөж байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Frameworks"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML хуудасны зохион байгуулалтыг бэлэн framework ашиглаж хурдан хийж болно. HTML, CSS, JavaScript-ийн тусламжтайгаар бид өөрийн гэсэн framework-г хийж чадна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Floats"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-ийн Float шинж чанрыг ашиглан HTML хуудасны зохион байгуулалтыг хийх бүрэн боломжтой. CSS-н хичээлээс Float болон Clear шинж чанарыг илүү сайн судлаарай."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/mystifying-bird-pc7xx8?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Flexbox"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS Flexbox нь HTML-хуудсыг зохион байгуулах зорилготой сүүлд CSS3 дээр гарсан шинж чанар юм."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бид вэб хуудсыг компьютер, гар утас, таб, ... гэх мэт маш олон төхөөрөмжөөс үздэг болоод удаж байна. Тэгвэл эдгээр асуудлыг шийдвэрлэхээр flexbox шинж чанар хийгдсэн гэж ойлгож болно. flexbox ашиглан ямар төхөөрөмж дээр таны вэб хуудас хэрхэн харагдахыг урьдчилан тооцоолох боломжтой юм. flexbox нь Internet explorer 10 болон түүнээс өмнөх хувилбар дээр ажиллахгүйг анхаарна уу."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/summer-browser-rhsdqk?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Grid view"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS Grid view нь модульд мөр ба багануудыг агуулсан бөгөөд float шинж чанрыг ашиглах шаардллаггүй зохион байгуулалтын систем юм."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS Grid view мөн адил сүүлд гарсан модуль учир internet explorer 10 болон Edge 15 өөс өмнөх хувилбарууд дээр ажиллахгүй."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Манай санд тун удахгүй орох CSS сурцгаая А-Я хичээлээс үзнэ үү."
+          }
+        ]
+      }
+    ]
+  }
+]

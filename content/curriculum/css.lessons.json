@@ -1,0 +1,6425 @@
+[
+  {
+    "slug": "css-syntax",
+    "title": "CSS Бичиглэл",
+    "term": "Syntax",
+    "navTitle": "CSS Бичиглэл",
+    "legacyPath": "/cources/css/css-syntax",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-н бичиглэлийн дүрэм нь Selector буюу Сонгогч, Declaration буюу тунхаг гэсэн хоёр блокоос бүрдэнэ."
+          }
+        ]
+      },
+      {
+        "type": "diagram",
+        "id": "css-syntax"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элементийн загвар буюу Style-г өөрчлөх үед Selector-т зааж өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Declaration буюу Тунхаглалын хэсэгт нэг буюу түүнээс олон тунхаглалыг цэг таслалаар тусгаарлан шинж чанарт утгыг зааж өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д Declaration буюу Тунхаглал нь үргэлж цэг таслалаар төгсдөг бөгөөд суман хаалтад бичдэг .xj"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хуудасны бүх <p> элементийг голлууж, дэвсгэр өнгө өгч үзье"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/stoic-jepsen-hztrj5?fontsize=14&hidenavigation=1&theme=darkdark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-selector",
+    "title": "CSS Сонгогч",
+    "term": "Selector",
+    "navTitle": "CSS Selector",
+    "legacyPath": "/cources/css/css-selector",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Загварыг нь өөрчлөхийг хүсч буй HTML элементүүдийг CSS selelctor нь олж өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS элемент сонгох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элементийн нэрийг үндэслэн элементийг сонгож болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хуудасны бүх <h1> элементийг голлууж, дэвсгэр өнгө өгч үзье."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/broken-mountain-vtm6h6?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Id сонгогч /Id Selector/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "id selector буюу id сонгогч нь тодорхой элементийг сонгохын тулд HTML-н id атрибутыг ашигладаг.HTML-н id элемент нь дахин давхардахгүй гэсэн утгатай байдаг тул id selector нь дахин дахардахгүй нэг элементийг сонгоход ашиглагддаг!Тухайн ID-тай элементийг сонгохын тулд /#/ тэмдэгтийг оруулаад элеметнийн ID-г залгаж оруулна"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/suspicious-bas-jdkmzc?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: ID-н нэр тоогоор эхэлж болохгүйг анхаарна уу!"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS CSS class сонгогч /Class selector/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Class selector нь HTML классын тодорхой шинж чанартай элементүүдийг сонгодог.Тодорхой класстай элементийг сонгохын тулд /./ тэмдэгтийг бичиж HTML классын нэрийг оруулна!"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hopeful-grass-cmtkcj?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML хуудасны тодорхой элементүүдэд class-г нөлөөлөх ёстой гэж зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зөвхөн "
+          },
+          {
+            "type": "code",
+            "text": "<p>"
+          },
+          {
+            "type": "text",
+            "text": " tag-н дэвсгэр өнгө болон тесктийг голлуулах болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/black-wood-hvjsgs?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элемент нь олон class-т хамаарч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/youthful-alex-4n9rjf?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Class-н нэр тоогоор эхэлж болохгүйг анхаарна уу!"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Нийтээр нь сонгох /Universal Selector/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Universal Selector нь HTML хуудасны бүх элементүүдийг / * / тэмдэгтээр сонгодог."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML хуудасны бүх элементийн дэвсгэр өнгийг шар болгож текстийг голд байрлуулж үзье."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/awesome-cherry-lh9kkr?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Бүлэглэж сонгох /Grouping Selector/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элементүүдийг ижил загвартай болгох үед бүлэглэж болно.Доорх CSS кодыг хархад бүгд ижил хэв маягтай харагдаж байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "code",
+        "language": "html",
+        "code": "\"\n    <h3>GeeksforGeeks Code</h3>\n    <CopyBlock\n      text=\"print('GeeksforGeeks')\"\n      language='python'\n      showLineNumbers={true}\n      wrapLines\n      theme={dracula}\n    />\n    <style>\n      h1, h2, p {\n        background-color: yellow;\n        text-align: center;\n        color: red;\n      }\n    </style>\n  \""
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дээрх CSS кодыг хархад бүгд ижил хэв маягтай байгаа тул selector бүрийг таслалаар тусгаарлан бүлэглэж кодын бичиглэлийг багасгаж үзье."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/late-brook-pd739q?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-html-to-css",
+    "title": "CSS-г HTML-д хэрхэн нэмэх вэ?",
+    "navTitle": "CSS-г HTML-д хэрхэн нэмэх вэ?",
+    "legacyPath": "/cources/css/css-html-to-css",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Browser буюу интернет хөтөч Style sheet-г уншихад HTML хуудсанд зааж өгсөн форматын дагуу унших болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Inline - Html-н элементэд style атрибутад нэг бүрчлэн бичиж өгөхInternal - "
+          },
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " tag-н элементэд "
+          },
+          {
+            "type": "code",
+            "text": "<style>"
+          },
+          {
+            "type": "text",
+            "text": " элементийг ашиглаж болноExternal - CSS файл ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Inline CSS"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Inline CSS нь нэг HTML элементэд өвөрмөц буюу бусдаас ялгаатай хэв маягийг харуулахад ихэвчлэн ашигладаг.Inline CSS нь HTML-н "
+          },
+          {
+            "type": "code",
+            "text": "<style>"
+          },
+          {
+            "type": "text",
+            "text": " атрибутыг ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээлбэл:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<h1>"
+          },
+          {
+            "type": "text",
+            "text": " элементийн текстийн өнгийг улаан болгож үзье"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/cranky-lederberg-pf7qhq?fontsize=14&hidenavigation=1&theme=dark"
+      },
+      {
+        "type": "heading",
+        "text": "Internal CSS"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML хуудасны хэв маягийг дотоод CSS ашиглан тодорхойлж болно, үүнийг Internal CSS гэдэг.Дотоод CSS-г HTML хуудасны "
+          },
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " хэсэгт "
+          },
+          {
+            "type": "code",
+            "text": "<style>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд тодорхойлж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээлбэл:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<h1>"
+          },
+          {
+            "type": "text",
+            "text": " элементийн текстийн өнгийг улаан болгож үзье"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/frosty-butterfly-43try8?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "External CSS"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гадаад CSS нь олон HTML хуудасны загварыг тодорхойлдог бөгөөд ганц CSS файлаас вэб сайтын өнгө төрхийг өөрчилж болно.Гадаад CSS-г ашиглахын тулд HTML хуудасны "
+          },
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " хэсэгт холболт хийнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээлбэл:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/cool-firefly-563nhf?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гадаад CSS-г дурын текст editor дээр хөгжүүлж болох бөгөөд ямар нэгэн HTML код агуулдаггүй мөн .css өргөтгөлтэй хадгалагддаг болохыг дээрх жишээнээс /href=\"/static/csss/style.css\"/ анзаарсан биз ээ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "html",
+        "code": "body {\n  background-color: Violet;\n}\nh1 {\n  color: red;\n}\np {\n  color: yellow;\n}"
+      }
+    ]
+  },
+  {
+    "slug": "css-comments",
+    "title": "CSS Тайлбар",
+    "term": "Comments",
+    "navTitle": "CSS Comments",
+    "legacyPath": "/cources/css/css-comments",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Comment нь кодыг тайлбарлахад ашигладаг бөгөөд хэсэг хугацааны дараа кодыг засварлахад чухал үүрэг гүйцэтгэдэг юм.CSS-д comment-г /* Энэ бол сomment */ гэж бичдэг"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "code",
+        "language": "html",
+        "code": "  <style>\n/* нэг мөр тайлбар оруулсан байна */\np {\n  color: green;\n}\n</style>"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тухайн кодын мөрний араас залгуулж тайлбар бичиж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "code",
+        "language": "html",
+        "code": "<style>\np {\n  color: green; /* нэг мөр тайлбар оруулсан байна*/\n}\n</style>"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Мөн CSS кодод олон мөр тайлбар бичиж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "code",
+        "language": "html",
+        "code": "<style>\n/* Энд олон\nмөр тайлбар\nоруулсан байна*/\np {\n  color: green;\n}\n</style>"
+      }
+    ]
+  },
+  {
+    "slug": "css-color",
+    "title": "CSS Өнгө",
+    "term": "Color",
+    "navTitle": "CSS Color",
+    "legacyPath": "/cources/css/css-color",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д өнгийг урьдчилан тодорхойлсон нэр эсвэл RGB, HEX, HSL, RGBA, HSLA -ийн утгуудыг ашиглан тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Өнгийг нэрээр тодорхойлох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өнгийг нэрээр тодорхойлж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Tomato"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Orange"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "DodgerBlue"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "MediumSeaGreen"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Gray"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "SlateBlue"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Violet"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "LightGray"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/amazing-silence-h6cgjl?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Дэвсгэр өнгө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-ийн элементэд дэвсгэр өнгийг зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ бол гарчиг"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ бол текст"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээлбэл:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/gracious-almeida-kf58wr?fontsize=14&hidenavigation=1&theme=dark"
+      },
+      {
+        "type": "heading",
+        "text": "Текстийн өнгө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Текстийг хүссэн өнгөөр бичиж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Зөвлөгөө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Вэб сайт хийх нь сонирхолтой энгийн зүйл. Өдөр бүр бага багаар хичээлээ үзээд, сайтаа хөгжүүл... Нэг л өдөр та хамгийн хүчирхэг сайттай болсон байна"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML, СSS, JAVASCRIPT + Python хамгийн хүчирхэг хуудас бий болно"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээлбэл:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/stoic-brown-5mtsfg?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Хүрээний өнгө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-ийн элементийн хүрээнд өнгө зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Зөвлөгөө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Вэб сайт хийх нь сонирхолтой энгийн зүйл."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML, СSS, JAVASCRIPT + Python хамгийн хүчирхэг хуудас бий болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээлбэл:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nice-gwen-srhj2x?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Өнгөний утгууд"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML-д өнгө нь RGB, HEX, HSL, RGBA болон HSLA -н эдгээрийн утгыг ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Жишээ нь \"slateblue\" өнгний хувьд авч үзвэл:"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "rgb(106, 90, 205)"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "#6a5acd"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "hsl(248, 53%, 58%)"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өнгийг илүү тунгалга болгож болно. 40% болон 50%-ийн тунгалга болгож үзье."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "rgba(106, 90, 205, 0.4)"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "hsla(248, 53%, 58%, 0.5)"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээлбэл:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/quiet-monad-34yg6m?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-bg",
+    "title": "CSS Дэвсгэр",
+    "term": "Backgrounds",
+    "navTitle": "CSS Background",
+    "legacyPath": "/cources/css/css-bg",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-н арын дэвсгэрийг Background property шинж чанарт тодорхойлдог.CSS-д Background property буюу дэвсгэрийн шинж чанарыг дараах бүлэгт хуваадаг"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "background-color"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "background-image"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "background-repeat"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "background-attachment"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "background-position"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Background-color"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "background-color"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт элементийн дэвсгэр өнгийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/strange-estrela-yzym2z?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "HTML элемент тус бүрд дэвсгэр өнгө зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/blissful-sun-xsqvxs?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Background-image"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Элементийн арын дэвсгэр зургийг background-image шинж чанарт зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/quizzical-paper-mpj8td?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зөвлөмж: Арын дэвсгэр зургийг зөв сонгохгүй бол текстийн харагдах байдлыг алдагдуулдаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Background-repeat"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "background-color"
+          },
+          {
+            "type": "text",
+            "text": " -н анхны утга нь хэвтээ болон босоо тэнхлэгт давтсан байдаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/gifted-ramanujan-trtvgt?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зарим тохиолдолд зөвхөн хэвтэй эсвэл босоо тэнхлэгт давтвал илүү тохиромжтой байдаг. Энэ тохиолдолд "
+          },
+          {
+            "type": "code",
+            "text": "background-repeat: repeat-x;"
+          },
+          {
+            "type": "text",
+            "text": " гэж зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/late-morning-yxpgfq?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Босоо буюу y тэнхлэгт давтаж үзвэл."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/priceless-danny-ldxsz5?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Background-repeat: no-repeat"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дэвсгэр зургийг давталтгүй харуулах боломжтой. "
+          },
+          {
+            "type": "code",
+            "text": "background-repeat"
+          },
+          {
+            "type": "text",
+            "text": "-д no-repeat шинж чанарыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/elated-payne-lgh7sw?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дээрх жишээнд дэвсгэр зураг болон текст нь давхардсан байрлалтай тул текстийг уншигдахад төвөгтэй байна. Тэгвэл дэвсгэр зургийн байршлыг зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Background-position"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "background-position"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт дэвсгэр зургийн байрлалыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/serene-borg-6z9s5w?file=/index.html:0-270?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Background Attachment"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "background-attachment"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт дэвсгэр зураг fixed буюу тогтмол, scroll буюу гүйдэг байхыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "fixed шинж чанарыг ашиглаж үзье"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hidden-tree-6t6jjr?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "scroll шинж чанарыг ашиглаж үзье"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/funny-diffie-mcc7x9?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Background Shorthand"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Кодын бичиглэлийг багасгахын тулд өмчид нь бүх үдсэн шинж чанарыг зааж өгч болно. Үүнийг Shorthand гэж нэрлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "background-н бүх үндсэн шинж чанарыг background-д зааж үзье"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/strange-feather-cwd47s?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-border",
+    "title": "CSS Хүрээ",
+    "term": "Border",
+    "navTitle": "CSS Border",
+    "legacyPath": "/cources/css/css-border",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS border нь элементийн хил хязгаарын өргөн, өнгөний хэв маягийг тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бүх талд хүрээ хийв"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зөвхөн доод талд хүрээ хийв"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хүрээний буланд радиус хийв"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хүрээнд дэвсгэр өнгө хийв"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Border Style"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "border-style"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт хүрээний хил ямар харагдахыг зааж өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/optimistic-kare-n4grn4?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Хүрээний өргөн /Border width/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "border-width"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт хүрээний хилийн өргөнийг зааж өгдөг. Хүрээний өргөний хэмжээг (px, pt, cm, em гэх мэт) хэмжих нэгжээр зааж өнгө. Эсвэл урьдчилсан тодорхойлсон thin, medium, thick гэсэн гурван янзын хэмжээг ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/fancy-feather-t3prpj?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Хүрээний талуудын өргөн /Specific Side Widths/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "border-width"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт хүрээний дөрвөн талын өргөнийг өөр өөрөөр зааж өгч болно. Дараалал нь (Дээд тал, Баруун тал, Доод тал, Зүүн тал)"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nostalgic-meitner-h9lql6?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Хүрээний өнгө /Border Color/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "border-color шинж чанарт хүрээний өнгийг тодорхойлж өгдөг"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өнгөний төрлүүд:"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "name \"red\""
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HEX - \"#ff0000\""
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "RGB - \"rgb(255,0,0)\""
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "HSL - \"hsl(0, 100%, 50%)\""
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "transparent"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Хэрэв хүрээний өнгийг зааж өгөөгүй бол элементийн өнгийг өвлөн авах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/upbeat-raman-r2fc92?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Дөрвөн талын өнгө"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "border-color"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт дөрвөн талын хүрээний өнгийг өөр өөрөөр зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/gifted-currying-pdhysk?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS HEX утга"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "border-color"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт HEX буюу hexadecimal утга ашиглан өнгө зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/optimistic-darkness-59tklt?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS RGB утга"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "border-color"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт RGB утга ашиглан өнгө зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/determined-night-g96jjq?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS HSL утга"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "border-color"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт HSL утга ашиглан өнгө зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/wizardly-dijkstra-h983n9?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Хүрээний талууд"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д хүрээний талуудыг тус бүрээр нь зааж өгөх шинж чанар байдаг. (top, right, botoom, left)"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/epic-agnesi-s5k4pc?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хүрээний хоёр тал нь адил байх тохиолдолд товч бичиглэл ашиглаж болно"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/eager-tereshkova-h5jq6k?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Богино бичиглэл /Shorthand/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Кодын бичиглэлийг багасгахын тулд өмчлөгч буюу border-т шинж чанаруудыг нэг мөрөнд зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/purple-water-gd7g89?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Border-left"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/friendly-butterfly-jrq4t3?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Border-bottom"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/empty-pine-ddvs9q?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Хүрээний радиус /Rounded Borders/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "border-radius"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарт хүрээний буланг дугуй хэлбэртэй болгох утгыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/jovial-thunder-qpcf99?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-margins",
+    "title": "CSS Margins",
+    "navTitle": "CSS Margins",
+    "legacyPath": "/cources/css/css-margins",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гадна талаас 70px зай авлаа"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Individual Sides"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS нь margin-г тал бүрээс нь тодорхойлох шинж чанаруудтай байдаг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "margin-left"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "margin-right"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "margin-top"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "margin-bottom"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бүх margin-н шинж чанарууд дараах утгатай байна."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "auto - хөтөч margin-г автоматаар тооцоолно."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "% - margin авах зайг %-аар зааж өгч болно."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "урт - px, pt, cm, гэм мэт хэмжих нэгжээр зааж өгч болно."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "inherit - margin зайг эцэг элементээс удамшуулж болно."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Сөрөг утгыг зөвшөөрөхгүй болохыг анхаарна уу."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/vibrant-cookies-w25v3m?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв "
+          },
+          {
+            "type": "code",
+            "text": "margin"
+          },
+          {
+            "type": "text",
+            "text": " дараах гурван утгатай байвал."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "1. дээрээс 20px"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2. баруун болон зүүн талаас 40px"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3. доороос 80px зай авна гэсэн үг юм."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/distracted-thunder-kmlw7t?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв "
+          },
+          {
+            "type": "code",
+            "text": "margin"
+          },
+          {
+            "type": "text",
+            "text": " дараах хоёр утгатай байвал."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "margin: 20px 40px;"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "1. дээрээс болон доороос 20px"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2. баруун болон зүүн талаас 40px зай авна гэсэн үг юм."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/beautiful-shamir-l4ldsw?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв "
+          },
+          {
+            "type": "code",
+            "text": "margin"
+          },
+          {
+            "type": "text",
+            "text": " дараах нэг утгатай байвал."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "margin: 40px"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "1. Бүх талаас 40px зай авна гэсэн үг юм"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/patient-sun-fzgrwx?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Auto Value"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв та "
+          },
+          {
+            "type": "code",
+            "text": "margin"
+          },
+          {
+            "type": "text",
+            "text": "-д "
+          },
+          {
+            "type": "code",
+            "text": "auto"
+          },
+          {
+            "type": "text",
+            "text": " гэсэн утгыг зааж өгвөл элемент нь өөрт заасан өргөнийг авч агуулгын хамт голлох буюу баруун болон зүүн талаас ижил зайг автоматаар авах болно. /Хэвтээ тэнхлэгт/"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/optimistic-sutherland-8k7kjj?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "The inherit Value"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS нь эцэг элементийн шинж чанарыг удамшуулж авч чадна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/lively-bush-7lylgf?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-padding",
+    "title": "CSS Padding",
+    "navTitle": "CSS Padding",
+    "legacyPath": "/cources/css/css-padding",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "padding: 70px зай авлаа"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Padding"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанар нь тухайн элементийн агуулж буй контент болон элемент хүрээний хооронд авч буй зай юм.CSS-н тусламжтай баруун, зүүн, дээд, доод талуудаас тус бүр өөр өөр зай авахаар тохируулж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Padding Individual Sides"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS нь "
+          },
+          {
+            "type": "code",
+            "text": "Padding"
+          },
+          {
+            "type": "text",
+            "text": "-г тал бүрээс нь тодорхойлох шинж чанаруудтай байдаг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "margin-left"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "margin-right"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "margin-top"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "margin-bottom"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бүх padding-н шинж чанарууд дараах утгатай байна."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "% - padding авах зайг %-аар зааж өгч болно."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "inherit - padding зайг эцэг элементээс удамшуулж болно."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "урт - px, pt, cm, гэм мэт хэмжих нэгжээр зааж өгч болно."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Сөрөг утгыг зөвшөөрөхгүй болохыг анхаарна уу."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/bold-moon-yjydx3?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Padding Shorthand Property"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Кодыг богиносгохын тулд бүх шинж чанарыг padding-д зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "1. padding-top: 30px;"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2. padding-right: 50px;"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3. padding-bottom: 50px;"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4. padding-left: 70px;"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/floral-leftpad-rf7qcd?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв padding дараах гурван утгатай байвал."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "padding-top: 30px;"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "padding-right: 50px болон padding-left: 50px;"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "padding-bottom: 70px; зай авч байна гэсэн үг юм."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "1. padding-top: 30px;"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/elated-sound-w4k7d2?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв padding дараах хоёр утгатай байвал."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "padding: 30px; 50px;"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "padding-top: 30px; болон padding-bottom:30px;"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "padding-right: 50px болон padding-left: 50px; px зай авч байна гэсэн үг юм."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hardcore-ishizaka-rfnwcr?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв padding дараах нэг утгатай байвал."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "padding: 30px; 4-н талаас адил 30px зай авсан байна гэсэн үг юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/runtime-sun-z3wp4f?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Padding болон Width элемент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д width шинж чанар нь тухайн элементийн агуулж буй контентийн өргөнийг заадаг. Харин padding, margin болон border нь тухайн элементэд хамаарна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Иймээс сайтын загвараа хийх явцдаа контентийн өргөн дээр padding, margin болон border-г нэмж тооцох хэрэгтэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Контентийн өргөн 400px, контентийн баруун болон зүүн талаас 30px, 30px зай авсан тул нийт 460px болж байна."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/twilight-field-vdjmqx?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "padding-н хэмжээнээс үл хамааран нийт 400px зайд багтаах шаардлагатай болбол box-sizing шинж чанарыг ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/competent-worker-sxp56x?file=/index.html:0-270?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-hw",
+    "title": "CSS Өндөр ба Өргөн",
+    "navTitle": "CSS Height and Width",
+    "legacyPath": "/cources/css/css-hw",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Элементийн өргөн 100%"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS height/width утга"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өндөр ба Өргөний шинж чанар нь дараах утгатай байдаг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "auto"
+            },
+            {
+              "type": "text",
+              "text": " Энэ нь анхдагч утга бөгөөд хөтөч өндөр ба өргөнийг тооцоолно."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "length"
+            },
+            {
+              "type": "text",
+              "text": " Өндөр ба Өргөнийг px, cm гэх мэт хэмжих нэгжээр зааж өгнө."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "%"
+            },
+            {
+              "type": "text",
+              "text": " Өргөнийг хувиар зааж өгнө. Тухайн агуулагдаж буй блок дотроо үйлчилнэ."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "initial"
+            },
+            {
+              "type": "text",
+              "text": " Өндөр ба Өргөний анхдагч утгыг тохируулна."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "inherit"
+            },
+            {
+              "type": "text",
+              "text": " Өндөр ба Өргөний утгыг эцэг элементээс удамшуулж авна."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Өргөн болон Өндрийн жишээ"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Контентийн өргөн 50%, Өндөр 150px"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/charming-dream-l52hcz?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өргөнийг PX ээр зааж үзье"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/stupefied-forest-q53f3w?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Setting max-width"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "max-width"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт элементийн хамгийн дээд өргөнийг зааж өгнө.Элементийн дээд өргөнийг px, cm эсвэл % зааж өгөх бөгөөд элементийн өргөн нь заасан дээд өргөнөөс бага байж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/affectionate-margulis-d7vrch?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Нөхцөл & Шаардлага"
+      }
+    ]
+  },
+  {
+    "slug": "css-bm",
+    "title": "CSS Box модель",
+    "term": "Box Model",
+    "navTitle": "CSS Box-model",
+    "legacyPath": "/cources/css/css-bm",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бүх HTML элементийг хайрцаг буюу box хэлбэртэй гэж үздэг. CSS-д загвар зохион байгуулалт буюу Design and Layout гэсэн ойлголтыг box model гэдэг.Box model нь margins, borders, padding, болон content бүтэцтэй байдаг бүтэцтэй байдаг. Доорх зурган дээрээс харна уу."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "src": "https://projects.accesscomputing.uw.edu/webd2/student/unit3/images/boxmodel.gif",
+        "alt": ""
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "strong",
+              "text": "Content"
+            },
+            {
+              "type": "text",
+              "text": " - Текст, зураг гарчиг гэх мэт мэдээллийг агуулна"
+            }
+          ],
+          [
+            {
+              "type": "strong",
+              "text": "Padding"
+            },
+            {
+              "type": "text",
+              "text": " - Content-с хүрээ хүртэл авах зай"
+            }
+          ],
+          [
+            {
+              "type": "strong",
+              "text": "Border "
+            },
+            {
+              "type": "text",
+              "text": "- Padding болон Content-г агуулсан хүрээний хэл юм."
+            }
+          ],
+          [
+            {
+              "type": "strong",
+              "text": "Margin"
+            },
+            {
+              "type": "text",
+              "text": " - нь хүрээний хэлний гаднаас авах зай юм."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/solitary-browser-hlm7tj?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Элементийн Өргөн ба Өндөр"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өргөн болон өндрийг зөв бүх интернет хөтчид тохируулахын тулд box буюу хайрцгийн загвар хэрхэн ажилладаг болохыг мэдэх шаардлагатай."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/boring-volhard-ccrcxp?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нийт элементийн өргөнийг дараах байдлаар тооцоолно"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нийт элементийн өргөн = width + left-padding + right-padding + left-border + right-border + left-margin + right-margin"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нийт элементийн өндрийг дараах байдлаар тооцоолно"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нийт элементийн өндөр = height + top-padding + bottom-padding + top-border + bottom-border + top-margin + bottom-margin"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "css-outline",
+    "title": "CSS Outline",
+    "navTitle": "CSS Outline",
+    "legacyPath": "/cources/css/css-outline",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тус элементэд 2px өргөн мүжбуж, 10px өргөн outline зураас авлаа."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Outline"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Outline гэдэг нь чухал гэж үзсэн элементийн хүрээний гадна талаар тойрсон шугам юм."
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "src": "https://tutorials.freshersnow.com/wp-content/uploads/2020/02/CSS-Outliners-2.png",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Outline нь дараах шинж чанаруудтай байдаг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "outline"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "outline-style"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "outline-color"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "outline-width"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "outline-offset"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Outline нь тухай элементийг чухал гэж үзэн border-н гадна талаар хийгдсэн хүрээ бөгөөд бусад элементэд давхардаж чаддагаараа border-оос ялгаатай юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Outline Style"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "outline-sytle"
+          },
+          {
+            "type": "text",
+            "text": "-д чухал гэж үзсэн элементийн хэв маягийг тодорхойлдог бөгөөд дараах утгууд хамаарна."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "dotted"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "dashed"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "solid"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "double"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "groove"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "ridge"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "inset"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "outset"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "none"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "hidden"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/optimistic-sea-krf2ys?fontsize=14&hidenavigation=1&theme=dark"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Өргөн /Outline Width/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "outline-width"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт outline-н өргөнийг тодорхойлдог бөгөөд дараах утгуудын аль нэгийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "thin (1px гэсэн үг)"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "medium (3px гэсэн үг)"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "thick (5px гэсэн үг)"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Эсвэл (px, pt, cm, em) гэх мэт хэмжих нэгжийг ашиглаж болно."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/lively-brook-rc7cw6?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS Outline Offset"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "outline-offset"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт элементийн хүрээ болон outline-н хоорондын зайг тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Элементийн хүрээ буюу border болон outline-н хооронд 20px зай авч үзье."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/elated-bartik-4h3gk9?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-text",
+    "title": "CSS Текст",
+    "term": "Text",
+    "navTitle": "CSS Text",
+    "legacyPath": "/cources/css/css-text",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "ТЕКСТ ФОРМАТ"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Текстийг хүссэн хэв маягтай тохируулж өөрчилж болно. Жишээ нь гарчгийг хоёр талаас нь зэрэгцүүлж, бүх үсгийг томоор харуулж байгаа бол догол мөрийн эхний мөрийн текстийг 50px зайнаас үзүүлж бүх үсгийн хоорондын зайг 5px ээр тохируулж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Text Color"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "color"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт текстийн өнгийг тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/loving-silence-2gcxyf?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Текстийн зэрэгцүүлэлт /Text Alignment/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "text-align"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт текстийг хэвтэй тэнхлэг зэрэгцүүлэх утгыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/winter-rain-hmxqcr?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Текстийн чимэглэл /Text Decoration/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "text-decoration"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт текстийн чимэхлүүр утгыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/amazing-fast-4qkscl?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Холбоос текстийн анхны утга нь доогуур зураастай байдаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Текст Хувиргалт /Text Transformation/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "text-transform"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт текстийн хувиргах утгыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Текстийн бүх үсгийг том, жижиг эсвэл тухайн элементийн үг бүрийн эхний үсгийг томоор харуулах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/elastic-kepler-zhrk6s?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Текст мөрөнд долгол зай авах /Text Indentation/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "text-indent"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт текстийн мөрөнд догол зай авах утгыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/friendly-moser-9lvdzr?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Letter Spacing"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "letter-spacing"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт тэмдэгт хоорондын зайг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/html-07tose?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Мөр хоорондын зай /Line Height/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "letter-spacing"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт мөр хоорондын зайг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/fervent-driscoll-yvzyhf?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Текстийн чиглэл /Text Direction/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "direction"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": "unicode-bidi"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт текстийн чиглэлийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/beautiful-beaver-ljnc2k?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Үг хоорондын зай /Word Spacing/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "word-spacing"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт үг хоорондын зайг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/lucid-joana-grk4gz?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Текстийн сүүдэр /Text Shadow/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "text-shadow"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт текстийн сүүдрийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэвтээ тэнхлэг 3px, босоо тэнхлэгт 2px сүүдэртүүлэхээр зааж өгөв"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/vigorous-kirch-zzh6n5?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-font",
+    "title": "CSS Үсгийн Фонт",
+    "term": "Font",
+    "navTitle": "CSS Font",
+    "legacyPath": "/cources/css/css-font",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS font шинж чанарт үсгийн өргөн нарийн, хэв маяг фонтын төрлийг зааж өгдөг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Font Families"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д Үсгийн фонтыг /font family/ хоёр төрөлд хувааж авч үздэг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "generic family ижил төстэй хэсэг бүлэг (\"Serif\" болон \"Monospace\")"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "font family тодорхой хэв маягтай хэсэг бүлэг (\"Times New Roman\" болон \"Arial\")"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Компьютерын дэлгэцээс sans-serif фонтыг уншихад serif фонтуудаас илүү хялбар уншигддаг гэж үздэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Font Family"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "font-family"
+            },
+            {
+              "type": "text",
+              "text": " шинж чанарт үсгийн фонтыг /font family/ зааж өгнө."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "font-family"
+            },
+            {
+              "type": "text",
+              "text": " шинж чанарт хэд хэдэн үсгийн фонтыг \"fallback\" буюу уналтын систем хэлбэрээр зааж өгдөг. Энэ нь хэрэв интернет хөтөч эхний фонтыг дэмжихгүй бол дараагийн фонтыг туршиж үзнэ гэсэн санаа юм."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "font-family"
+            },
+            {
+              "type": "text",
+              "text": " шинж чанарт таны зааж өгсөн font-г хөтөч алийг нь ч дэмжихгүй тохиолдолд хөтчийн санал болгосон font-г автоматаар ашиглана."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Хэрэв font-н нэр нь нэгээс олон үгтэй байвал \"Times New Roman\" хаалтад гэж бичээд олон font-г таслалаар тусгаарлан зааж өгнө."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/infallible-mountain-4jc493?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Font Style"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "font-style"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт текстийн хэв маягийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/trusting-tu-p3fhtf?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Font Size"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "font-size"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт текстийн хэмжээг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Текстийн хэмжээг тохируулах нь дизайны хувьд чухал ач үүрэг гүйцэтгэдэг. Гэсэн хэдийн ч догол мөрийг гарчиг, гарчгийг догол мөр шиг харагдуулан ашиглаж болохгүй."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<h1>"
+          },
+          {
+            "type": "text",
+            "text": "-"
+          },
+          {
+            "type": "code",
+            "text": "<h6>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд гарчгийг "
+          },
+          {
+            "type": "code",
+            "text": "<p>"
+          },
+          {
+            "type": "text",
+            "text": "-д үндсэн текстийг харуулахад ашиглаж байхын анхаарна уу."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Үсгийн хэмжээ /Font Size Pixels/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Pixel-р текстийн хэмжээг зааж өгч бүрэн хянаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nostalgic-taussig-9d4dyh?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Үсгийн хэмжээ /Font Size EM/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Маш олон хөгжүүлэгчид текстийн хэмжээг pixel-н оронд em-г ашигладаг байна.1em = 16px байдаг тул бид pixel-г em-рүү тооцоолон шилжүүлж ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/amazing-pine-ydl3q5?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: em-г зарим интернет хөтчид алдагддаг тул процентыг давхар ашиглаж байгаарай."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Em болон Процентын хослол"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бүх интернет хөтөч дээр ажилладаг шийдэл бол процент юм. Иймд текстийн хэмжээний анхны утгыг "
+          },
+          {
+            "type": "code",
+            "text": "<body>"
+          },
+          {
+            "type": "text",
+            "text": " элементэд процентоор зааж өгч байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/jolly-colden-2fq6vm?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Font Weight"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "font-weight"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт үсгийн фонтын өргөнийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/awesome-fog-sqrkwt?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Responsive Font Size"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Текстийн хэмжээг vw-р тохируулж болно, энэ нь \"viewport width\" буюу харах талбайн өргөн гэсэн үг юм, Ингэсэнээр текстийн хэмжээ нь интернет хөтчийн цонхны хэмжээг том болгоход нь том болж жижиг болгоход нь жижиг болон дагаж мөрдөх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ:"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/dark-dust-zy7fvs?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-icon",
+    "title": "CSS Дүрс, Тэмдэг",
+    "term": "Icon",
+    "navTitle": "CSS Icon",
+    "legacyPath": "/cources/css/css-icon",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Дүрс, Тэмдгийг хэрхэн нэмэх вэ?"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "HTML хуудсанд icon буюу дүрс нэмэх энгийн арга бол Font Awesome санг ашиглана."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Inline HTML элементийн class-т тухайн дүрсийн /icon/-н нэрийг зааж өгнө. /"
+            },
+            {
+              "type": "code",
+              "text": "<i>"
+            },
+            {
+              "type": "text",
+              "text": " эсвэл "
+            },
+            {
+              "type": "code",
+              "text": "<span>"
+            },
+            {
+              "type": "text",
+              "text": "/"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Бүх дүрсийн хэмжээг өөрчлөх, өнгө өгөх, сүүдэр өгөх зэрэг боломжтой."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Font Awesome Icons"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Font Awesome Icons-г ашиглахын тулд fontawesome.com сайтад бүртгүүлж код авна. Авсан кодоо өөрийн HTML хуудасны "
+          },
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " section буюу хэсэгт нэмж өгнө. <script src=\"https://kit.fontawesome.com/tanii_code.js\">"
+          },
+          {
+            "type": "code",
+            "text": "</script>"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nostalgic-platform-2q25g3?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Bootstrap Icons"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Bootstrap glyphicons-ийг ашиглахын тулд HTML хуудасны "
+          },
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " хэсэгт доорох мөрийг нэмж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "<link rel=\"stylesheet\" href=\"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css\">"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/exciting-bartik-9ftr4j?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Google Icons"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Google icons-ийг ашиглахын тулд HTML хуудасны "
+          },
+          {
+            "type": "code",
+            "text": "<head>"
+          },
+          {
+            "type": "text",
+            "text": " хэсэгт доорох мөрийг нэмнэ үү. <link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/icon?family=Material+Icons\">"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/dazzling-mcclintock-hfcjf3?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-links",
+    "title": "CSS Холбоос",
+    "term": "Links",
+    "navTitle": "CSS Links",
+    "legacyPath": "/cources/css/css-links",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-ийн тусламжтай холбоосыг олон янзаар загварчлах боломжтой. Энэ бол хобоос Энэ бол хобоос"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "link",
+            "href": "../../",
+            "text": "Энэ бол хобоос"
+          },
+          {
+            "type": "link",
+            "href": "../../",
+            "text": "Энэ бол хобоос"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Холбоосын загварууд"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Холбоосыг шинж чанараар нь загварчилж болно. /өнгө, дэвсгэр өнгө, үсгийн фонт, гэх мэт/"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/solitary-voice-z8636k?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Холбоосыг тухайн мужаас хамаарч өөр өөр байдлаар загварчлах боломжтой."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Холболтын дөрвөн муж байдаг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "a:"
+            },
+            {
+              "type": "code",
+              "text": "link"
+            },
+            {
+              "type": "text",
+              "text": " - Ердийн үед буюу холбоос дээр дараагүй үед"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "a:"
+            },
+            {
+              "type": "code",
+              "text": "visited"
+            },
+            {
+              "type": "text",
+              "text": " - Хэрэглэгч холбоос дээр дарсан үед"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "a:"
+            },
+            {
+              "type": "code",
+              "text": "hover"
+            },
+            {
+              "type": "text",
+              "text": " - Холбоос дээр хулгана очих үед"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "a:"
+            },
+            {
+              "type": "code",
+              "text": "active"
+            },
+            {
+              "type": "text",
+              "text": " - Холбоос дээр дарж байх үед"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Холбоосын загварууд"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Холбоосыг тухайн мужаас хамаарч өөр өөр байдлаар загварчлах боломжтой."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Холболтын дөрвөн муж байдаг. a:link - Ердийн үед буюу холбоос дээр дараагүй үед a:visited - Хэрэглэгч холбоос дээр дарсан үед a:hover - Холбоос дээр хулгана очих үед a:active - Холбоос дээр дарж байх үед"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/lingering-fire-55gm84?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Текст Decoration"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "шинж чанарт холбоосны доогуур зураасыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/solitary-waterfall-chl555?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Дэвсгэр өнгө /Background Color/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "background-color"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт холбоосны дэвсгэр өнгийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/html-07tose?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Холбоос товчлуур /Link Buttons/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Холбоосын CSS-н тусламжтай товч хэлбэртэй харуулж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/html-07tose?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-list",
+    "title": "CSS Жагсаалт",
+    "term": "List",
+    "navTitle": "CSS List",
+    "legacyPath": "/cources/css/css-list",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "An Unordered List:"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Item"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Item"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Item"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Item"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "An Ordered List:"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Item"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Item"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Item"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Item"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жагсаалтын item-н ялгаатай тэмдэглэгээнүүд"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "list-style_type"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт жагсаалтын тэмдэглэгээг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/pensive-herschel-syh58g?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жагсаалтын item-н тэмдэглэгээг зургаар тэмдэглэж болно"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "list-style-image"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт жагсаалтын тэмдэглэгээ хийх зургийг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/focused-jang-yjyjxv?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жагсаалтын item-н тэмдэглэгээний байрлал"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "list-style-position"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт жагсаалтын тэмдэглэгээний байлалыг зааж өгнө."
+          },
+          {
+            "type": "break"
+          },
+          {
+            "type": "text",
+            "text": " \""
+          },
+          {
+            "type": "code",
+            "text": "list-style-position: outside;"
+          },
+          {
+            "type": "text",
+            "text": "\" гэж зааж өгвөл тэмдэглэгээ нь жагсаалтын гадна талд байрлах бөгөөд энэ нь анхдагч утга нь юм."
+          },
+          {
+            "type": "break"
+          },
+          {
+            "type": "text",
+            "text": " \""
+          },
+          {
+            "type": "code",
+            "text": "list-style-position: inside;"
+          },
+          {
+            "type": "text",
+            "text": "\" гэж зааж өгвөл тэмдэглэгээ нь жагсаалтын дотор талд item-тай хамт байрлах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/dreamy-bose-kjtzp3?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Анхны утгыг тэглэх /Remove Default Settings/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "list-style-type"
+          },
+          {
+            "type": "text",
+            "text": " шинж чанарт none-г зааж өгч жагсаалтын тэмдэглэгээг тэглээд margin, padding-ын утгыг 0 гэж зааж өгсөнөөр жагсаалтын анхны утгыг устгах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/html-07tose?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "List-н загварыг CSS-н тусламжтай илүү гоё болгож болно."
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бие дааж өөрчилж өөрийн зохиож хийж үзээрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/html-07tose?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-position",
+    "title": "CSS Байрлал",
+    "term": "Position",
+    "navTitle": "CSS Position",
+    "legacyPath": "/cources/css/css-position",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "position"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарт элементийн байрлалыг тодорхойлдог хэдэн арга байдаг. Үүнд: static, relative, fixed, absolute болон sticky гэсэн утгууд багтана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Байрлалын шинж чанар"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Баруун, зүүн, дээд, доод шинж чанаруудыг ашиглан элементүүдийг байрлуулдаг. "
+          },
+          {
+            "type": "code",
+            "text": "position"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарыг хамгийн эхэнд тодорхойлохгүй бол зарим тохиолдолд ажиллахгүй байх талтай байдаг. "
+          },
+          {
+            "type": "code",
+            "text": "position"
+          },
+          {
+            "type": "text",
+            "text": "нь утгаас хамаарч өөр өөрөөр ажиллах болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "position"
+          },
+          {
+            "type": "text",
+            "text": "-н өөр өөр утгууд"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "position"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "static"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "relative"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "fixed"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "absolute"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "sticky"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Position:static"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Static нь postition буюу байрлалын анхдагч утга юм."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "position: static;"
+          },
+          {
+            "type": "text",
+            "text": "нь баруун, зүүн, дээд, доод шинж чанарт нөлөөлдөггүй.Өөрөөр хэлбэл "
+          },
+          {
+            "type": "code",
+            "text": "position: static;"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанартай элемент нь ямар нэгэн онцгой байдлаар байрладаггүй бөгөөд хуудасны хэвийн урсгалын дагуу байрлах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/cranky-ramanujan-8wkkgz?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Position:relative"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "харицангуй буюу relative шинж чанарыг элементэд "
+          },
+          {
+            "type": "code",
+            "text": "position: relative;"
+          },
+          {
+            "type": "text",
+            "text": "гэж тодорхойлно.Харицангүй буюу relative байрлалтай элементэд баруун, зүүн, дээд, доод шинж чанарыг зааж өгсөнөөр элемент нь хэвийн байрлалаас салах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/cranky-sky-hs8n53?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Position fixed"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тогтмол буюу fixed шинж чанарыг элементэд "
+          },
+          {
+            "type": "code",
+            "text": "position: fixed;"
+          },
+          {
+            "type": "text",
+            "text": "гэж тодорхойлно.Ингэснээр хуудсыг дээш доош гүйлгэж байсан ч тухайн элемент нэг газраа байрласаар байх болно. Баруун, зүүн, дээд, доод шинж чанарыг ашиглан элементийн байрлалыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хуудасны баруун доод буланг анзаараарай."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/mutable-dawn-7gl95z?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Position absolute"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Үнэмлэхүй буюу absolute шинж чанарыг элементэд "
+          },
+          {
+            "type": "code",
+            "text": "position: absolute;"
+          },
+          {
+            "type": "text",
+            "text": "гэж тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Ингэснээр тухайн элемент хамгийн эхний эцэг элемент дотор заасан байрлалд байрлах болно. Хэрэв эцэг элемент байхгүй бол хуудасны "
+          },
+          {
+            "type": "code",
+            "text": "body"
+          },
+          {
+            "type": "text",
+            "text": "-г ашиглах болно. Хуудсыг дээш доош гүйлгэхэд дагаж хөдөлнө. /Эцэг элементийн харагдах байрлал position: relative-н оронд position: fixed байж болно/."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/cranky-firefly-ngk7x8?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Position sticky"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Наалдамхай буюу sticky шинж чанарыг элементэд "
+          },
+          {
+            "type": "code",
+            "text": "position: sticky;"
+          },
+          {
+            "type": "text",
+            "text": "гэж тодорхойлдог."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "sticky элемент нь "
+          },
+          {
+            "type": "code",
+            "text": "fixed"
+          },
+          {
+            "type": "text",
+            "text": "болон "
+          },
+          {
+            "type": "code",
+            "text": "relative"
+          },
+          {
+            "type": "text",
+            "text": "-н хооронд сэлгэж ажилладаг. Хуудсыг гүйлгэж харьцангуй байрлалаас өгөгдсөн офсет байрлалд очиход элемент нь наалдамхай шинж чанарт шилжих болно. /үүнийг position:fixed ч гэж ойлгож болно/"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/crazy-http-92yqwr?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Internet Explorer, Edge 15-н өмнөх хувилбарууд дээр sticky position-г дэмжихгүй. Харин Safari -webkit- угтварыг шаарддаг. Sticky position нь ажиллахын тулд баруун, зүүн, доод, дээд шинж чанаруудын ядаж нэг нь байсан цагт ажиллах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Давхардсан элемент /Overlapping Elements/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Элементийг байрлуулахад өөр элементүүдтэй давхцаж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэгвэл "
+          },
+          {
+            "type": "code",
+            "text": "z-index"
+          },
+          {
+            "type": "text",
+            "text": " элемент нь давхардсан элементийн дарааллыг тодорхойлно. элемент нь сөрөг эсвэл эерэг дараалалтай байж болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/busy-gauss-sd6ftr?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Хэрэв давхардсан хоёр элементэд "
+          },
+          {
+            "type": "code",
+            "text": "z-index"
+          },
+          {
+            "type": "text",
+            "text": "утгыг зааж өгөөгүй бол HTML кодод сүүлд байрлуулсан элементийг дээр нь харуулах болно."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "css-overflow",
+    "title": "CSS Халих",
+    "term": "Overflow",
+    "navTitle": "CSS Overflow",
+    "legacyPath": "/cources/css/css-overflow",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS "
+          },
+          {
+            "type": "code",
+            "text": "overflow"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанар нь тухайн элементэд байрлах контентын эзлэх талбайг хянадаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Үр дүнг харах"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS Overflow"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS "
+          },
+          {
+            "type": "code",
+            "text": "overflow"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанар нь тухайн элементэд байрлах контентын эзлэх талбайг хянаж scrollbar-тай байх үгүйг шийднэ.CSS "
+          },
+          {
+            "type": "code",
+            "text": "overflow"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанар нь дараах утгуудтай."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "overflow"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "overflow"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "visible"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "hidden"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "scroll"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "auto"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: "
+          },
+          {
+            "type": "code",
+            "text": "overflow"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанар нь зөвхөн блок элементэд өндрийг нь зааж өгсөн тохиолдолд ажиллах болно. Тэмдэглэл: MAC үйлдлийн систем дээр scrollbar нь зөвхөн ашиглагдаж байх үед харагдах болно. /overflow:scroll зааж өгсөн ч гэсэн/"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "overflow: visible"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "overflow"
+          },
+          {
+            "type": "text",
+            "text": "-н анхдагч утга нь "
+          },
+          {
+            "type": "code",
+            "text": "visible"
+          },
+          {
+            "type": "text",
+            "text": "буюу харагдахуйц шинж чанартай байдаг бөгөөд элементийн агуулж буй контентын халилтыг дэлгэцэд үзүүлэх болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/tender-dubinsky-6qzg3l?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "overflow: hidden"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "hidden"
+          },
+          {
+            "type": "text",
+            "text": "далд утга элементийн агуулж буй контентын халилтыг нуух болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/bold-dream-87tg4j?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "overflow: scroll"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "scroll"
+          },
+          {
+            "type": "text",
+            "text": "утгыг зааж өгснөөр элементийн дотор талд дээш, доош болон баруун, зүүн чиглэлд scrollbar гарч ирнэ. Ингэснээр контентийн агуулгыг гүйлгэж үзэх боломжтой болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/eager-shadow-wkfcw6?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "overflow: auto"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "auto"
+          },
+          {
+            "type": "text",
+            "text": "утга нь "
+          },
+          {
+            "type": "code",
+            "text": "scroll"
+          },
+          {
+            "type": "text",
+            "text": "-той төстэй боловч зөвхөн шаардлагатай үед ажиллах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/sad-fire-gqz467?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "overflow: x ба overflow: y"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "overflow: x"
+          },
+          {
+            "type": "text",
+            "text": " нь хэвтээ тэнхлэгт буюу зүүн болон баруун чиглэлд, харин "
+          },
+          {
+            "type": "code",
+            "text": "overflow: y"
+          },
+          {
+            "type": "text",
+            "text": "нь босоо тэнхлэгт буюу дээшээ болон доошоо чиглэлд scroll-г зааж өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/loving-darkness-xy6tf4?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-floatandclear",
+    "title": "CSS Float ба Clear",
+    "navTitle": "CSS Float and Clear",
+    "legacyPath": "/cources/css/css-floatandclear",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Float шинж чанар"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Float гэдэг үг нь хөвөх гэсэн утгатай бөгөөд цаашид бид энэ хичээл дээр хөвөх гэсэн утгаар нь ашиглах болно. Float шинж чанар нь агуулгыг хуудасны хаана хөвөхийг заахад ашигладаг бөгөөд дараах утгуудтай байдаг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "left"
+            },
+            {
+              "type": "text",
+              "text": " Элемент нь савныхаа зүүн талд хөвдөг"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "right"
+            },
+            {
+              "type": "text",
+              "text": " Элемент нь савныхаа баруун талд хөвдөг"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "none"
+            },
+            {
+              "type": "text",
+              "text": " Элемент хөвөхгүй бөгөөд андагч утга нь юм"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "inherit"
+            },
+            {
+              "type": "text",
+              "text": " Уг элемент нь эцэг элементийн хөвөх утгыг удамшуулан авна"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Float right"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "right"
+          },
+          {
+            "type": "text",
+            "text": "утгын тусламжтай зургийг текстийн баруун талд байрлуулж үзье."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/suspicious-dewdney-5xgn98?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зузаан чанартай материал Хэмжээ: Дотор радиус-9 см, гадна радиус- 38см 0-2 нас хүртэл хэрэглэх боломжтой Хийлэгч дагалдана Зөөвөрлөхөд хөнгөн, авсаархан Гэрт, лагерт хөдөө хээр хаана ч хэрэглэхэд хялбар"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Дээрх жишээнээс хархад "
+          },
+          {
+            "type": "code",
+            "text": "float"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанар нь зураг болон текстийг ороож зургийг текстийн баруун тал байрлуулж байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Float left"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "left"
+          },
+          {
+            "type": "text",
+            "text": "утгын тусламжтай зургийг текстийн зүүн талд байрлуулж үзье."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зузаан чанартай материал Хэмжээ: Дотор радиус-9 см, гадна радиус- 38см 0-2 нас хүртэл хэрэглэх боломжтой Хийлэгч дагалдана Зөөвөрлөхөд хөнгөн, авсаархан Гэрт, лагерт хөдөө хээр хаана ч хэрэглэхэд хялбар"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/weathered-river-2zn6cc?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "heading",
+        "text": "Float none"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Доорх жишээн дээр зураг ямар нэгэн байдлаар хөвөхгүй бөгөөд "
+          },
+          {
+            "type": "code",
+            "text": "float: none;"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанар ажиллаж байна. Иймд зураг нь текст дунд гарч ирэх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/reverent-lovelace-9c42cw?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Clear шинж чанар"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Clear шинж чанарт цэвэрлэсэн элементийн хажууд ямар элементүүд, аль талд нь хөвж болохыг зааж өгдөг бөгөөд дараах утгуудтай байдаг."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "none"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "left"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "right"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "both"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "inherit"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв элемент зүүн талд хөвж байвал зүүн талдаа цэвэрлэх хэрэгтэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/epic-fire-crcxln?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "The clearfix Hack"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв элемент нь агуулж буй элементээс өндөр бөгөөд хөвөгч буюу floated бол агуулж буй элементээс халих болно.Дээрх асуудлыг "
+          },
+          {
+            "type": "code",
+            "text": "overflow: auto;"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарын тусламжтай амархан шийдвэрлэж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hopeful-bohr-3c52hm?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "overflow: auto; шинж чанар нь clearfix-д ажиллахдаа элемент агуулж буй элементийн өндөр болон margin, padding-г бүгдийн нь хянаж ажилладаг байна. /Үгүй бол overflow: auto;нь scroll үүсгэдгийг бид өмнөх хичээлээр үзсэн/"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "overflow: auto;"
+          },
+          {
+            "type": "code",
+            "text": "overflow: auto;"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэмж хэлэхэд олон веб сайтууд дээрх аргыг ашиглан веб хуудасны зохион байгуулалтыг хийсэн байдаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/suspicious-greider-qpqs29?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: CSS pseudo-element хичээлээр "
+          },
+          {
+            "type": "code",
+            "text": "::after"
+          },
+          {
+            "type": "text",
+            "text": "-н талаар үзэх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Grid of Boxes"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "float"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарын тусламжтай хайрцагнуудыг зэрэгцүүлэн байршуулахад хялбар байх болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/youthful-goldstine-w9dpgq?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "box-sizing гэж юу вэ?"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "float"
+          },
+          {
+            "type": "text",
+            "text": "-н тусламжтай гурван хайрцгийг бид хялбархан зэрэгцүүлж чадна. Гэвч бид padding, border гэх мэт хайрцгийг томруулдаг зүйлийг нэмхэд хайрцаг эвдэрнэ гэдгийг бид өмнөх хичээл дээр үзсэн."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэгвэл "
+          },
+          {
+            "type": "code",
+            "text": "border-sizing"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанар нь padding, border гэх мэт хайрцагны нийт өргөн болон өндрийг оруулах боломжийг өөртөө агуулдаг тул хайрцаг эвдрэхгүй."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "css-inlineblock",
+    "title": "CSS Inline-block",
+    "navTitle": "CSS Inline-block",
+    "legacyPath": "/cources/css/css-inlineblock",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "display:inline"
+          },
+          {
+            "type": "text",
+            "text": "-аас "
+          },
+          {
+            "type": "code",
+            "text": "display:inline-blok"
+          },
+          {
+            "type": "text",
+            "text": "-н гол ялгаа нь элементэд өргөн ба өндрийг зааж өгөх боломжтой. "
+          },
+          {
+            "type": "code",
+            "text": "display:blok"
+          },
+          {
+            "type": "text",
+            "text": "-аас "
+          },
+          {
+            "type": "code",
+            "text": "display:inline-blok"
+          },
+          {
+            "type": "text",
+            "text": "-н гол ялгаа нь элемент шинэ мөрөнд шилжихгүй. "
+          },
+          {
+            "type": "code",
+            "text": "display:inline"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "display:inline-blok"
+          },
+          {
+            "type": "text",
+            "text": "болон "
+          },
+          {
+            "type": "code",
+            "text": "display:blok"
+          },
+          {
+            "type": "text",
+            "text": "-н гол ялгаа доорх жишээнээс илүү тодорхой үзнэ үү."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "display: inline;"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hardcore-raman-shyx6f?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "display: inline-block;"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/snowy-shadow-wptz3f?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "display: block;"
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/youthful-danilo-96ylcd?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-align",
+    "title": "CSS Зэрэгцүүлэлт",
+    "term": "Align",
+    "navTitle": "CSS Align",
+    "legacyPath": "/cources/css/css-align",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Элементийг голлуулах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэвтээ тэнхлэгт блок элементийн голлуулахын тулд өргөнийг зааж өгч "
+          },
+          {
+            "type": "code",
+            "text": "margin: auto;"
+          },
+          {
+            "type": "text",
+            "text": "-г ашиглана.Ингэснээр блок элемент голлож баруун болон зүүн талаас тэнцүү хэмжээний зайг авах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/eloquent-jackson-3mk2xr?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Хэрэв өргөнийг тохируулаагүй эсвэл өргөнийг 100% гэж зааж өгсөн бол "
+          },
+          {
+            "type": "code",
+            "text": "margin:auto;"
+          },
+          {
+            "type": "text",
+            "text": "нь ямар ч нөлөө үзүүлэхгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Текстийг голлуулах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Элементийн текстийг голлуулахын тулд "
+          },
+          {
+            "type": "code",
+            "text": "text-align: center;"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарыг ашиглана."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өнөөдөр нартай сайхан өдөр байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/keen-voice-8kfkmr?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Зураг голлуулах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зургийг голлуулахын тулд "
+          },
+          {
+            "type": "code",
+            "text": "block"
+          },
+          {
+            "type": "text",
+            "text": "элемент болгож, зүүн болон баруун margin-д "
+          },
+          {
+            "type": "code",
+            "text": "auto"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарыг ашиглана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/angry-feather-dqcpjj?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Босоо тэнхлэгт голлуулах Padding-г ашиглах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Босоо тэнхлэгт контентийг голлуулах хэд хэдэн арга байдгаас хамгийн энгийн жишээ нь padding-г ашиглах юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/heuristic-monad-lq93w6?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "padding"
+          },
+          {
+            "type": "text",
+            "text": "болон "
+          },
+          {
+            "type": "code",
+            "text": "text-align: center"
+          },
+          {
+            "type": "text",
+            "text": "-г ашиглан хэвтээ болон босоо тэнхлэгт голлуулж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/amazing-goldstine-kd9mfg?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Босоо тэнхлэгт голлуулах Line-height-г ашиглах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Босоо тэнхлэгт голлуулах өөр нэгэн арга нь "
+          },
+          {
+            "type": "code",
+            "text": "line-height"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарыг "
+          },
+          {
+            "type": "code",
+            "text": "height"
+          },
+          {
+            "type": "text",
+            "text": "-н хамт ашиглаж тэнцүү утга олгон. "
+          },
+          {
+            "type": "code",
+            "text": "height"
+          },
+          {
+            "type": "text",
+            "text": "нь элементийн өндрийг заадаг бол "
+          },
+          {
+            "type": "code",
+            "text": "line-height"
+          },
+          {
+            "type": "text",
+            "text": "нь элементийн мөрийн өндрийг заадаг байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/dank-forest-pjxttt?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Босоо тэнхлэгт голлуулах Line-position transform"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Босоо тэнхлэгт голлуулах өөр нэгэн арга нь "
+          },
+          {
+            "type": "code",
+            "text": "transform"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарыг ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/magical-nova-46nrjj?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Босоо тэнхлэгт голлуулах Flexbox"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Босоо тэнхлэгт голлуулах өөр нэгэн арга нь "
+          },
+          {
+            "type": "code",
+            "text": "Flexbox"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарыг ашиглаж болно. Энэ нь Интернет хөтөч 10 ба түүнээс өмнөх хувилбар дээр ажиллахгүй болохыг анхаарна уу."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/winter-water-gl98v3?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-combinators",
+    "title": "CSS Combinators",
+    "navTitle": "CSS Combinators",
+    "legacyPath": "/cources/css/css-combinators",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д дөрвөн өөр комбинатор байдаг. Комбинатор нь сонгогчдын хоорондын харилцааг тайлбарладаг.Сонгогч нь нэгээс олон сонгогчийг агуулж болох бөгөөд энгийг сонгогчдын хооронд бид комбинаторыг нэмж өгснөөр сонгогчийн хооронд харилцаа би болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Удамшил сонгогч /Descendant Selector/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "descendant selector нь удамшлыг сонгогч гэсэн утгатай бөгөөд элемент нь дотроо өөр нэгэн элемент агуулж байвал бид түүнийг ЭЦЭГ элемент, агуулагдаж буй элементийг ХҮҮ элемент гэдэг. Үүнийг эцэг хүүгийн удамшил гэж товчхондоо ойлгож болно.Дараах жишээ нь "
+          },
+          {
+            "type": "code",
+            "text": "<div>"
+          },
+          {
+            "type": "text",
+            "text": " элемент доторх бүх "
+          },
+          {
+            "type": "code",
+            "text": "<p>"
+          },
+          {
+            "type": "text",
+            "text": " элементүүдийг сонгож байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/festive-hawking-4sy75n?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Хүү сонгогч /Child Selector/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Child Selector нь тухайн элементийн зөвхөн хүү элементүүдийг л сонгох болно.Доорх жишээ нь "
+          },
+          {
+            "type": "code",
+            "text": "<div>"
+          },
+          {
+            "type": "text",
+            "text": " элементийн хүү элемент болох бүх "
+          },
+          {
+            "type": "code",
+            "text": "<p>"
+          },
+          {
+            "type": "text",
+            "text": " элементүүдийг сонгох болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/objective-ives-mgznyl?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Хөрш сонгогч /Adjacent Sibling Selector/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Adjacent Sibling Selector нь тухайн элементийн хамгийн ойр байгаа хөрш элементийг сонгох болно. Хөрш элементийг сонгогчид зааж өгсөн байх ёстойг анхаарна уу. Доорх жишээ нь "
+          },
+          {
+            "type": "code",
+            "text": "<div>"
+          },
+          {
+            "type": "text",
+            "text": " элементийн яг дараагийн "
+          },
+          {
+            "type": "code",
+            "text": "<p>"
+          },
+          {
+            "type": "text",
+            "text": " элементүүдийг сонгох авах болно. Хэрэв дунд нь өөр элемент байвал хөрш гэж үзэхгүй. Иймд туршиж үзээрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nifty-tesla-s63hqz?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Ерөнхий хөрш сонгогч /General Sibling Selector/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "General Sibling Selector нь тухайн элементээс ерөнхий хөрш элементийг бүгдийн сонгох болно. Доорх жишээ нь "
+          },
+          {
+            "type": "code",
+            "text": "<div>"
+          },
+          {
+            "type": "text",
+            "text": " элементээс хойших бүх ерөнхий хөрш "
+          },
+          {
+            "type": "code",
+            "text": "<p>"
+          },
+          {
+            "type": "text",
+            "text": " элементүүдийг сонгон авах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/cocky-fermat-tq7lhm?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-psuedo",
+    "title": "CSS Pseudo-элемент сонгогч",
+    "navTitle": "CSS Pseudo-class selectors",
+    "legacyPath": "/cources/css/css-psuedo",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "CSS-д Pseudo-элементийг ашиглан тухайн элементийн тодорхой хэсгийг загварчлахад ашигладаг.Жишээ нь та доорх зорилгоор ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Syntax буюу Бичиглэл"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "pseudo-elements-н бичиглэл нь дараах хэлбэртэй байна."
+          }
+        ]
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/naughty-fermi-j54l27?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Pseudo-элемент ::first-line"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Pseudo-элементийн "
+          },
+          {
+            "type": "code",
+            "text": "::first-line"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарыг текстийн эхний мөрөнд тусгай хэв маяг нэмэхэд ашигладаг. Доорх жишээнд бүх "
+          },
+          {
+            "type": "code",
+            "text": "<p>"
+          },
+          {
+            "type": "text",
+            "text": "-н эхний мөрийг тохируулж өгч байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/nifty-chandrasekhar-s27zh8?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Pseudo-элементийн "
+          },
+          {
+            "type": "code",
+            "text": "::first-line-"
+          },
+          {
+            "type": "text",
+            "text": "-г зөвхөн блок төвшний элементэд ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Pseudo-элементийн "
+          },
+          {
+            "type": "code",
+            "text": "::first-line"
+          },
+          {
+            "type": "text",
+            "text": "нь дараах шинж чанаруудыг агуулдаг. Нэг бүрчилэн туршаад үзээрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pseudo-элемент ::first-letter"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Pseudo-элементийн "
+          },
+          {
+            "type": "code",
+            "text": "::first-letter"
+          },
+          {
+            "type": "text",
+            "text": "-г текстийн эхний үсэгт тусгай хэв маяг нэмхэд ашигладаг. Доорх жишээнд бүх "
+          },
+          {
+            "type": "code",
+            "text": "<p>"
+          },
+          {
+            "type": "text",
+            "text": "-н эхний үсгийг тохируулж өгч байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/lucid-moser-648xs2?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэглэл: Pseudo-элементийн "
+          },
+          {
+            "type": "code",
+            "text": "::first-letter-"
+          },
+          {
+            "type": "text",
+            "text": "-г зөвхөн блок төвшний элементэд ашигладаг."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Pseudo-элементийн "
+          },
+          {
+            "type": "code",
+            "text": "::first-letter"
+          },
+          {
+            "type": "text",
+            "text": "нь дараах шинж чанаруудыг агуулдаг. Нэг бүрчилэн туршаад үзээрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pseudo-элемент ба CSS Classes"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Pseudo-элементийг CSS-н класстай хослуулан ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/lucid-resonance-dx45dk?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Олон Pseudo-элемент /Multiple/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэд хэдэн Pseudo-элементийг нэгтгэн ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/vibrant-sound-tj2hqp?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Pseudo-элемент ::before"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "::before"
+          },
+          {
+            "type": "text",
+            "text": "Pseudo-элемент нь контентийн өмнө контент нэмж чадна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/hungry-wilbur-5jjwvv?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Pseudo-элемент ::after"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "::after"
+          },
+          {
+            "type": "text",
+            "text": "Pseudo-элемент нь контентийн ард контент нэмж чадна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/wizardly-feynman-59r55v?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Pseudo-элемент ::selection"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "::selection Pseudo-элемент нь сонгосон элементийг тохируулж өгнө.::selection-д дараах шинж чанаруудыг ашиглаж болно: color, background, cursor болон outline."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "::selection"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "::selection"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "color"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "background"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "cursor"
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "outline"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "css-opacity",
+    "title": "CSS Opacity",
+    "navTitle": "CSS Opacity",
+    "legacyPath": "/cources/css/css-opacity",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "opacity"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарт элементийн тунгалаг байдлыг зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тунгалаг зураг /Transparent/"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "opacity"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарт багаас илүү тод гэсэн утгыг 0.0 - 1.0-н хооронд зааж өгнө."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "opacity 1Анхны утга /Default/"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "opacity 0.5"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "opacity 0.2"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/eloquent-benz-lclgg5?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Тунгалаг зураг Hover Effect"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "opacity"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанартай "
+          },
+          {
+            "type": "code",
+            "text": ":hover"
+          },
+          {
+            "type": "text",
+            "text": "сонгогчийг хамт ашиглах боломжтой."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/exciting-morning-hj827s?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Тунгалаг BOX"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бид "
+          },
+          {
+            "type": "code",
+            "text": "opacity"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарыг элементийн дэвсгэрт ашиглахад тухайн элементийн бүх хүү элемент тунгалаг байдлыг удамшуулан авдаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/kind-lewin-3wxhcc?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "Тунгалаг байдал RGBA"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэв "
+          },
+          {
+            "type": "code",
+            "text": "opacit"
+          },
+          {
+            "type": "text",
+            "text": "шинж чанарыг хүү элементэд зөвшөөрөхгүй, зөвхөн арын дэвсгэрт утга олгохыг хүсвэл RGBA өнгөний утгыг ашиглаарай."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/html-07tose?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  },
+  {
+    "slug": "css-attributes",
+    "title": "CSS Атрибут сонгогч",
+    "navTitle": "CSS attributes",
+    "legacyPath": "/cources/css/css-attributes",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тодорхой атрибуттай буюу шинж чанартай эсвэл утгатай HTML элементийг загварчилж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "CSS [атрибут] сонгогч"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "[атрибут]"
+          },
+          {
+            "type": "text",
+            "text": "сонгогч нь тухайн атрибут буюу шинж чанар бүхий элементийг сонгоход ашигладаг.Дараах жишээ нь бүх "
+          },
+          {
+            "type": "code",
+            "text": "<a>"
+          },
+          {
+            "type": "text",
+            "text": " элементээс target шинж чанарыг агуулсан элементийг сонгох болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/zealous-lucy-xn5tph?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS [атрибут=\"утга\"] сонгогч"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "[атрибут=\"утга\"]"
+          },
+          {
+            "type": "text",
+            "text": "сонгогч нь тодорхой шинж чанар, утгатай элементийг сонгоход ашигладаг.Дараах жишээ нь бүх "
+          },
+          {
+            "type": "code",
+            "text": "<a>"
+          },
+          {
+            "type": "text",
+            "text": " элементээс target шинж чанарыг агуулсан элементийг сонгох болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/priceless-cookies-qkqtkh?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      },
+      {
+        "type": "heading",
+        "text": "CSS [атрибут~=\"утга\"] сонгогч"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "[атрибут~=\"утга\"]"
+          },
+          {
+            "type": "text",
+            "text": "нь тухайн үгийг агуулсан атрибутын утгатай элементийг сонгоход ашигладаг.Дараах жишээ нь бүх элементийн title шинж чанарт \"mountain\" гэсэн дан, эсвэл хоосон зайгаар тусгаарласан утгатай элементүүдэд хамаарах болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ нь"
+      },
+      {
+        "type": "embed",
+        "provider": "codesandbox.io",
+        "src": "https://codesandbox.io/embed/lively-sun-qd9jwx?file=/index.html?fontsize=14&hidenavigation=1&theme=dark&editorsize=50"
+      }
+    ]
+  }
+]
