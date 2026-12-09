@@ -11,6 +11,19 @@ const nextConfig = {
       { protocol: 'https', hostname: 'images.unsplash.com' },
     ],
   },
+  // Legacy lesson URLs (misspelled "cources") keep working permanently.
+  async redirects() {
+    return [
+      { source: '/cources', destination: '/courses', permanent: true },
+      { source: '/cources/python/:path*', destination: '/courses/python', permanent: true },
+      { source: '/cources/cpp/:path*', destination: '/courses/cpp', permanent: true },
+      { source: '/cources/csharp/:path*', destination: '/courses/csharp', permanent: true },
+      // Empty stub page that was removed from the curriculum.
+      { source: '/cources/javascript/js-number', destination: '/courses/javascript', permanent: true },
+      { source: '/cources/:course(html|css|javascript)', destination: '/courses/:course', permanent: true },
+      { source: '/cources/:course(html|css|javascript)/:lesson', destination: '/courses/:course/:lesson', permanent: true },
+    ]
+  },
   webpack: (config, { isServer }) => {
     // Handle Node.js built-in modules for browser compatibility
     if (!isServer) {

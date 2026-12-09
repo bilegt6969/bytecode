@@ -1,81 +1,58 @@
-import type { Config } from "tailwindcss"
+import type { Config } from 'tailwindcss'
+
+// Bytecode Ultra design tokens. See docs/DESIGN_SYSTEM.md.
+const path = (fill: string, deep: string, tint: string) => ({ DEFAULT: fill, deep, tint })
 
 const config = {
-  darkMode: ["class"],
-  content: [
-    './pages/**/*.{ts,tsx}',
-    './components/**/*.{ts,tsx}',
-    './app/**/*.{ts,tsx}',
-    './data/**/*.json',
-    './src/**/*.{ts,tsx}',
-	],
-  prefix: "",
+  content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}', './lib/**/*.{ts,tsx}'],
   theme: {
-    container: {
-      center: true,
-      padding: "2rem",
-      screens: {
-        "2xl": "1400px",
-      },
-    },
+    screens: { sm: '640px', md: '768px', lg: '1024px', xl: '1280px' },
     extend: {
       colors: {
-        border: "hsl(var(--border))",
-        input: "hsl(var(--input))",
-        ring: "hsl(var(--ring))",
-        background: "hsl(var(--background))",
-        foreground: "hsl(var(--foreground))",
-        primary: {
-          DEFAULT: "hsl(var(--primary))",
-          foreground: "hsl(var(--primary-foreground))",
-        },
-        secondary: {
-          DEFAULT: "hsl(var(--secondary))",
-          foreground: "hsl(var(--secondary-foreground))",
-        },
-        destructive: {
-          DEFAULT: "hsl(var(--destructive))",
-          foreground: "hsl(var(--destructive-foreground))",
-        },
-        muted: {
-          DEFAULT: "hsl(var(--muted))",
-          foreground: "hsl(var(--muted-foreground))",
-        },
-        accent: {
-          DEFAULT: "hsl(var(--accent))",
-          foreground: "hsl(var(--accent-foreground))",
-        },
-        popover: {
-          DEFAULT: "hsl(var(--popover))",
-          foreground: "hsl(var(--popover-foreground))",
-        },
-        card: {
-          DEFAULT: "hsl(var(--card))",
-          foreground: "hsl(var(--card-foreground))",
-        },
+        paper: '#FBFAFF',
+        ink: '#1B1530',
+        graphite: '#5B5670',
+        line: '#E6E2F0',
+        night: { DEFAULT: '#160F2A', soft: '#221A3B', line: '#342A52', text: '#B9B2D6' },
+        sun: path('#F2B705', '#8A6200', '#FEF6DA'),
+        leaf: path('#1FA855', '#137A3D', '#E3F6EA'),
+        violet: path('#8B5CF6', '#6D3FE0', '#EFE9FE'),
+        coral: path('#F0453A', '#C62A20', '#FDE8E6'),
+        magenta: path('#E6408F', '#B8236B', '#FCE7F1'),
+        tangerine: path('#F97316', '#B54C05', '#FEEDE0'),
+        sky: path('#0EA5E9', '#0369A1', '#E0F3FC'),
+        teal: path('#14B8A6', '#0F766E', '#DDF6F2'),
       },
-      borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
+      fontFamily: {
+        sans: ['var(--font-onest)', 'Segoe UI', 'Noto Sans', 'system-ui', 'sans-serif'],
+        hand: ['var(--font-caveat)', 'cursive'],
+        mono: ['var(--font-mono)', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
       },
+      fontSize: {
+        'display-xl': ['clamp(2.75rem, 9vw, 8rem)', { lineHeight: '0.95', letterSpacing: '-0.05em', fontWeight: '600' }],
+        display: ['clamp(2.75rem, 6.5vw, 5.5rem)', { lineHeight: '1', letterSpacing: '-0.045em', fontWeight: '600' }],
+        h1: ['clamp(2.25rem, 4.5vw, 3.5rem)', { lineHeight: '1.05', letterSpacing: '-0.035em', fontWeight: '600' }],
+        h2: ['clamp(1.75rem, 3vw, 2.25rem)', { lineHeight: '1.15', letterSpacing: '-0.025em', fontWeight: '600' }],
+        h3: ['clamp(1.3125rem, 2vw, 1.5rem)', { lineHeight: '1.25', letterSpacing: '-0.015em', fontWeight: '600' }],
+        'body-lg': ['1.125rem', { lineHeight: '1.7' }],
+      },
+      borderRadius: { card: '14px', field: '10px', frame: '28px' },
+      boxShadow: {
+        lift: '0 1px 0 #E6E2F0, 0 8px 24px rgba(27, 21, 48, 0.08)',
+        sticker: '2px 3px 0 #1B1530',
+      },
+      maxWidth: { prose: '42rem', page: '75rem' },
       keyframes: {
-        "accordion-down": {
-          from: { height: "0" },
-          to: { height: "var(--radix-accordion-content-height)" },
-        },
-        "accordion-up": {
-          from: { height: "var(--radix-accordion-content-height)" },
-          to: { height: "0" },
-        },
+        draw: { to: { strokeDashoffset: '0' } },
+        'fade-in': { from: { opacity: '0' }, to: { opacity: '1' } },
       },
       animation: {
-        "accordion-down": "accordion-down 0.2s ease-out",
-        "accordion-up": "accordion-up 0.2s ease-out",
+        draw: 'draw 900ms cubic-bezier(0.2, 0.7, 0.2, 1) forwards',
+        'fade-in': 'fade-in 500ms ease-out forwards',
       },
     },
   },
-  plugins: [require("tailwindcss-animate")],
+  plugins: [],
 } satisfies Config
 
 export default config
