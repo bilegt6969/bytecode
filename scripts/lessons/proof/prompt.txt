@@ -1,0 +1,20 @@
+TASK: Proofread the Mongolian prose of a __COURSE__ course for secondary-school students and PROPOSE edits. Do not edit __IN__.
+
+CONTEXT:
+- __IN__ is a list of {id, kind, text}. Text between backticks is code; text between ** is bold.
+- The prose was converted from an old website. Common problems: misspellings, wrong or missing case suffixes on English terms (a hyphen joins a Mongolian suffix to a Latin word with correct vowel harmony: "ID-тай", "<p>-ийн", "margin-ийг"), capital letters in the middle of a sentence, missing or doubled punctuation, translation-like wording (noun + хийх/хийгдэх instead of a verb, "олон ...ууд" after a quantifier), and sentences that are unclear or technically wrong.
+
+FILES: create exactly one file, __OUT__, in the current folder: a JSON array of {"id", "old", "new", "reason"} where old is the exact full current text of that id and new is the full corrected text. Reason in English, under 15 words. Write the file early and add to it as you go, so partial work is never lost.
+
+CONSTRAINTS:
+- Every backtick segment and ** segment must appear in "new" unchanged and in the same order. Never touch code. If code itself is wrong, keep it and start the reason with "CODE:" describing the fix.
+- Keep meaning, facts and tone. Do not add new information, examples or sentences. Do not shorten text just to shorten it.
+- Do not rewrite text that is already correct and natural; propose only real fixes. Fewer, sure edits beat many unsure ones.
+- Your Mongolian must be natural: real verbs, no "текстэн", no passive "хүрээлэгдэнэ"-style constructions where an active verb works, no calques such as "орон нутгийн" for "local".
+- If a sentence is technically wrong about __COURSE__, propose a correction and start the reason with "TECH:".
+- Keep English terms the text already uses (element, property, margin) unless misspelled.
+- No other files, no shell, no network.
+
+ACCEPTANCE: __OUT__ is valid JSON; every id exists in __IN__; every old equals that id text exactly.
+
+OUTPUT: Number of proposals, and the 5 you are least sure about.

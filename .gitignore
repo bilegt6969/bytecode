@@ -41,3 +41,6 @@ next-env.d.ts
 /test-results/
 /playwright-report/
 /blob-report/
+
+# Python lesson build cache
+__pycache__/

@@ -2,6 +2,7 @@ import { z } from 'zod'
 import htmlLessons from '@/content/curriculum/html.lessons.json'
 import cssLessons from '@/content/curriculum/css.lessons.json'
 import javascriptLessons from '@/content/curriculum/javascript.lessons.json'
+import pythonLessons from '@/content/curriculum/python.lessons.json'
 import { lessonSchema, type Block, type Inline, type LessonSource } from './schema'
 
 export type { Block, Inline } from './schema'
@@ -170,7 +171,7 @@ export const courses: Course[] = [
     poster: 'stripes',
     summary: 'Анхны програмчлалын хэл',
     description: 'Энгийн, ойлгомжтой бичиглэлтэй, шинжлэх ухаан, автоматжуулалт, вэб зэрэг олон салбарт хэрэглэгддэг хэл.',
-  }),
+  }, pythonLessons),
   course({
     slug: 'cpp',
     name: 'C++',
@@ -201,7 +202,7 @@ export const tracks: Track[] = [
   {
     slug: 'languages',
     title: 'Програмчлалын хэлүүд',
-    description: 'Python, C++, C# хэлний хичээлүүд бэлтгэгдэж байна.',
+    description: 'Python-оос эхэлж, програмчлалын үндсийг сурна. C++, C# хэлний хичээлүүд бэлтгэгдэж байна.',
     courses: courses.filter((c) => ['python', 'cpp', 'csharp'].includes(c.slug)),
   },
 ]

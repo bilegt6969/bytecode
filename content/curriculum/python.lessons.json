@@ -1,0 +1,5692 @@
+[
+  {
+    "slug": "python-introduction",
+    "title": "Python Оршил",
+    "term": "Introduction",
+    "navTitle": "Python Intro",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Python бол 1991 онд Гвидо ван Россумын бүтээсэн програмчлалын хэл юм. Бичиглэл нь энгийн, англи хэлтэй ойролцоо тул програмчлалд анх суралцаж буй хүнд тохиромжтой."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Python юунд хэрэглэгддэг вэ"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Вэб сайтын сервер талыг бүтээхэд (Django, Flask)"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Өгөгдөл боловсруулж, шинжлэхэд"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Хиймэл оюун, машин сургалтад"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Файл эрэмбэлэх, тайлан гаргах зэрэг давтагдах ажлыг автоматжуулахад"
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Python суулгах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "python.org сайтаас өөрийн үйлдлийн системд тохирох хувилбарыг татаж суулгана. Суулгасны дараа терминалд дараах тушаалыг бичээд шалгаарай."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "bash",
+        "code": "python3 --version"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Терминал "
+          },
+          {
+            "type": "code",
+            "text": "Python 3.12.1"
+          },
+          {
+            "type": "text",
+            "text": " гэх мэтээр хувилбарын дугаарыг харуулбал суулгац амжилттай болсон байна. Windows дээр "
+          },
+          {
+            "type": "code",
+            "text": "python3"
+          },
+          {
+            "type": "text",
+            "text": "-ын оронд "
+          },
+          {
+            "type": "code",
+            "text": "python"
+          },
+          {
+            "type": "text",
+            "text": " гэж бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Windows дээр суулгахдаа "
+          },
+          {
+            "type": "strong",
+            "text": "Add python.exe to PATH"
+          },
+          {
+            "type": "text",
+            "text": " сонголтыг заавал тэмдэглээрэй. Тэмдэглээгүй бол терминал "
+          },
+          {
+            "type": "code",
+            "text": "python"
+          },
+          {
+            "type": "text",
+            "text": " тушаалыг танихгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Анхны програм"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дэлгэцэнд текст хэвлэхдээ "
+          },
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " функцийг ашиглана. "
+          },
+          {
+            "type": "code",
+            "text": "hello.py"
+          },
+          {
+            "type": "text",
+            "text": " нэртэй файл үүсгээд дараах мөрийг бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"Сайн уу, Python!\")",
+        "output": "Сайн уу, Python!"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Файлаа хадгалаад терминалаас "
+          },
+          {
+            "type": "code",
+            "text": "python3 hello.py"
+          },
+          {
+            "type": "text",
+            "text": " гэж ажиллуулна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хашилтад бичсэн текстийг тэмдэгт мөр гэдэг. Тэмдэгт мөрийг давхар ("
+          },
+          {
+            "type": "code",
+            "text": "\"...\""
+          },
+          {
+            "type": "text",
+            "text": ") эсвэл дан ("
+          },
+          {
+            "type": "code",
+            "text": "'...'"
+          },
+          {
+            "type": "text",
+            "text": ") хашилтад бичиж болно. Аль нэгийг нь сонгоод, нэг файлдаа тогтвортой хэрэглээрэй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"Миний нэр Тэмүүлэн\")\nprint('Би 15 настай')",
+        "output": "Миний нэр Тэмүүлэн\nБи 15 настай"
+      },
+      {
+        "type": "heading",
+        "text": "Тоо хэвлэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тоог хашилтгүй бичнэ. Python үйлдлийг эхлээд бодоод, дараа нь үр дүнг хэвлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(7 + 5)\nprint(\"7 + 5\")",
+        "output": "12\n7 + 5"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний мөр "
+          },
+          {
+            "type": "code",
+            "text": "12"
+          },
+          {
+            "type": "text",
+            "text": " гэж хэвлэнэ. Хоёр дахь мөрийн "
+          },
+          {
+            "type": "code",
+            "text": "7 + 5"
+          },
+          {
+            "type": "text",
+            "text": " хашилтад байгаа тул Python үүнийг бодохгүй, текстийг байгаагаар нь хэвлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Олон утгыг нэг дор хэвлэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " дотор хэд хэдэн утгыг таслалаар тусгаарлан бичиж болно. Python утга хооронд нэг хоосон зай авч хэвлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"Нийт оноо:\", 85 + 10)",
+        "output": "Нийт оноо: 95"
+      },
+      {
+        "type": "heading",
+        "text": "Алдааны мэдээллийг унших"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хашилтаа хаахаа мартвал Python програмыг ажиллуулахгүй, оронд нь алдааны мэдээлэл гаргана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"Сайн уу)",
+        "output": "SyntaxError: unterminated string literal (detected at line 1)"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Алдааны мэдээллийн сүүлийн мөрийг эхэлж уншаарай. "
+          },
+          {
+            "type": "code",
+            "text": "SyntaxError"
+          },
+          {
+            "type": "text",
+            "text": " нь бичиглэлийн алдаа, "
+          },
+          {
+            "type": "code",
+            "text": "unterminated string literal"
+          },
+          {
+            "type": "text",
+            "text": " нь хаагдаагүй тэмдэгт мөр гэсэн утгатай бөгөөд "
+          },
+          {
+            "type": "code",
+            "text": "line 1"
+          },
+          {
+            "type": "text",
+            "text": " нь алдаа аль мөрөнд байгааг заана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Дэлгэцэнд хэвлэхдээ "
+            },
+            {
+              "type": "code",
+              "text": "print()"
+            },
+            {
+              "type": "text",
+              "text": " функцийг ашиглана."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Текстийг хашилтад, тоог хашилтгүй бичнэ."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Алдаа гарвал мэдээллийн сүүлийн мөрийг эхэлж уншина."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "python-syntax",
+    "title": "Python Бичиглэл",
+    "term": "Syntax",
+    "navTitle": "Python Syntax",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Python програмын бичиглэл нь кодыг хэрхэн бичих дүрмийг хэлнэ. Эдгээр дүрмийг дагавал Python таны өгсөн зааврыг зөв уншина."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нэг мөрөнд нэг заавар"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энгийн заавар бүрийг тусдаа мөрөнд бичээрэй. Ингэснээр кодыг унших, алдаа гарсан мөрийг олоход хялбар."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"Сайн уу!\")\nprint(\"Би Python сурч байна.\")",
+        "output": "Сайн уу!\nБи Python сурч байна."
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхлээд эхний мөр, дараа нь хоёр дахь мөр ажиллана. Нэг мөрөнд олон зааврыг цэг таслалаар холбож болох ч эхэндээ тус тусад нь бичих нь ойлгомжтой."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энгийн мөрийг мөрийн эхнээс, урд нь хоосон зай авалгүй бичнэ. Мөрийн эхэнд зай авах нь Python-д утгатай бөгөөд үүнийг доор үзнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Зааврын дараалал"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Python кодыг дээрээс доош уншиж ажиллуулна. Дараалал өөрчлөгдвөл програмын үйлдэл ч өөрчлөгдөж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"Эхний мөр\")\nprint(\"Дараагийн мөр\")",
+        "output": "Эхний мөр\nДараагийн мөр"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ хоёр зааврыг сольж бичвэл хэвлэгдэх дараалал мөн солигдоно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"Дараагийн мөр\")\nprint(\"Эхний мөр\")",
+        "output": "Дараагийн мөр\nЭхний мөр"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Иймээс зааврыг хүссэн үр дүнгийн дарааллаар байрлуулаарай."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Догол мөр"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зарим заавар бусдын дотор байрлана. Жишээ нь "
+          },
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": " нөхцөлийн дараа ажиллах кодын өмнө дөрвөн хоосон зай авна. Энэ зайг догол мөр гэдэг бөгөөд Python аль заавар нөхцөлд хамаарахыг үүгээр танина."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "if True:\n    print(\"Нөхцөл биеллээ.\")",
+        "output": "Нөхцөл биеллээ."
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "if True:"
+          },
+          {
+            "type": "text",
+            "text": " мөрийн дараах заавар догол мөртэй тул нөхцөлт хэсэгт багтаж байна. Доторх мөр "
+          },
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": "-ээс дөрвөн зай дотогш эхэлж байна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "if True:\nprint(\"Алдаатай догол мөр\")",
+        "output": "IndentationError: expected an indented block after 'if' statement on line 1"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ жишээнд "
+          },
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": "-ийн дараах мөр догол мөргүй тул "
+          },
+          {
+            "type": "code",
+            "text": "IndentationError"
+          },
+          {
+            "type": "text",
+            "text": " гарна. Алдааны мэдээллийн сүүлийн мөрөөс Python "
+          },
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": "-ийн дараа догол мөртэй мөр хүлээж байсныг харж болно."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Догол мөрийг таб товчоор хийх боломжтой ч нэг төсөлдөө дөрвөн зайг тогтмол хэрэглээрэй. Зай, таб хоёрыг хольж болохгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Том жижиг үсэг ялгаатай"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Python том, жижиг үсгийг ялгана. Тиймээс "
+          },
+          {
+            "type": "code",
+            "text": "print"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "Print"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "PRINT"
+          },
+          {
+            "type": "text",
+            "text": " нь өөр өөр нэр гэж тооцогдоно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"Зөв бичигдсэн функц\")",
+        "output": "Зөв бичигдсэн функц"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " функцийг жижиг үсгээр бичнэ. Том үсгээр эхлүүлбэл Python өөр нэр хайна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "Print(\"Энэ мөр ажиллахгүй\")",
+        "output": "NameError: name 'Print' is not defined. Did you mean: 'print'?"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "Print"
+          },
+          {
+            "type": "text",
+            "text": " нэртэй функц тодорхойлоогүй тул "
+          },
+          {
+            "type": "code",
+            "text": "NameError"
+          },
+          {
+            "type": "text",
+            "text": " гарна. Функцийн нэрийг зөвхөн эхний үсгээр нь бус, бүх үсгийг нь нягталж бичээрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хоосон мөр"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зааврын хооронд хоосон мөр үлдээж кодоо хэсэглэж болно. Хоосон мөр програмын ажиллагаанд нөлөөлөхгүй ч холбоотой заавруудыг ялгаж харахад тусална."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"Нэр\")\n\nprint(\"Нас\")",
+        "output": "Нэр\nНас"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хоосон мөр нь өөрөө заавар биш. Харин кодыг уншихад амар болгох зай юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Энгийн заавар бүрийг тусдаа мөрөнд бичнэ."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Нөхцөлт хэсгийн кодыг догол мөрөөр ялгаж, дөрвөн зайг тогтмол хэрэглэнэ."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Python том жижиг үсгийг ялгадаг; хоосон мөр кодыг цэгцтэй харахад тусална."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "python-comments",
+    "title": "Python Тайлбар",
+    "term": "Comments",
+    "navTitle": "Python Comments",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Кодын тайлбар нь програм ажиллахад нөлөөлөхгүй, харин кодыг уншиж буй хүнд зориулсан тэмдэглэл юм. Python-д тайлбар "
+          },
+          {
+            "type": "code",
+            "text": "#"
+          },
+          {
+            "type": "text",
+            "text": " тэмдэгтээр эхэлнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Мөрийн эхэнд бичих тайлбар"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "#"
+          },
+          {
+            "type": "text",
+            "text": "-ийн араас бичсэн хэсгийг Python ажиллуулахгүй. Тайлбарыг тусдаа мөрөнд бичиж, дараах код юунд хэрэгтэйг товч бичиж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "# Нэрийг дэлгэцэнд хэвлэнэ\nprint(\"Сайн уу, Болороо!\")",
+        "output": "Сайн уу, Болороо!"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Python эхний мөрийг алгасаад "
+          },
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " зааврыг ажиллуулна."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хашилт доторх "
+          },
+          {
+            "type": "code",
+            "text": "#"
+          },
+          {
+            "type": "text",
+            "text": " тайлбар биш, текстийн нэг хэсэг юм. "
+          },
+          {
+            "type": "code",
+            "text": "print(\"#1 байр\")"
+          },
+          {
+            "type": "text",
+            "text": " нь "
+          },
+          {
+            "type": "code",
+            "text": "#1 байр"
+          },
+          {
+            "type": "text",
+            "text": " гэж хэвлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Мөрийн төгсгөлд тайлбар бичих"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Кодын ард зай аваад "
+          },
+          {
+            "type": "code",
+            "text": "#"
+          },
+          {
+            "type": "text",
+            "text": " бичвэл тухайн мөрийн үлдсэн хэсгийг тайлбар гэж үзнэ. Ийм тайлбар нь тэр мөрийн утгыг тодруулах үед хэрэгтэй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "age = 15  # Сурагчийн нас\nprint(age)",
+        "output": "15"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "age"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчид 15 оноогоод, дараа нь утгыг хэвлэнэ. "
+          },
+          {
+            "type": "code",
+            "text": "#"
+          },
+          {
+            "type": "text",
+            "text": "-ийн дараах үгс үр дүнд нэмэгдэхгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Кодыг түр идэвхгүй болгох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Туршилт хийхдээ кодын өмнө "
+          },
+          {
+            "type": "code",
+            "text": "#"
+          },
+          {
+            "type": "text",
+            "text": " тавьж түр идэвхгүй болгож болно. Python тухайн мөрийг алгасах тул бусад кодын үр дүнг шалгахад дөхөм."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "# print(\"Энэ мөр хэвлэгдэхгүй\")\nprint(\"Энэ мөр хэвлэгдэнэ\")",
+        "output": "Энэ мөр хэвлэгдэнэ"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний мөр тайлбар болсон учраас дэлгэцэнд зөвхөн хоёр дахь мөр гарна. Дахин ажиллуулахын тулд тайлбарын "
+          },
+          {
+            "type": "code",
+            "text": "#"
+          },
+          {
+            "type": "text",
+            "text": "-ийг авна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хэрэгтэй тайлбар бичих"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тайлбар нь кодын зорилго, шалтгааныг тодруулбал хэрэгтэй. Кодоос аль хэдийн харагдаж байгаа зүйлийг үгчлэн давтсан тайлбар юу ч нэмэхгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "# Бонус оноог нийт оноонд нэмнэ\ntotal_score = 80 + 15\nprint(total_score)",
+        "output": "95"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний тайлбар тооцооны зорилгыг хэлж байна. Харин "
+          },
+          {
+            "type": "code",
+            "text": "# total_score-д 80 + 15 онооно"
+          },
+          {
+            "type": "text",
+            "text": " гэх мэтээр кодыг үгчлэн давтах шаардлагагүй."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Код өөрчлөгдөхөд тайлбар хуучирч болно. Хэрэгтэй тайлбараа кодтойгоо хамт шинэчилж байгаарай."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хэд хэдэн мөрт тайлбар"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Python-д тусгай олон мөрт тайлбарын тэмдэглэгээ байхгүй. Олон мөрийн тэмдэглэл бичихдээ мөр бүрийн эхэнд "
+          },
+          {
+            "type": "code",
+            "text": "#"
+          },
+          {
+            "type": "text",
+            "text": " тавина."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "# Энэ хэсэгт оноог тооцно.\n# Дараа нь нийт дүнг дэлгэцэнд гаргана.\ntotal_score = 60 + 25\nprint(total_score)",
+        "output": "85"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Ингэж бичсэн "
+          },
+          {
+            "type": "code",
+            "text": "#"
+          },
+          {
+            "type": "text",
+            "text": "-тэй мөр бүр тусдаа тайлбар болно. Тайлбарыг товч, кодтой холбоотой байлгаарай."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Гурвалсан хашилттай текст"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гурвалсан хашилт ("
+          },
+          {
+            "type": "code",
+            "text": "\"\"\"...\"\"\""
+          },
+          {
+            "type": "text",
+            "text": " эсвэл "
+          },
+          {
+            "type": "code",
+            "text": "'''...'''"
+          },
+          {
+            "type": "text",
+            "text": ") нь тэмдэгт мөр үүсгэдэг болохоос тайлбарын тэмдэглэгээ биш. Функцийн эхэнд бичсэн ийм тэмдэгт мөрийг "
+          },
+          {
+            "type": "code",
+            "text": "docstring"
+          },
+          {
+            "type": "text",
+            "text": " гэдэг бөгөөд функцийн хичээлд дэлгэрэнгүй үзнэ. Энгийн тайлбарт "
+          },
+          {
+            "type": "code",
+            "text": "#"
+          },
+          {
+            "type": "text",
+            "text": "-ийг хэрэглэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "#"
+            },
+            {
+              "type": "text",
+              "text": "-ээр эхэлсэн хэсгийг Python ажиллуулахгүй."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Кодыг түр идэвхгүй болгохдоо тухайн мөрийн өмнө "
+            },
+            {
+              "type": "code",
+              "text": "#"
+            },
+            {
+              "type": "text",
+              "text": " тавина."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Сайн тайлбар кодыг давтахгүй, харин яагаад ингэж бичсэнийг тайлбарлана."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "python-variables",
+    "title": "Python Хувьсагч",
+    "term": "Variables",
+    "navTitle": "Python Variables",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагч бол утгад өгсөн нэр юм. Утгыг нэг удаа хадгалаад, дараа нь нэрээр нь дуудаж дахин дахин ашиглана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хувьсагч үүсгэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчид утга оноохдоо "
+          },
+          {
+            "type": "code",
+            "text": "="
+          },
+          {
+            "type": "text",
+            "text": " тэмдэг хэрэглэнэ. Зүүн талд нэрийг, баруун талд хадгалах утгыг бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "name = \"Номин\"\nage = 15"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энд "
+          },
+          {
+            "type": "code",
+            "text": "name"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчид тэмдэгт мөр, "
+          },
+          {
+            "type": "code",
+            "text": "age"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчид тоо оноолоо. Python "
+          },
+          {
+            "type": "code",
+            "text": "="
+          },
+          {
+            "type": "text",
+            "text": "-ийн баруун талын утгыг зүүн талын нэртэй холбоно."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Python-д "
+          },
+          {
+            "type": "code",
+            "text": "="
+          },
+          {
+            "type": "text",
+            "text": " нь утга оноодог, тэнцүү эсэхийг шалгадаггүй. Тэнцүү эсэхийг "
+          },
+          {
+            "type": "code",
+            "text": "=="
+          },
+          {
+            "type": "text",
+            "text": "-ээр шалгадгийг нөхцөлийн хичээлд үзнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хувьсагчийг ашиглах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчийн нэрийг "
+          },
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " дотор бичвэл Python хадгалсан утгыг хэвлэнэ. Нэрийг хашилтад хийхгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "name = \"Номин\"\nprint(name)",
+        "output": "Номин"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дэлгэцэнд "
+          },
+          {
+            "type": "code",
+            "text": "Номин"
+          },
+          {
+            "type": "text",
+            "text": " гэж гарна. Харин "
+          },
+          {
+            "type": "code",
+            "text": "print(\"name\")"
+          },
+          {
+            "type": "text",
+            "text": " гэж бичвэл Python хувьсагчийн утга биш, "
+          },
+          {
+            "type": "code",
+            "text": "name"
+          },
+          {
+            "type": "text",
+            "text": " гэсэн текстийг хэвлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "name = \"Номин\"\nprint(\"name\")",
+        "output": "name"
+      },
+      {
+        "type": "heading",
+        "text": "Утгыг өөрчлөх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг хувьсагчид дараа нь шинэ утга оноож болно. Ингэхэд хуучин утгыг шинэ утга орлоно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "age = 14\nage = 15\nprint(age)",
+        "output": "15"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхлээд "
+          },
+          {
+            "type": "code",
+            "text": "age"
+          },
+          {
+            "type": "text",
+            "text": " утга 14 байсан ч дараагийн оноолтын дараа 15 болно. Тиймээс хэвлэхэд "
+          },
+          {
+            "type": "code",
+            "text": "15"
+          },
+          {
+            "type": "text",
+            "text": " гарна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "total_score = 70\nprint(total_score)\ntotal_score = 85\nprint(total_score)",
+        "output": "70\n85"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "total_score"
+          },
+          {
+            "type": "text",
+            "text": "-ийг шинэчилсний дараа хэвлэсэн хоёр дахь утга өөрчлөгдсөн байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хувьсагчийн нэрийн дүрэм"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэрэнд англи үсэг, цифр, доогуур зураас ("
+          },
+          {
+            "type": "code",
+            "text": "_"
+          },
+          {
+            "type": "text",
+            "text": ") ашиглаж болно. Нэр цифрээр эхэлж болохгүй, зай болон "
+          },
+          {
+            "type": "code",
+            "text": "-"
+          },
+          {
+            "type": "text",
+            "text": " зэрэг тэмдэгт оруулж болохгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "name = \"Тэмүүлэн\"\nscore2 = 90\n_total = 5\nprint(name, score2, _total)",
+        "output": "Тэмүүлэн 90 5"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эдгээр нэр бүгд дүрмийн дагуу байна. Харин "
+          },
+          {
+            "type": "code",
+            "text": "2score"
+          },
+          {
+            "type": "text",
+            "text": " гэж цифрээр эхлүүлж болохгүй."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Python том, жижиг үсгийг ялгадаг учир "
+          },
+          {
+            "type": "code",
+            "text": "age"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": "Age"
+          },
+          {
+            "type": "text",
+            "text": " нь хоёр өөр хувьсагчийн нэр. Мөн "
+          },
+          {
+            "type": "code",
+            "text": "class"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": " зэрэг Python-ийн түлхүүр үгийг нэр болгон ашиглахгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "class = \"10А\"",
+        "output": "SyntaxError: invalid syntax"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "class"
+          },
+          {
+            "type": "text",
+            "text": " нь Python-ийн түлхүүр үг тул хувьсагчийн нэр болгосноор "
+          },
+          {
+            "type": "code",
+            "text": "SyntaxError"
+          },
+          {
+            "type": "text",
+            "text": " гарна. Түлхүүр үгс програмын бичиглэлд тусгай үүрэгтэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нэрийг ойлгомжтой бичих"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэр нь хувьсагчид ямар утга хадгалж байгааг илтгэхээр байвал кодыг ойлгоход амар. Python-д хэд хэдэн үгээ доогуур зураасаар холбож бичихийг "
+          },
+          {
+            "type": "code",
+            "text": "snake_case"
+          },
+          {
+            "type": "text",
+            "text": " хэв маяг гэдэг."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "student_name = \"Ану\"\ntotal_score = 95\nprint(student_name)\nprint(total_score)",
+        "output": "Ану\n95"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "student_name"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "total_score"
+          },
+          {
+            "type": "text",
+            "text": " хоёрын үгсийг "
+          },
+          {
+            "type": "code",
+            "text": "_"
+          },
+          {
+            "type": "text",
+            "text": " тусгаарлажээ. Python-д хувьсагчийн нэрийг ингэж бичих нь түгээмэл."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нэг мөрөнд хэд хэдэн хувьсагчид утга оноох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Холбоотой утгуудад нэг мөрөнд дарааллаар нь утга оноож болно. Нэр болон утгуудыг таслалаар тусгаарлана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "name, age = \"Ану\", 15\nprint(name)\nprint(age)",
+        "output": "Ану\n15"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний утга "
+          },
+          {
+            "type": "code",
+            "text": "name"
+          },
+          {
+            "type": "text",
+            "text": ", хоёр дахь утга "
+          },
+          {
+            "type": "code",
+            "text": "age"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчид очно. Одоохондоо хувьсагчийн утгыг тексттэй нийлүүлэн хэвлэх аргыг үзэхгүй; үүнийг дараагийн хичээлүүдэд үзнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "="
+            },
+            {
+              "type": "text",
+              "text": " тэмдгээр хувьсагчид утга оноож, нэрээр нь ашиглана."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Хувьсагчийн нэр цифрээр эхэлж болохгүй, түлхүүр үг байж болохгүй бөгөөд том жижиг үсгийг ялгана."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Утгатай, "
+            },
+            {
+              "type": "code",
+              "text": "snake_case"
+            },
+            {
+              "type": "text",
+              "text": " нэр сонго; хэд хэдэн хувьсагчид нэг мөрөнд утга оноож болно."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "python-datatypes",
+    "title": "Python Өгөгдлийн төрөл",
+    "term": "Data Types",
+    "navTitle": "Python Data Types",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өгөгдөл бүр өөрийн төрөлтэй. Төрөл нь тухайн утгатай ямар үйлдэл хийж болохыг тодорхойлно. Python-д эхлээд бүхэл тоо, бутархай тоо, тэмдэгт мөр, үнэн худлын утгыг ялгаж суръя."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Бүхэл тоо"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Аравтын цэггүй тоог бүхэл тоо гэдэг. Python-д ийм утгын төрлийг "
+          },
+          {
+            "type": "code",
+            "text": "int"
+          },
+          {
+            "type": "text",
+            "text": " гэж нэрлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "age = 15\nscore = 92\nprint(age)\nprint(score)",
+        "output": "15\n92"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "age"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": "score"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчид бүхэл тоо хадгалж байна. Тоог хашилтгүй бичдэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Бутархай тоо"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Аравтын цэгтэй тоог бутархай тоо гэдэг. Python-д түүний төрлийг "
+          },
+          {
+            "type": "code",
+            "text": "float"
+          },
+          {
+            "type": "text",
+            "text": " гэж нэрлэнэ. Аравтын бутархайг цэгээр бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "temperature = 23.5\nprice = 4.99\nprint(temperature)\nprint(price)",
+        "output": "23.5\n4.99"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "23.5"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": "4.99"
+          },
+          {
+            "type": "text",
+            "text": " нь "
+          },
+          {
+            "type": "code",
+            "text": "float"
+          },
+          {
+            "type": "text",
+            "text": " утга юм. Аравтын орныг тусгаарлахдаа таслал биш, цэг хэрэглээрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тэмдэгт мөр"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хашилтад бичсэн үг, өгүүлбэрийг тэмдэгт мөр гэдэг. Python-д түүний төрлийг "
+          },
+          {
+            "type": "code",
+            "text": "str"
+          },
+          {
+            "type": "text",
+            "text": " гэж нэрлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "name = \"Номин\"\nmessage = 'Сайн уу!'\nprint(name)\nprint(message)",
+        "output": "Номин\nСайн уу!"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэгт мөрийг дан эсвэл давхар хашилтад бичиж болно. Эхэлсэн хашилтаараа төгсгөөрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Үнэн худлын утга"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нөхцөл үнэн эсэхийг илэрхийлэх хоёр утга бий: "
+          },
+          {
+            "type": "code",
+            "text": "True"
+          },
+          {
+            "type": "text",
+            "text": " буюу үнэн, "
+          },
+          {
+            "type": "code",
+            "text": "False"
+          },
+          {
+            "type": "text",
+            "text": " буюу худал. Тэдгээрийн төрлийг "
+          },
+          {
+            "type": "code",
+            "text": "bool"
+          },
+          {
+            "type": "text",
+            "text": " гэдэг."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "is_sunny = True\nis_raining = False\nprint(is_sunny)\nprint(is_raining)",
+        "output": "True\nFalse"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "True"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": "False"
+          },
+          {
+            "type": "text",
+            "text": "-ийг хашилтгүй, эхний үсгийг нь томоор бичнэ. Хашилтад хийвэл "
+          },
+          {
+            "type": "code",
+            "text": "bool"
+          },
+          {
+            "type": "text",
+            "text": " биш, "
+          },
+          {
+            "type": "code",
+            "text": "str"
+          },
+          {
+            "type": "text",
+            "text": " болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(type(True))\nprint(type(\"True\"))",
+        "output": "<class 'bool'>\n<class 'str'>"
+      },
+      {
+        "type": "heading",
+        "text": "Утгын төрлийг таних"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "type()"
+          },
+          {
+            "type": "text",
+            "text": " функц тухайн утгын төрлийг харуулна. Үр дүнг уншихдаа төрлийн нэрийн өмнөх "
+          },
+          {
+            "type": "code",
+            "text": "class"
+          },
+          {
+            "type": "text",
+            "text": " гэдэг үгийг анзаараарай."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(type(12))\nprint(type(3.5))\nprint(type(\"сайн уу\"))\nprint(type(False))",
+        "output": "<class 'int'>\n<class 'float'>\n<class 'str'>\n<class 'bool'>"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эдгээр нь дарааллаараа "
+          },
+          {
+            "type": "code",
+            "text": "int"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "float"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "str"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "bool"
+          },
+          {
+            "type": "text",
+            "text": " төрлийн утга юм. Хувьсагчийн нэрийг "
+          },
+          {
+            "type": "code",
+            "text": "type()"
+          },
+          {
+            "type": "text",
+            "text": " дотор бичиж бас болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "score = 80\nprint(type(score))",
+        "output": "<class 'int'>"
+      },
+      {
+        "type": "heading",
+        "text": "Төрлийг хувиргах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зарим үед нэг төрлийн утгыг нөгөө төрөлд хувиргах хэрэг гарна. "
+          },
+          {
+            "type": "code",
+            "text": "int()"
+          },
+          {
+            "type": "text",
+            "text": " бүхэл тоо, "
+          },
+          {
+            "type": "code",
+            "text": "float()"
+          },
+          {
+            "type": "text",
+            "text": " бутархай тоо, "
+          },
+          {
+            "type": "code",
+            "text": "str()"
+          },
+          {
+            "type": "text",
+            "text": " тэмдэгт мөр болгон хувиргана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(int(\"25\"))\nprint(float(\"2.5\"))\nprint(str(7))",
+        "output": "25\n2.5\n7"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний хоёр мөр хашилттай тоог тоон утга болгоно. Сүүлийн мөр бүхэл тоог тэмдэгт мөр болгож байна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "number = int(\"25\")\nprint(number + 5)\nprint(type(str(number)))",
+        "output": "30\n<class 'str'>"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэгт мөрийг бүхэл тоо болгохдоо доторх тэмдэгтүүд нь бүхэл тоо байх ёстой. Үгүй бол Python утгыг хувиргаж чадахгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "number = int(\"арав\")",
+        "output": "ValueError: invalid literal for int() with base 10: 'арав'"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "int(\"арав\")"
+          },
+          {
+            "type": "text",
+            "text": " мөрөнд үг байгаа тул тоо болгон хувиргах боломжгүй. Ийм үед "
+          },
+          {
+            "type": "code",
+            "text": "ValueError"
+          },
+          {
+            "type": "text",
+            "text": " гарна."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувиргахдаа өгөгдөл тохирох эсэхийг шалгаарай: "
+          },
+          {
+            "type": "code",
+            "text": "int()"
+          },
+          {
+            "type": "text",
+            "text": " бүхэл тоон бичиглэл, "
+          },
+          {
+            "type": "code",
+            "text": "float()"
+          },
+          {
+            "type": "text",
+            "text": " бутархай тоон бичиглэлийг хүлээнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "int"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "float"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "str"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "bool"
+            },
+            {
+              "type": "text",
+              "text": " нь Python-ийн түгээмэл өгөгдлийн төрөл юм."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Утгын төрлийг "
+            },
+            {
+              "type": "code",
+              "text": "type()"
+            },
+            {
+              "type": "text",
+              "text": " функцээр харна."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "int()"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "float()"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "str()"
+            },
+            {
+              "type": "text",
+              "text": " утгыг хувиргана; тохирохгүй утга "
+            },
+            {
+              "type": "code",
+              "text": "ValueError"
+            },
+            {
+              "type": "text",
+              "text": " үүсгэнэ."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "python-numbers",
+    "title": "Python Тоо ба арифметик",
+    "term": "Numbers",
+    "navTitle": "Python Numbers",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Python тоон утгаар арифметик үйлдэл бодож чадна. Өмнөх хичээлд үзсэн "
+          },
+          {
+            "type": "code",
+            "text": "int"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": "float"
+          },
+          {
+            "type": "text",
+            "text": " төрлүүдийг ашиглан нийлбэр, ялгавар, үржвэр, хуваарийг олъё."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Арифметикийн үйлдлүүд"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дараах хүснэгтэд тоон илэрхийлэлд түгээмэл ашиглах операторуудыг харууллаа."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "type": "text",
+              "text": "Оператор"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Үүрэг"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Жишээ"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "type": "code",
+                "text": "+"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Нэмэх"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "8 + 3"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Хасах"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "8 - 3"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "*"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Үржүүлэх"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "8 * 3"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "/"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Хуваах"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "8 / 3"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "//"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Бүхэл хуваах"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "8 // 3"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "%"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Хуваалтын үлдэгдэл олох"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "8 % 3"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "**"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Зэрэгт дэвшүүлэх"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "2 ** 3"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Оператор нь тоонуудын хооронд бичигдэж, Python-д ямар үйлдэл хийхийг заана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(8 + 3)\nprint(8 - 3)\nprint(8 * 3)",
+        "output": "11\n5\n24"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "+"
+          },
+          {
+            "type": "text",
+            "text": " нийлбэр, "
+          },
+          {
+            "type": "code",
+            "text": "-"
+          },
+          {
+            "type": "text",
+            "text": " ялгавар, "
+          },
+          {
+            "type": "code",
+            "text": "*"
+          },
+          {
+            "type": "text",
+            "text": " үржвэрийг бодно. Тооны хооронд зай үлдээвэл илэрхийлэл уншихад амар."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хуваах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "/"
+          },
+          {
+            "type": "text",
+            "text": " оператор хуваарийг бутархай тоогоор гаргана. Хоёр тоо яг тэнцүү хуваагдсан ч үр дүн нь "
+          },
+          {
+            "type": "code",
+            "text": "float"
+          },
+          {
+            "type": "text",
+            "text": " төрөл байна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(8 / 2)\nprint(type(8 / 2))",
+        "output": "4.0\n<class 'float'>"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хариу 4-тэй тэнцүү боловч Python "
+          },
+          {
+            "type": "code",
+            "text": "4.0"
+          },
+          {
+            "type": "text",
+            "text": " гэж харуулна. Энэ нь "
+          },
+          {
+            "type": "code",
+            "text": "/"
+          },
+          {
+            "type": "text",
+            "text": " үйлдэл үргэлж "
+          },
+          {
+            "type": "code",
+            "text": "float"
+          },
+          {
+            "type": "text",
+            "text": " буцаадгийг харуулж байна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "//"
+          },
+          {
+            "type": "text",
+            "text": " оператор хуваалтын бүхэл хэсгийг авна. Харин "
+          },
+          {
+            "type": "code",
+            "text": "%"
+          },
+          {
+            "type": "text",
+            "text": " оператор хуваалтын үлдэгдлийг олно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(8 // 3)\nprint(8 % 3)",
+        "output": "2\n2"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "8-ыг 3-т хуваахад бүхэл хэсэг нь 2, үлдэгдэл нь 2 байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Зэрэгт дэвшүүлэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "**"
+          },
+          {
+            "type": "text",
+            "text": " оператор зүүн талын тоог баруун талын тооны зэрэгт дэвшүүлнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(2 ** 3)\nprint(5 ** 2)",
+        "output": "8\n25"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "2 ** 3"
+          },
+          {
+            "type": "text",
+            "text": " нь "
+          },
+          {
+            "type": "code",
+            "text": "2 * 2 * 2"
+          },
+          {
+            "type": "text",
+            "text": "-той тэнцүү. "
+          },
+          {
+            "type": "code",
+            "text": "5 ** 2"
+          },
+          {
+            "type": "text",
+            "text": " нь 5-ын квадрат."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Үйлдлийн дараалал"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг илэрхийлэлд хэд хэдэн оператор байвал Python эхлээд үржүүлэх, хуваах үйлдлийг, дараа нь нэмэх, хасах үйлдлийг бодно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(2 + 3 * 4)",
+        "output": "14"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхлээд "
+          },
+          {
+            "type": "code",
+            "text": "3 * 4"
+          },
+          {
+            "type": "text",
+            "text": "-ийг бодоод, гарсан 12 дээр 2-ыг нэмнэ. Тиймээс үр дүн 14 байна."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тооцооны дарааллыг өөрчлөхдөө хаалт хэрэглэнэ. Хаалт доторх үйлдлийг түрүүлж бодно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print((2 + 3) * 4)\nprint(2 * (3 + 4))",
+        "output": "20\n14"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эргэлзвэл бодох үйлдлээ хаалтад бичээрэй. Ингэвэл илэрхийллийн дараалал тодорхой харагдана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тоймлох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "round()"
+          },
+          {
+            "type": "text",
+            "text": " функц бутархай тоог хамгийн ойр бүхэл тоонд тоймлоно. Хоёр дахь утгыг өгвөл аравтын орны тоог зааж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(round(3.14159))\nprint(round(3.14159, 2))",
+        "output": "3\n3.14"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний үр дүн бүхэл тоонд, дараагийнх хоёр орны нарийвчлалтай тоймлогдоно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тэгээр хувааж болохгүй"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэгээр хуваах математик утгагүй тул Python ийм үйлдлийг зогсоож алдаа харуулна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(10 / 0)",
+        "output": "ZeroDivisionError: division by zero"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "ZeroDivisionError"
+          },
+          {
+            "type": "text",
+            "text": " нь тэгээр хуваахыг оролдсоныг заана. Хуваагч болсон тоог шалгаж, тэг биш утга өгөөрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "+"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "-"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "*"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "/"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "//"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "%"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "**"
+            },
+            {
+              "type": "text",
+              "text": " оператор тоон үйлдэл хийнэ."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Үржүүлэх, хуваах үйлдэл нэмэх, хасахаас түрүүлнэ; хаалт дарааллыг өөрчилнө."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "/"
+            },
+            {
+              "type": "text",
+              "text": " үргэлж "
+            },
+            {
+              "type": "code",
+              "text": "float"
+            },
+            {
+              "type": "text",
+              "text": " буцаана, "
+            },
+            {
+              "type": "code",
+              "text": "round()"
+            },
+            {
+              "type": "text",
+              "text": " тоймлоно, тэгээр хуваахад "
+            },
+            {
+              "type": "code",
+              "text": "ZeroDivisionError"
+            },
+            {
+              "type": "text",
+              "text": " гарна."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "python-strings",
+    "title": "Python Тэмдэгт мөр",
+    "term": "Strings",
+    "navTitle": "Python Strings",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хашилтад бичсэн үг, өгүүлбэрийг тэмдэгт мөр гэдгийг өмнөх хичээлд үзсэн. Энэ хичээлээр тэмдэгт мөрүүдийг холбох, хэсгийг нь авах, үсгийн хэлбэрийг өөрчлөх аргыг сурна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тэмдэгт мөрүүдийг холбох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хоёр тэмдэгт мөрийг "
+          },
+          {
+            "type": "code",
+            "text": "+"
+          },
+          {
+            "type": "text",
+            "text": " оператороор холбоно. Python тэдгээрийн дунд автоматаар зай нэмэхгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "first_name = \"Ану\"\nlast_name = \"Бат\"\nprint(first_name + last_name)\nprint(first_name + \" \" + last_name)",
+        "output": "АнуБат\nАну Бат"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэгт мөрийг тоотой "
+          },
+          {
+            "type": "code",
+            "text": "+"
+          },
+          {
+            "type": "text",
+            "text": " оператороор шууд холбож болохгүй. Тоог эхлээд "
+          },
+          {
+            "type": "code",
+            "text": "str()"
+          },
+          {
+            "type": "text",
+            "text": "-ээр тэмдэгт мөр болгоно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "age = 15\nprint(\"Нас: \" + str(age))",
+        "output": "Нас: 15"
+      },
+      {
+        "type": "heading",
+        "text": "Тэмдэгт мөрийг давтах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэгт мөрийг "
+          },
+          {
+            "type": "code",
+            "text": "*"
+          },
+          {
+            "type": "text",
+            "text": " оператороор бүхэл тоогоор үржүүлэхэд тухайн мөр заасан тоогоор давтагдана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"Сайн уу! \" * 3)\nprint(\"-\" * 10)",
+        "output": "Сайн уу! Сайн уу! Сайн уу! \n----------"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Үржүүлсэн тоо нь тэмдэгт мөр хэдэн удаа давтагдахыг заана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тэмдэгтийн тоог олох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "len()"
+          },
+          {
+            "type": "text",
+            "text": " функц тэмдэгт мөр доторх тэмдэгтийн тоог олно. Хоосон зай ч нэг тэмдэгтэд тооцогдоно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "message = \"Сайн уу\"\nprint(len(message))",
+        "output": "7"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Үгсийн хоорондох зайг тоолсон учир "
+          },
+          {
+            "type": "code",
+            "text": "len()"
+          },
+          {
+            "type": "text",
+            "text": "-ийн үр дүнд тэр зай мөн багтана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тэмдэгтээр нь хандах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэгт мөрийн тэмдэгтүүдийн дугаар 0-ээс эхэлнэ. Дөрвөлжин хаалтад дугаарыг бичиж нэг тэмдэгтийг авна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "word = \"Python\"\nprint(word[0])\nprint(word[1])",
+        "output": "P\ny"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "word[0]"
+          },
+          {
+            "type": "text",
+            "text": " эхний тэмдэгтийг, "
+          },
+          {
+            "type": "code",
+            "text": "word[1]"
+          },
+          {
+            "type": "text",
+            "text": " дараагийн тэмдэгтийг авна. Дугаар 0-ээс эхэлдгийг санаарай."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Сөрөг дугаар нь мөрийн төгсгөлөөс тоолно. "
+          },
+          {
+            "type": "code",
+            "text": "-1"
+          },
+          {
+            "type": "text",
+            "text": " сүүлийн тэмдэгтийг авна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "word = \"Python\"\nprint(word[-1])\nprint(word[-2])",
+        "output": "n\no"
+      },
+      {
+        "type": "heading",
+        "text": "Хэсгийг нь авах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэсгийг авахдаа эхлэх болон дуусах дугаарыг хоёр цэгээр тусгаарлана. Эхлэх дугаар орно, харин дуусах дугаар орохгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "word = \"Python\"\nprint(word[0:2])\nprint(word[2:])\nprint(word[:4])",
+        "output": "Py\nthon\nPyth"
+      },
+      {
+        "type": "heading",
+        "text": "Үсгийн хэлбэрийг өөрчлөх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": ".upper()"
+          },
+          {
+            "type": "text",
+            "text": " бүх үсгийг том, "
+          },
+          {
+            "type": "code",
+            "text": ".lower()"
+          },
+          {
+            "type": "text",
+            "text": " бүх үсгийг жижиг хэлбэрт оруулна. Эдгээр нь шинэ тэмдэгт мөр буцаана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "word = \"PyThOn\"\nprint(word.upper())\nprint(word.lower())",
+        "output": "PYTHON\npython"
+      },
+      {
+        "type": "heading",
+        "text": "Захын зайг арилгах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": ".strip()"
+          },
+          {
+            "type": "text",
+            "text": " мөрийн эхлэл, төгсгөлийн хоосон зайг арилгана. Үгийн дундах зайг хэвээр үлдээнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "name = \"  Номин  \"\nprint(name.strip())",
+        "output": "Номин"
+      },
+      {
+        "type": "heading",
+        "text": "Хэсгийг солих"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": ".replace()"
+          },
+          {
+            "type": "text",
+            "text": " эхний аргумент дахь хэсгийг хоёр дахь аргументаар солино."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "message = \"Би Java сурч байна.\"\nprint(message.replace(\"Java\", \"Python\"))",
+        "output": "Би Python сурч байна."
+      },
+      {
+        "type": "heading",
+        "text": "Тэмдэгт мөр өөрчлөгддөггүй"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэгт мөр үүссэний дараа доторх тэмдэгтийг нь шууд сольж болдоггүй. Өөрчлөх шаардлагатай бол "
+          },
+          {
+            "type": "code",
+            "text": ".replace()"
+          },
+          {
+            "type": "text",
+            "text": " шиг шинэ тэмдэгт мөр буцаадаг аргыг хэрэглэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "word = \"Python\"\nword[0] = \"J\"",
+        "output": "TypeError: 'str' object does not support item assignment"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дугаараар заасан тэмдэгтэд утга оноохыг оролдсон тул "
+          },
+          {
+            "type": "code",
+            "text": "TypeError"
+          },
+          {
+            "type": "text",
+            "text": " гарна. Эх тэмдэгт мөрийг хадгалж, шинэ үр дүнг хувьсагчид оноож болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "word = \"Python\"\nnew_word = \"J\" + word[1:]\nprint(new_word)",
+        "output": "Jython"
+      },
+      {
+        "type": "heading",
+        "text": "f-string ашиглах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчийн утгыг өгүүлбэрт оруулахад "
+          },
+          {
+            "type": "code",
+            "text": "f-string"
+          },
+          {
+            "type": "text",
+            "text": " хэрэглэнэ. Хашилтын өмнө "
+          },
+          {
+            "type": "code",
+            "text": "f"
+          },
+          {
+            "type": "text",
+            "text": " бичиж, утгыг "
+          },
+          {
+            "type": "code",
+            "text": "{}"
+          },
+          {
+            "type": "text",
+            "text": " дотор байрлуулна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "name = \"Ану\"\nage = 15\nprint(f\"Намайг {name} гэдэг, би {age} настай.\")",
+        "output": "Намайг Ану гэдэг, би 15 настай."
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчийн нэрийг "
+          },
+          {
+            "type": "code",
+            "text": "{}"
+          },
+          {
+            "type": "text",
+            "text": " дотор хашилтгүй бичнэ. "
+          },
+          {
+            "type": "code",
+            "text": "f"
+          },
+          {
+            "type": "text",
+            "text": " үсгийг мартвал Python хаалт доторх нэрийг утгаар нь солихгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Тэмдэгт мөрийг "
+            },
+            {
+              "type": "code",
+              "text": "+"
+            },
+            {
+              "type": "text",
+              "text": "-ээр холбож, "
+            },
+            {
+              "type": "code",
+              "text": "*"
+            },
+            {
+              "type": "text",
+              "text": "-аар давтаж, "
+            },
+            {
+              "type": "code",
+              "text": "len()"
+            },
+            {
+              "type": "text",
+              "text": "-ээр уртыг нь олно."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Тэмдэгтийн дугаар 0-ээс эхэлнэ; сөрөг дугаар төгсгөлөөс тоолж, зүсэлт хэсгийг авна."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": ".upper()"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": ".lower()"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": ".strip()"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": ".replace()"
+            },
+            {
+              "type": "text",
+              "text": " шинэ мөр буцаана; "
+            },
+            {
+              "type": "code",
+              "text": "f-string"
+            },
+            {
+              "type": "text",
+              "text": " хувьсагчийн утгыг өгүүлбэрт оруулна."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "python-input",
+    "title": "Python Оролт гаралт",
+    "term": "Input and Output",
+    "navTitle": "Python Input",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Програм "
+          },
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " ашиглан үр дүнгээ дэлгэцэнд гаргадаг. Харин хэрэглэгчээс утга авахдаа "
+          },
+          {
+            "type": "code",
+            "text": "input()"
+          },
+          {
+            "type": "text",
+            "text": " функцийг хэрэглэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хэрэглэгчээс утга авах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "input()"
+          },
+          {
+            "type": "text",
+            "text": " ажиллахад програм хэрэглэгчийн бичихийг хүлээнэ. Хаалт дотор асуулт бичвэл хариу оруулах заавар дэлгэцэнд харагдана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "name = input(\"Нэрээ бичнэ үү: \")\nprint(name)",
+        "output": "Нэрээ бичнэ үү: Номин\nНомин"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэглэгчийн бичсэн "
+          },
+          {
+            "type": "code",
+            "text": "Номин"
+          },
+          {
+            "type": "text",
+            "text": " утга "
+          },
+          {
+            "type": "code",
+            "text": "name"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчид хадгалагдаж, дараа нь хэвлэгдлээ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Оролт тэмдэгт мөр байдаг"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэглэгч тоо бичсэн ч "
+          },
+          {
+            "type": "code",
+            "text": "input()"
+          },
+          {
+            "type": "text",
+            "text": " үргэлж "
+          },
+          {
+            "type": "code",
+            "text": "str"
+          },
+          {
+            "type": "text",
+            "text": " төрлийн утга буцаана. Төрлийг нь хэвлэж шалгая."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "answer = input(\"Хэдэн настай вэ? \")\nprint(type(answer))",
+        "output": "Хэдэн настай вэ? 15\n<class 'str'>"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дэлгэцэнд "
+          },
+          {
+            "type": "code",
+            "text": "15"
+          },
+          {
+            "type": "text",
+            "text": " гэж харагдаж байгаа ч энэ утга тэмдэгт мөр юм. Үүнийг тоогоор нэмэх, хасахын өмнө "
+          },
+          {
+            "type": "code",
+            "text": "int()"
+          },
+          {
+            "type": "text",
+            "text": "-ээр хувиргана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Оролтын тоог хувиргах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "int(input(...))"
+          },
+          {
+            "type": "text",
+            "text": " гэж бичвэл хэрэглэгчийн оруулсан бүхэл тоон бичиглэлийг бүхэл тоо болгоно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "age = int(input(\"Насаа оруулна уу: \"))\nprint(age + 1)",
+        "output": "Насаа оруулна уу: 15\n16"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэглэгч "
+          },
+          {
+            "type": "code",
+            "text": "15"
+          },
+          {
+            "type": "text",
+            "text": " гэж оруулсан тул "
+          },
+          {
+            "type": "code",
+            "text": "age"
+          },
+          {
+            "type": "text",
+            "text": " нь бүхэл тоо болж, програм нэгээр нэмээд хэвлэлээ."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэрэглэгч тооноос өөр зүйл оруулбал "
+          },
+          {
+            "type": "code",
+            "text": "int()"
+          },
+          {
+            "type": "text",
+            "text": " хувиргаж чадахгүй, "
+          },
+          {
+            "type": "code",
+            "text": "ValueError"
+          },
+          {
+            "type": "text",
+            "text": " гарна. Тиймээс тоо оруулах зааврыг ойлгомжтой бичээрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нэр ба төрсөн оноор нас тооцох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Оролтыг хувьсагчид хадгалаад, нас тооцоолж болно. Энэ жишээнд одоогийн оныг "
+          },
+          {
+            "type": "code",
+            "text": "current_year"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчид шууд бичиж өгсөн."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "name = input(\"Нэрээ оруулна уу: \")\nbirth_year = int(input(\"Төрсөн оноо оруулна уу: \"))\ncurrent_year = 2026\nage = current_year - birth_year\nprint(f\"{name}, та {current_year} онд {age} нас хүрнэ.\")",
+        "output": "Нэрээ оруулна уу: Номин\nТөрсөн оноо оруулна уу: 2011\nНомин, та 2026 онд 15 нас хүрнэ."
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Програм эхлээд нэр, дараа нь төрсөн оныг асууна. Төрсөн оныг тоо болгож, 2026 оноос хасаад f-string дотор хэвлэлээ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "print()-ийн тусгаарлагч"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " дотор хэд хэдэн утга өгөхөд Python тэдгээрийн хооронд хоосон зай тавина. "
+          },
+          {
+            "type": "code",
+            "text": "sep="
+          },
+          {
+            "type": "text",
+            "text": " аргументаар энэ тусгаарлагчийг өөрчилж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"2026\", \"12\", \"09\", sep=\"-\")",
+        "output": "2026-12-09"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ жишээнд утгуудын хооронд хоосон зайны оронд зураас хэвлэгдэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Мөрийн төгсгөлийг тохируулах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " хэвлэсний дараа шинэ мөр эхлүүлдэг. "
+          },
+          {
+            "type": "code",
+            "text": "end="
+          },
+          {
+            "type": "text",
+            "text": " аргументаар төгсгөлд хэвлэх тэмдэгтээ зааж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(\"Сайн\", end=\" \")\nprint(\"уу!\")",
+        "output": "Сайн уу!"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний "
+          },
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " шинэ мөр эхлүүлээгүй тул хоёр дахь үг араас нь нэг зайтай хэвлэгдэнэ."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "code",
+            "text": "sep="
+          },
+          {
+            "type": "text",
+            "text": " нь нэг "
+          },
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " доторх утгуудын хооронд, "
+          },
+          {
+            "type": "code",
+            "text": "end="
+          },
+          {
+            "type": "text",
+            "text": " нь тухайн "
+          },
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": "-ийн төгсгөлд нөлөөлнө."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "input()"
+            },
+            {
+              "type": "text",
+              "text": " хэрэглэгчээс утга авч, үргэлж "
+            },
+            {
+              "type": "code",
+              "text": "str"
+            },
+            {
+              "type": "text",
+              "text": " төрлөөр буцаана."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Оруулсан бүхэл тоог тооцоонд ашиглахын өмнө "
+            },
+            {
+              "type": "code",
+              "text": "int()"
+            },
+            {
+              "type": "text",
+              "text": "-ээр хувиргана."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "print()"
+            },
+            {
+              "type": "text",
+              "text": "-ийн "
+            },
+            {
+              "type": "code",
+              "text": "sep="
+            },
+            {
+              "type": "text",
+              "text": " утгуудыг тусгаарлаж, "
+            },
+            {
+              "type": "code",
+              "text": "end="
+            },
+            {
+              "type": "text",
+              "text": " хэвлэсний дараах төгсгөлийг өөрчилнө."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "python-conditions",
+    "title": "Python Нөхцөл",
+    "term": "Conditions",
+    "navTitle": "Python If...Else",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Програм утгаас хамааран өөр өөр үйлдэл хийж болно. Нөхцөл үнэн эсэхийг шалгаж, тохирох кодыг ажиллуулахдаа "
+          },
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "elif"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "else"
+          },
+          {
+            "type": "text",
+            "text": " түлхүүр үгийг хэрэглэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Харьцуулах оператор"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Харьцуулах оператор хоёр утгыг жишиж, "
+          },
+          {
+            "type": "code",
+            "text": "True"
+          },
+          {
+            "type": "text",
+            "text": " эсвэл "
+          },
+          {
+            "type": "code",
+            "text": "False"
+          },
+          {
+            "type": "text",
+            "text": " буцаана. Тэнцүү эсэхийг "
+          },
+          {
+            "type": "code",
+            "text": "=="
+          },
+          {
+            "type": "text",
+            "text": "-ээр шалгадаг бол "
+          },
+          {
+            "type": "code",
+            "text": "="
+          },
+          {
+            "type": "text",
+            "text": " нь хувьсагчид утга онооно."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "type": "text",
+              "text": "Оператор"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Утга"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Жишээ"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "type": "code",
+                "text": "=="
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Тэнцүү эсэх"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "5 == 5"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "!="
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Тэнцүү биш эсэх"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "5 != 3"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "<"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Бага эсэх"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "3 < 5"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": ">"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Их эсэх"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "5 > 3"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "<="
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Бага буюу тэнцүү эсэх"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "5 <= 5"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": ">="
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Их буюу тэнцүү эсэх"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "5 >= 3"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "print(5 == 5)\nprint(5 != 3)\nprint(3 < 5)\nprint(5 >= 5)",
+        "output": "True\nTrue\nTrue\nTrue"
+      },
+      {
+        "type": "heading",
+        "text": "if нөхцөл"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": "-ийн араас нөхцөл, төгсгөлд нь хоёр цэг тавина. Нөхцөл үнэн үед догол мөрөөр эхэлсэн доторх код ажиллана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "age = 15\nif age >= 13:\n    print(\"Өсвөр насны сурагч\")",
+        "output": "Өсвөр насны сурагч"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "age >= 13"
+          },
+          {
+            "type": "text",
+            "text": " үнэн тул доторх "
+          },
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " ажиллаж, "
+          },
+          {
+            "type": "code",
+            "text": "Өсвөр насны сурагч"
+          },
+          {
+            "type": "text",
+            "text": " гэж хэвлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "age = 10\nif age >= 13:\n    print(\"Өсвөр насны сурагч\")"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ удаа нөхцөл худал тул "
+          },
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": " доторх код алгасагдана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "else нөхцөл"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "else"
+          },
+          {
+            "type": "text",
+            "text": " нь "
+          },
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": "-ийн нөхцөл худал үед ажиллана. "
+          },
+          {
+            "type": "code",
+            "text": "else"
+          },
+          {
+            "type": "text",
+            "text": "-ийн мөр мөн хоёр цэгээр төгсөж, доторх код догол мөртэй байна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "age = 10\nif age >= 13:\n    print(\"Өсвөр насны сурагч\")\nelse:\n    print(\"Бага насны сурагч\")",
+        "output": "Бага насны сурагч"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нөхцөл худал тул "
+          },
+          {
+            "type": "code",
+            "text": "else"
+          },
+          {
+            "type": "text",
+            "text": " хэсгийн "
+          },
+          {
+            "type": "code",
+            "text": "Бага насны сурагч"
+          },
+          {
+            "type": "text",
+            "text": " гэсэн үг хэвлэгдэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хэд хэдэн нөхцөл шалгах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний нөхцөл худал үед дараагийн нөхцөлийг "
+          },
+          {
+            "type": "code",
+            "text": "elif"
+          },
+          {
+            "type": "text",
+            "text": "-ээр шалгана. Аль нэг нөхцөл үнэн болмогц тохирох хэсэг ажиллаж, үлдсэн нөхцөлийг шалгахгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "score = 82\nif score >= 90:\n    grade = \"A\"\nelif score >= 80:\n    grade = \"B\"\nelif score >= 70:\n    grade = \"C\"\nelif score >= 60:\n    grade = \"D\"\nelse:\n    grade = \"F\"\nprint(grade)",
+        "output": "B"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Оноог их босгоос эхэлж шалгалаа. "
+          },
+          {
+            "type": "code",
+            "text": "score"
+          },
+          {
+            "type": "text",
+            "text": " нь 82 тул 90-ийн нөхцөл худал, 80-ын нөхцөл үнэн болж "
+          },
+          {
+            "type": "code",
+            "text": "B"
+          },
+          {
+            "type": "text",
+            "text": " хэвлэгдэнэ."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нөхцөлийг эрэмбээр нь бичээрэй. Хэрэв эхлээд "
+          },
+          {
+            "type": "code",
+            "text": "score >= 60"
+          },
+          {
+            "type": "text",
+            "text": " гэж шалгавал 82 оноотой сурагч тэр хэсэгт орж, илүү өндөр үнэлгээгээ авахгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Догол мөрийг зөв бичих"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "elif"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "else"
+          },
+          {
+            "type": "text",
+            "text": "-ийн дараах кодыг ижил хэмжээгээр догол мөртэй бичнэ. Нөхцөлийн хэсэг дуусмагц дараагийн зааврыг мөрийн эхнээс эхлүүлнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "temperature = 18\nif temperature > 25:\n    print(\"Дулаан байна.\")\n    print(\"Ус уугаарай.\")\nprint(\"Хэмжилт дууслаа.\")",
+        "output": "Хэмжилт дууслаа."
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний хоёр "
+          },
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " нь нөхцөл биелсэн үед ажиллана. Харин сүүлийнх нь догол мөргүй тул нөхцөлөөс гадуур үргэлж ажиллана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нөхцөлүүдийг холбох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "and"
+          },
+          {
+            "type": "text",
+            "text": " хоёр нөхцөл хоёулаа үнэн үед үнэн болно. "
+          },
+          {
+            "type": "code",
+            "text": "or"
+          },
+          {
+            "type": "text",
+            "text": "-ын хувьд ядаж нэг нөхцөл үнэн байхад хангалттай."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "age = 15\nhas_ticket = True\nif age >= 13 and has_ticket:\n    print(\"Тоглолт үзэж болно.\")\nif age < 13 or not has_ticket:\n    print(\"Нэвтрэх боломжгүй.\")",
+        "output": "Тоглолт үзэж болно."
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний нөхцөлд нас хүрсэн, тасалбартай байх хоёр шаардлага зэрэг биелнэ. "
+          },
+          {
+            "type": "code",
+            "text": "not"
+          },
+          {
+            "type": "text",
+            "text": " нь утгыг эсрэгээр нь хувиргаж, "
+          },
+          {
+            "type": "code",
+            "text": "has_ticket"
+          },
+          {
+            "type": "text",
+            "text": " худал эсэхийг шалгана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "is_weekend = True\nis_raining = False\nprint(is_weekend and not is_raining)\nprint(is_weekend or is_raining)",
+        "output": "True\nTrue"
+      },
+      {
+        "type": "heading",
+        "text": "Түгээмэл алдаа"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нөхцөл шалгахдаа "
+          },
+          {
+            "type": "code",
+            "text": "=="
+          },
+          {
+            "type": "text",
+            "text": "-ийн оронд "
+          },
+          {
+            "type": "code",
+            "text": "="
+          },
+          {
+            "type": "text",
+            "text": " бичвэл Python бичиглэлийн алдаа гаргана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "score = 80\nif score = 80:\n    print(\"Оноо 80\")",
+        "output": "SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": "-ийн нөхцөлд утга оноож болохгүй тул "
+          },
+          {
+            "type": "code",
+            "text": "SyntaxError"
+          },
+          {
+            "type": "text",
+            "text": " гарна. Тэнцүү эсэхийг шалгахдаа хоёр тэнцүүгийн тэмдэг ("
+          },
+          {
+            "type": "code",
+            "text": "=="
+          },
+          {
+            "type": "text",
+            "text": ") бичээрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "=="
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "!="
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "<"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": ">"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "<="
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": ">="
+            },
+            {
+              "type": "text",
+              "text": " оператор утгуудыг харьцуулна."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "if"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "elif"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "else"
+            },
+            {
+              "type": "text",
+              "text": " нь нөхцөлөөс хамааран аль код ажиллахыг сонгоно."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "and"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "or"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "not"
+            },
+            {
+              "type": "text",
+              "text": " нөхцөлүүдийг холбоно; доторх кодыг догол мөрөөр бичнэ."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "python-loops",
+    "title": "Python Давталт",
+    "term": "Loops",
+    "navTitle": "Python Loops",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг үйлдлийг олон удаа давтахдаа давталт хэрэглэнэ. "
+          },
+          {
+            "type": "code",
+            "text": "for"
+          },
+          {
+            "type": "text",
+            "text": " нь утгуудыг дарааллаар авч, "
+          },
+          {
+            "type": "code",
+            "text": "while"
+          },
+          {
+            "type": "text",
+            "text": " нь нөхцөл үнэн хэвээр байх хугацаанд ажиллана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "for болон range()"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "range()"
+          },
+          {
+            "type": "text",
+            "text": " тоонуудын дараалал үүсгэнэ. "
+          },
+          {
+            "type": "code",
+            "text": "for"
+          },
+          {
+            "type": "text",
+            "text": " давталт дарааллын утга бүрийг хувьсагчид өгч, доторх кодыг ажиллуулна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "for number in range(5):\n    print(number)",
+        "output": "0\n1\n2\n3\n4"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг аргументтай "
+          },
+          {
+            "type": "code",
+            "text": "range(5)"
+          },
+          {
+            "type": "text",
+            "text": " нь 0-ээс эхэлж 5-д хүрэхгүй тоонуудыг өгнө. Тиймээс 0, 1, 2, 3, 4 гэсэн таван тоо хэвлэгдлээ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "range()-д нэг аргумент өгөх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг аргумент нь дарааллын төгсгөлийг заана. Дараалал 0-ээс эхэлж, төгсгөлийн тоог оруулахгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "for number in range(3):\n    print(number)",
+        "output": "0\n1\n2"
+      },
+      {
+        "type": "heading",
+        "text": "range()-д хоёр аргумент өгөх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хоёр аргумент өгвөл эхлэх болон төгсөх утгыг заана. Эхлэх утга орно, төгсгөх утга орохгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "for number in range(2, 6):\n    print(number)",
+        "output": "2\n3\n4\n5"
+      },
+      {
+        "type": "heading",
+        "text": "range()-д гурван аргумент өгөх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гурав дахь аргумент нь алхмын хэмжээг заана. Алхам эерэг бол тоонууд өсөх дарааллаар гарна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "for number in range(1, 10, 2):\n    print(number)",
+        "output": "1\n3\n5\n7\n9"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энд 1-ээс эхлэн хоёр алхмаар нэмсээр, 10-аас бага тоонуудыг хэвлэв."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "1-ээс 10 хүртэл нэмэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Давталтын доторх хувьсагчийн утга бүрийг нийлбэрт нэмж болно. 1-ээс 10 хүртэлх тоонуудын нийлбэрийг бодъё."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "total = 0\nfor number in range(1, 11):\n    total = total + number\nprint(total)",
+        "output": "55"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "range(1, 11)"
+          },
+          {
+            "type": "text",
+            "text": " нь 1-ээс 10 хүртэлх тоог өгнө. Давталт бүрд "
+          },
+          {
+            "type": "code",
+            "text": "number"
+          },
+          {
+            "type": "text",
+            "text": "-ийг "
+          },
+          {
+            "type": "code",
+            "text": "total"
+          },
+          {
+            "type": "text",
+            "text": " дээр нэмж, эцэст нь 55 хэвлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тэмдэгт мөрөөр давтах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тэмдэгт мөрийг "
+          },
+          {
+            "type": "code",
+            "text": "for"
+          },
+          {
+            "type": "text",
+            "text": "-оор давтахад нэг удаад нэг тэмдэгт авна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "for letter in \"ном\":\n    print(letter)",
+        "output": "н\nо\nм"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Давталт эхний тэмдэгтийг, дараа нь дараагийн тэмдэгтийг "
+          },
+          {
+            "type": "code",
+            "text": "letter"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчид өгч хэвлэлээ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "while давталт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "while"
+          },
+          {
+            "type": "text",
+            "text": "-ийн дараах нөхцөл үнэн хэвээр байвал доторх код дахин ажиллана. Тоолуурын утгыг давталт дотор өөрчилж, нөхцөлийг худал болгох хэрэгтэй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "count = 1\nwhile count <= 3:\n    print(count)\n    count = count + 1",
+        "output": "1\n2\n3"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Давталт бүрд "
+          },
+          {
+            "type": "code",
+            "text": "count"
+          },
+          {
+            "type": "text",
+            "text": " нэгээр нэмэгдэнэ. 3-аас их болоход нөхцөл худал болж, давталт дуусна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Давталтаас гарах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "break"
+          },
+          {
+            "type": "text",
+            "text": " нь давталтыг шууд зогсооно. Хайж буй утгаа олсон үед цааш шалгах шаардлагагүй бол ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "for number in range(1, 6):\n    if number == 4:\n        break\n    print(number)",
+        "output": "1\n2\n3"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "number"
+          },
+          {
+            "type": "text",
+            "text": " 4 болоход "
+          },
+          {
+            "type": "code",
+            "text": "break"
+          },
+          {
+            "type": "text",
+            "text": " ажиллаж, 4-ийг хэвлэхээс өмнө давталт зогсоно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нэг алхмыг алгасах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "continue"
+          },
+          {
+            "type": "text",
+            "text": " нь одоогийн алхмын үлдсэн кодыг алгасаад дараагийн алхамд шилжинэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "for number in range(1, 6):\n    if number == 3:\n        continue\n    print(number)",
+        "output": "1\n2\n4\n5"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "3 дээр "
+          },
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " алгасагдсан тул бусад тоо хэвлэгдэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Төгсгөлгүй давталтаас сэргийлэх"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "code",
+            "text": "while"
+          },
+          {
+            "type": "text",
+            "text": "-ийн нөхцөл хэзээ ч худал болохгүй бол давталт зогсохгүй. Тоолуурыг нэмэхээ мартсан эсвэл нөхцөлийг өөрчилж чадахгүй үед төгсгөлгүй давталт үүснэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "count = 1\nwhile count <= 3:\n    print(count)\n    # count нэмэгдэхгүй тул энэ давталт зогсохгүй"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ кодыг ажиллуулахгүйгээр жишээ болгон харууллаа. Бодит кодод давталт дуусах нөхцөл болон түүнийг өөрчлөх алхам хоёул байгаа эсэхийг шалгаарай."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "for"
+            },
+            {
+              "type": "text",
+              "text": " дарааллын утга бүрээр давтаж, "
+            },
+            {
+              "type": "code",
+              "text": "range()"
+            },
+            {
+              "type": "text",
+              "text": " тоон дараалал үүсгэнэ."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "while"
+            },
+            {
+              "type": "text",
+              "text": " нөхцөл үнэн үед давтана; тоолуур эсвэл нөхцөлийг өөрчлөхөө бүү мартаарай."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "break"
+            },
+            {
+              "type": "text",
+              "text": " давталтыг зогсоож, "
+            },
+            {
+              "type": "code",
+              "text": "continue"
+            },
+            {
+              "type": "text",
+              "text": " одоогийн алхмыг алгасна."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "python-lists",
+    "title": "Python Жагсаалт",
+    "term": "Lists",
+    "navTitle": "Python Lists",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Жагсаалт нь хэд хэдэн утгыг нэг хувьсагчид дарааллаар хадгална. Жагсаалтыг дөрвөлжин хаалтад бичиж, утгуудыг таслалаар тусгаарлана. Ихэнхдээ нэг төрлийн утгуудыг хамтад нь хадгална."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жагсаалт үүсгэх"
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"гадил\", \"лийр\"]\nprint(fruits)",
+        "output": "['алим', 'гадил', 'лийр']"
+      },
+      {
+        "type": "heading",
+        "text": "Жагсаалтын утгад хандах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Жагсаалтын дугаар 0-ээс эхэлнэ. Дөрвөлжин хаалтад дугаар бичиж тухайн байрлалын утгыг авна. "
+          },
+          {
+            "type": "code",
+            "text": "len()"
+          },
+          {
+            "type": "text",
+            "text": " функц жагсаалтад хэдэн утга байгааг олно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"гадил\", \"лийр\"]\nprint(fruits[0])\nprint(fruits[1])",
+        "output": "алим\nгадил"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Сөрөг дугаараар төгсгөлөөс нь тоолж болно. "
+          },
+          {
+            "type": "code",
+            "text": "-1"
+          },
+          {
+            "type": "text",
+            "text": " сүүлийн, "
+          },
+          {
+            "type": "code",
+            "text": "-2"
+          },
+          {
+            "type": "text",
+            "text": " өмнөх утгыг заана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"гадил\", \"лийр\"]\nprint(fruits[-1])\nprint(fruits[-2])",
+        "output": "лийр\nгадил"
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"гадил\", \"лийр\"]\nprint(len(fruits))",
+        "output": "3"
+      },
+      {
+        "type": "heading",
+        "text": "Жагсаалтын утгыг өөрчлөх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Жагсаалт өөрчлөгддөг. Дугаар заагаад шинэ утга оноож болно. Харин тэмдэгт мөр үүссэний дараа доторх тэмдэгтийг нь шууд өөрчилж болдоггүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"гадил\", \"лийр\"]\nfruits[1] = \"тоор\"\nprint(fruits)",
+        "output": "['алим', 'тоор', 'лийр']"
+      },
+      {
+        "type": "heading",
+        "text": "Утга нэмэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": ".append()"
+          },
+          {
+            "type": "text",
+            "text": " утгыг жагсаалтын төгсгөлд, "
+          },
+          {
+            "type": "code",
+            "text": ".insert()"
+          },
+          {
+            "type": "text",
+            "text": " заасан байрлалд нэмнэ. "
+          },
+          {
+            "type": "code",
+            "text": "insert()"
+          },
+          {
+            "type": "text",
+            "text": "-ийн эхний аргумент нь байрлалын дугаар, дараагийнх нь нэмэх утга юм."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"гадил\"]\nfruits.append(\"лийр\")\nprint(fruits)",
+        "output": "['алим', 'гадил', 'лийр']"
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"лийр\"]\nfruits.insert(1, \"гадил\")\nprint(fruits)",
+        "output": "['алим', 'гадил', 'лийр']"
+      },
+      {
+        "type": "heading",
+        "text": "Утга хасах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": ".remove()"
+          },
+          {
+            "type": "text",
+            "text": " заасан утгын эхний таарсан тохиолдлыг хасна. "
+          },
+          {
+            "type": "code",
+            "text": ".pop()"
+          },
+          {
+            "type": "text",
+            "text": " дугаар өгвөл тухайн байрлалын утгыг хасаж буцаах бөгөөд дугаар өгөхгүй бол сүүлийн утгыг хасна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"гадил\", \"лийр\"]\nfruits.remove(\"гадил\")\nprint(fruits)",
+        "output": "['алим', 'лийр']"
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"гадил\", \"лийр\"]\nremoved_fruit = fruits.pop(1)\nprint(removed_fruit)\nprint(fruits)",
+        "output": "гадил\n['алим', 'лийр']"
+      },
+      {
+        "type": "heading",
+        "text": "Шалгах, давтах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "in"
+          },
+          {
+            "type": "text",
+            "text": " нь утга жагсаалтад байгаа эсэхийг шалгаж "
+          },
+          {
+            "type": "code",
+            "text": "True"
+          },
+          {
+            "type": "text",
+            "text": " эсвэл "
+          },
+          {
+            "type": "code",
+            "text": "False"
+          },
+          {
+            "type": "text",
+            "text": " буцаана. "
+          },
+          {
+            "type": "code",
+            "text": "for"
+          },
+          {
+            "type": "text",
+            "text": " давталт жагсаалтын утгуудыг дарааллаар авна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"гадил\", \"лийр\"]\nprint(\"гадил\" in fruits)\nprint(\"тоор\" in fruits)",
+        "output": "True\nFalse"
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"гадил\", \"лийр\"]\nfor fruit in fruits:\n    print(fruit)",
+        "output": "алим\nгадил\nлийр"
+      },
+      {
+        "type": "heading",
+        "text": "Тоон жагсаалтын тооцоо"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тоон жагсаалтын нийлбэр, хамгийн их, хамгийн бага утгыг "
+          },
+          {
+            "type": "code",
+            "text": "sum()"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "max()"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "min()"
+          },
+          {
+            "type": "text",
+            "text": " функцээр олно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "scores = [78, 92, 85, 67]\nprint(sum(scores))\nprint(max(scores))\nprint(min(scores))",
+        "output": "322\n92\n67"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ жишээний оноонуудын нийлбэр 322, хамгийн өндөр нь 92, хамгийн бага нь 67 байна. Хоосон жагсаалтад "
+          },
+          {
+            "type": "code",
+            "text": "sum()"
+          },
+          {
+            "type": "text",
+            "text": " 0 буцаана, харин "
+          },
+          {
+            "type": "code",
+            "text": "max()"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "min()"
+          },
+          {
+            "type": "text",
+            "text": " хоосон жагсаалтаас утга олж чадахгүй тул "
+          },
+          {
+            "type": "code",
+            "text": "ValueError"
+          },
+          {
+            "type": "text",
+            "text": " гарна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Байхгүй дугаараас үүсэх алдаа"
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "fruits = [\"алим\", \"гадил\", \"лийр\"]\nprint(fruits[3])",
+        "output": "IndexError: list index out of range"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гурван утгын дугаар 0, 1, 2 тул 3 дугаар байхгүй. Индекс ашиглахын өмнө "
+          },
+          {
+            "type": "code",
+            "text": "len()"
+          },
+          {
+            "type": "text",
+            "text": "-ээр жагсаалтын уртыг шалгаж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Жагсаалт хэд хэдэн утгыг дарааллаар хадгалж, дугаар нь 0-ээс эхэлнэ."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Жагсаалт өөрчлөгддөг; "
+            },
+            {
+              "type": "code",
+              "text": "append()"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "insert()"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "remove()"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "pop()"
+            },
+            {
+              "type": "text",
+              "text": " ашиглан утга нэмж, хасна."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "in"
+            },
+            {
+              "type": "text",
+              "text": " утга байгаа эсэхийг шалгана; "
+            },
+            {
+              "type": "code",
+              "text": "for"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "sum()"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "max()"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "min()"
+            },
+            {
+              "type": "text",
+              "text": " жагсаалтын өгөгдөлтэй ажиллана."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "python-functions",
+    "title": "Python Функц",
+    "term": "Functions",
+    "navTitle": "Python Functions",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функц нь нэр өгсөн, дахин ашиглаж болох кодын хэсэг юм. Нэг үйлдлийг олон газар бичихийн оронд функц үүсгээд хэрэгтэй үед нь дуудна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Функц тодорхойлох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функц үүсгэхдээ "
+          },
+          {
+            "type": "code",
+            "text": "def"
+          },
+          {
+            "type": "text",
+            "text": ", дараа нь нэр, хаалт, хоёр цэг бичнэ. Функцийн доторх код догол мөртэй байна. Тодорхойлсон функцээ дуудаж байж ажиллуулна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "def greet():\n    print(\"Сайн уу!\")"
+      },
+      {
+        "type": "heading",
+        "text": "Функц дуудах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функцийг ажиллуулахдаа нэрийнх нь дараа хаалт бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "def greet():\n    print(\"Сайн уу!\")\ngreet()",
+        "output": "Сайн уу!"
+      },
+      {
+        "type": "heading",
+        "text": "Параметр болон аргумент"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функцийн хаалтад бичсэн нэрийг параметр гэдэг. Функцийг дуудахдаа түүнд өгсөн бодит утгыг аргумент гэнэ. Функц ажиллахдаа аргументыг параметрт онооно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "def greet(name):\n    print(f\"Сайн уу, {name}!\")\ngreet(\"Ану\")",
+        "output": "Сайн уу, Ану!"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэд хэдэн параметр тодорхойлж, аргументыг ижил дарааллаар өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "def show_score(name, score):\n    print(f\"{name}: {score} оноо\")\nshow_score(\"Болд\", 92)",
+        "output": "Болд: 92 оноо"
+      },
+      {
+        "type": "heading",
+        "text": "return утга буцаах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "return"
+          },
+          {
+            "type": "text",
+            "text": " функцийн үр дүнг буцаана. Буцаасан утгыг хувьсагчид хадгалах эсвэл дараагийн тооцоонд ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "def add(first_number, second_number):\n    return first_number + second_number\nresult = add(3, 4)\nprint(result)",
+        "output": "7"
+      },
+      {
+        "type": "heading",
+        "text": "return ба print-ийн ялгаа"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": " утгыг дэлгэцэнд харуулдаг ч функцээс үр дүн буцаахгүй. "
+          },
+          {
+            "type": "code",
+            "text": "return"
+          },
+          {
+            "type": "text",
+            "text": " үр дүнг буцаах боловч өөрөө хэвлэхгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "def show_sum():\n    print(2 + 3)\ndef get_sum():\n    return 2 + 3\nshown_value = show_sum()\nreturned_value = get_sum()\nprint(\"show_sum буцаасан утга:\", shown_value)\nprint(\"get_sum буцаасан утга:\", returned_value)",
+        "output": "5\nshow_sum буцаасан утга: None\nget_sum буцаасан утга: 5"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний функц дуудагдах үед 5-ыг шууд хэвлэсэн ч "
+          },
+          {
+            "type": "code",
+            "text": "None"
+          },
+          {
+            "type": "text",
+            "text": " буцаана. Хоёр дахь функц 5-ыг буцаасан тул зөвхөн "
+          },
+          {
+            "type": "code",
+            "text": "print()"
+          },
+          {
+            "type": "text",
+            "text": "-д өгөх үед дэлгэцэнд гарлаа."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Анхдагч утгатай параметр"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Параметрт анхдагч утга өгвөл аргумент орхисон үед тэр утгыг хэрэглэнэ. Өөр утга өгвөл аргументын утга үйлчилнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "def greet(name=\"найз\"):\n    print(f\"Сайн уу, {name}!\")\ngreet()\ngreet(\"Номин\")",
+        "output": "Сайн уу, найз!\nСайн уу, Номин!"
+      },
+      {
+        "type": "heading",
+        "text": "Функцийн тайлбар мөр"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функцийн эхэнд, догол мөртэй бичсэн гурвалсан хашилттай текстийг "
+          },
+          {
+            "type": "code",
+            "text": "docstring"
+          },
+          {
+            "type": "text",
+            "text": " гэдэг. Энэ нь функц юу хийдгийг тайлбарлах бөгөөд "
+          },
+          {
+            "type": "code",
+            "text": "__doc__"
+          },
+          {
+            "type": "text",
+            "text": "-оор уншиж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "def square(number):\n    \"\"\"Тооны квадратыг буцаана.\"\"\"\n    return number * number\nprint(square(4))\nprint(square.__doc__)",
+        "output": "16\nТооны квадратыг буцаана."
+      },
+      {
+        "type": "heading",
+        "text": "Функцийн дотоод хувьсагч"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функц дотор үүсгэсэн хувьсагчийг тухайн функц дотроос ашиглана. Гаднаас нь шууд дуудахад Python тэр нэрийг танихгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "def calculate_total():\n    total = 10 + 5\n    print(total)\ncalculate_total()\nprint(total)",
+        "output": "NameError: name 'total' is not defined"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функц дотор "
+          },
+          {
+            "type": "code",
+            "text": "total"
+          },
+          {
+            "type": "text",
+            "text": " хэвлэгдсэний дараа гаднах мөрөнд уг нэр байхгүй тул "
+          },
+          {
+            "type": "code",
+            "text": "NameError"
+          },
+          {
+            "type": "text",
+            "text": " гарна. Гаднаас ашиглах үр дүнгээ "
+          },
+          {
+            "type": "code",
+            "text": "return"
+          },
+          {
+            "type": "text",
+            "text": "-ээр буцааж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жагсаалтын дундаж олох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өмнө үзсэн жагсаалт, давталт, функцээ ашиглан оноонуудын дунджийг олъё. Нийлбэрийг элементийн тоонд хуваана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "def average(scores):\n    total = 0\n    for score in scores:\n        total = total + score\n    return total / len(scores)\nstudent_scores = [80, 90, 100]\nprint(average(student_scores))",
+        "output": "90.0"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дундаж бодохдоо жагсаалт хоосон биш байх ёстой. Хоосон жагсаалтын урт 0 тул тэгээр хуваахаас сэргийлээрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "def"
+            },
+            {
+              "type": "text",
+              "text": "-ээр функц тодорхойлж, нэрийнх нь дараа хаалт бичин дуудна."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Параметр функцийн оролтын нэр, аргумент дуудлагын үеэр өгсөн утга; "
+            },
+            {
+              "type": "code",
+              "text": "return"
+            },
+            {
+              "type": "text",
+              "text": " үр дүн буцаана."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "print()"
+            },
+            {
+              "type": "text",
+              "text": " дэлгэцэнд харуулдаг, "
+            },
+            {
+              "type": "code",
+              "text": "docstring"
+            },
+            {
+              "type": "text",
+              "text": " функцийг тайлбарладаг, функц дотор үүсгэсэн хувьсагч зөвхөн тухайн функц дотроо үйлчилнэ."
+            }
+          ]
+        ]
+      }
+    ]
+  }
+]

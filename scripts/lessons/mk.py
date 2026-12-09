@@ -1,0 +1,129 @@
+"""Authoring helper for Bytecode lessons written in Python source form.
+
+Text uses `code` and **bold** markup (not in headings: headings are plain text).
+Python code blocks are executed when a lesson is built and their real output is
+stored, so a lesson can never show output its code does not produce.
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+
+TOKEN = re.compile(r"`([^`]+)`|\*\*([^*]+)\*\*")
+
+
+def inl(text):
+    out, pos = [], 0
+    for m in TOKEN.finditer(text):
+        if m.start() > pos:
+            out.append({"type": "text", "text": text[pos:m.start()]})
+        if m.group(1) is not None:
+            out.append({"type": "code", "text": m.group(1)})
+        else:
+            out.append({"type": "strong", "text": m.group(2)})
+        pos = m.end()
+    if pos < len(text):
+        out.append({"type": "text", "text": text[pos:]})
+    return out
+
+
+def H(text):
+    if "`" in text or "**" in text:
+        raise SystemExit(f"headings are plain text, remove the markup: {text}")
+    return {"type": "heading", "text": text}
+
+
+def P(text):
+    return {"type": "paragraph", "content": inl(text)}
+
+
+def N(text):
+    return {"type": "note", "content": inl(text)}
+
+
+def L(items, ordered=False):
+    return {"type": "list", "ordered": ordered, "items": [inl(i) for i in items]}
+
+
+def T(head, rows):
+    return {"type": "table", "head": [inl(h) for h in head], "rows": [[inl(c) for c in r] for r in rows]}
+
+
+RUNNABLE = ("python", "cpp")
+
+
+class _Result:
+    def __init__(self, returncode, stdout, stderr):
+        self.returncode, self.stdout, self.stderr = returncode, stdout, stderr
+
+
+def _run_cpp(code, stdin=None):
+    """Compile with clang++ (C++17) and run. A compile error comes back as returncode 1 and
+    stderr holding only the compiler's first 'error: ...' message, which is what a lesson shows."""
+    with tempfile.TemporaryDirectory() as d:
+        src, exe = os.path.join(d, "main.cpp"), os.path.join(d, "main")
+        with open(src, "w", encoding="utf-8") as f:
+            f.write(code)
+        c = subprocess.run(["clang++", "-std=c++17", "-o", exe, src], capture_output=True, text=True, timeout=60)
+        if c.returncode != 0:
+            first = next((l for l in c.stderr.splitlines() if "error:" in l), c.stderr.strip())
+            return _Result(1, "", first[first.index("error:"):] if "error:" in first else first)
+        r = subprocess.run([exe], input=stdin, capture_output=True, text=True, timeout=10)
+        return _Result(r.returncode, r.stdout, r.stderr)
+
+
+def _run(code, stdin=None, language="python"):
+    if language == "cpp":
+        return _run_cpp(code, stdin)
+    return subprocess.run([sys.executable, "-c", code], input=stdin, capture_output=True, text=True, timeout=10)
+
+
+def C(code, language="python", stdin=None, run=True, output=None, error=False):
+    """A code block. Python and C++ blocks run by default and store their real output.
+
+    error=True expects the code to fail and keeps the last line of the error.
+    stdin: the learner's typed answers. Then pass output= as the terminal transcript
+    (answers included); it is checked against the real output.
+    run=False: show the code without running it (shell commands, infinite loops).
+    """
+    block = {"type": "code", "language": language, "code": code}
+    if language in RUNNABLE and run and stdin is not None:
+        r = _run(code, stdin, language)
+        if r.returncode != 0 or output is None:
+            raise SystemExit(f"stdin example failed or has no transcript:\n{code}\n{r.stderr}")
+        # A terminal shows each typed answer and its Enter; piped stdin shows neither.
+        # Remove the answers from the transcript in order: what is left must equal the real output.
+        expected = output + "\n"
+        for answer in stdin.splitlines():
+            if answer + "\n" not in expected:
+                raise SystemExit(f"transcript does not show the typed answer {answer!r}:\n{code}")
+            expected = expected.replace(answer + "\n", "", 1)
+        if expected.rstrip("\n") != r.stdout.rstrip("\n"):
+            raise SystemExit(f"transcript differs from the real output:\n{code}\nreal: {r.stdout!r}\ntranscript minus answers: {expected!r}")
+        block["output"] = output
+        return block
+    if language in RUNNABLE and run:
+        r = _run(code, language=language)
+        if error:
+            if r.returncode == 0:
+                raise SystemExit(f"expected an error, got none:\n{code}")
+            output = r.stderr.strip().splitlines()[-1]
+        else:
+            if r.returncode != 0:
+                raise SystemExit(f"code failed:\n{code}\n{r.stderr}")
+            output = r.stdout.rstrip("\n")
+    if output:  # an empty result would show an empty output box
+        block["output"] = output
+    return block
+
+
+def lesson(slug, title, term, nav, blocks):
+    return {"slug": slug, "title": title, "term": term, "navTitle": nav, "blocks": blocks}
+
+
+def save(path, lessons):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(lessons, f, ensure_ascii=False, indent=2)
+        f.write("\n")

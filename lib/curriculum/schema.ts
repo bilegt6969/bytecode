@@ -15,7 +15,7 @@ export const blockSchema = z.discriminatedUnion('type', [
   z.object({ type: z.literal('paragraph'), content: inlines }),
   z.object({ type: z.literal('note'), content: inlines }),
   z.object({ type: z.literal('list'), ordered: z.boolean(), items: z.array(inlines) }),
-  z.object({ type: z.literal('code'), language: z.string(), code: z.string() }),
+  z.object({ type: z.literal('code'), language: z.string(), code: z.string(), output: z.string().optional() }),
   z.object({ type: z.literal('embed'), provider: z.string(), src: z.string().url().startsWith('https://') }),
   z.object({
     type: z.literal('image'),
@@ -33,7 +33,8 @@ export const lessonSchema = z.object({
   title: z.string().min(1),
   term: z.string().optional(),
   navTitle: z.string(),
-  legacyPath: z.string().startsWith('/cources/'),
+  /** Only lessons converted from the old site have one; it drives the /cources redirects. */
+  legacyPath: z.string().startsWith('/cources/').optional(),
   blocks: z.array(blockSchema),
 })
 

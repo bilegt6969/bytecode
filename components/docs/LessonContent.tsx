@@ -111,7 +111,7 @@ export function LessonContent({ blocks, color }: { blocks: Block[]; color: PathC
             )
           }
           case 'code':
-            return <CodeBlock key={index} code={block.code} language={block.language} />
+            return <CodeBlock key={index} code={block.code} language={block.language} output={block.output} />
           case 'embed':
             return <Embed key={index} src={block.src} provider={block.provider} index={exampleNumbers.get(index) ?? 0} />
           case 'image':
