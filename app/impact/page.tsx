@@ -2,11 +2,13 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { stats } from '@/lib/curriculum'
 import { CLASSROOM, FOUNDED, METRIC_DEFINITIONS, PARTNER_SCHOOLS } from '@/lib/site/facts'
+import { pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Нөлөө',
   description: 'Bytecode-ийн хүрсэн үр дүн, тоо бүрийг хэрхэн тоолдог тухай.',
-}
+  path: '/impact',
+})
 
 const FUNNEL = [
   { mn: 'Сайтад зочилсон', note: 'Хуудас нээсэн хүн бүр. Хамгийн том, хамгийн сул тоо.' },

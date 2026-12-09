@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Нууцлал',
   description: 'Bytecode ямар мэдээлэл цуглуулдаг, хэрхэн ашигладаг тухай.',
-}
+  path: '/privacy',
+})
 
 const ITEMS: { t: string; d: React.ReactNode }[] = [
   { t: 'Бүртгэл шаардахгүй', d: 'Хичээл уншиж, код бичихэд нэр, имэйл, нууц үг шаардахгүй.' },

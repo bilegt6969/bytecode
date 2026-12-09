@@ -3,11 +3,13 @@ import Link from 'next/link'
 import { CourseIcon } from '@/components/brand/CourseIcon'
 import { stats, tracks } from '@/lib/curriculum'
 import { formatMinutes } from '@/lib/format'
+import { pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Хичээлүүд',
-  description: 'HTML, CSS, JavaScript-ийн хичээлүүд монгол хэлээр.',
-}
+  description: 'HTML, CSS, JavaScript, Python-ийн үнэ төлбөргүй хичээлүүд монгол хэлээр. Вэб хөгжүүлэлт болон програмчлалын үндсийг эхнээс нь сур.',
+  path: '/courses',
+})
 
 export default function CoursesPage() {
   return (

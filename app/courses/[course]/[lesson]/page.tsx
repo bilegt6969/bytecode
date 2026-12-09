@@ -6,8 +6,9 @@ import { LessonContent } from '@/components/docs/LessonContent'
 import { Pager } from '@/components/docs/Pager'
 import { MarkComplete } from '@/components/learn/MarkComplete'
 import { TableOfContents } from '@/components/docs/TableOfContents'
-import { allLessons, getLesson } from '@/lib/curriculum'
 import { pathClasses } from '@/lib/path-colors'
+import { absoluteUrl, excerpt, jsonLd, pageMetadata, SITE_URL } from '@/lib/seo'
+import { allLessons, getLesson, lessonHref } from '@/lib/curriculum'
 
 type Props = { params: Promise<{ course: string; lesson: string }> }
 
@@ -21,10 +22,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { course, lesson } = await params
   const found = getLesson(course, lesson)
   if (!found) return {}
-  return {
-    title: `${found.course.name}: ${found.lesson.title}`,
-    description: `${found.course.name} хичээл ${found.lesson.number}. ${found.lesson.title}${found.lesson.term ? ` (${found.lesson.term})` : ''}`,
-  }
+  const { course: c, lesson: l } = found
+  const fallback = `${c.name} хичээл ${l.number}. ${l.title}${l.term ? ` (${l.term})` : ''}`
+  return pageMetadata({
+    title: `${c.name}: ${l.title}`,
+    description: excerpt(l.blocks) || fallback,
+    path: lessonHref(l),
+    type: 'article',
+  })
 }
 
 export default async function LessonPage({ params }: Props) {
@@ -33,9 +38,37 @@ export default async function LessonPage({ params }: Props) {
   if (!found) notFound()
   const { course, lesson, previous, next } = found
   const colors = pathClasses[course.color]
+  const structured = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'LearningResource',
+        name: lesson.title,
+        description: excerpt(lesson.blocks),
+        url: absoluteUrl(lessonHref(lesson)),
+        inLanguage: 'mn',
+        learningResourceType: 'Lesson',
+        educationalLevel: 'Beginner',
+        isAccessibleForFree: true,
+        timeRequired: `PT${lesson.minutes}M`,
+        ...(lesson.term ? { teaches: lesson.term } : {}),
+        isPartOf: { '@type': 'Course', name: `${course.name} хичээл`, url: absoluteUrl(`/courses/${course.slug}`) },
+        provider: { '@id': `${SITE_URL}/#organization` },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Хичээлүүд', item: absoluteUrl('/courses') },
+          { '@type': 'ListItem', position: 2, name: course.name, item: absoluteUrl(`/courses/${course.slug}`) },
+          { '@type': 'ListItem', position: 3, name: lesson.title, item: absoluteUrl(lessonHref(lesson)) },
+        ],
+      },
+    ],
+  }
 
   return (
     <div className="mx-auto grid max-w-page px-4 sm:px-6 lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[16rem_minmax(0,1fr)_13rem]">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(structured) }} />
       <DocsSidebar course={course} currentSlug={lesson.slug} />
 
       <article className="min-w-0 pb-8">

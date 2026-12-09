@@ -5,6 +5,7 @@ import { CourseIcon } from '@/components/brand/CourseIcon'
 import { DocsSidebar, MobileCourseNav } from '@/components/docs/CourseNav'
 import { courses, getCourse, lessonHref } from '@/lib/curriculum'
 import { formatMinutes } from '@/lib/format'
+import { absoluteUrl, jsonLd, pageMetadata, SITE_URL } from '@/lib/seo'
 
 type Props = { params: Promise<{ course: string }> }
 
@@ -16,7 +17,14 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const course = getCourse((await params).course)
-  return course ? { title: `${course.name} хичээл`, description: course.description } : {}
+  if (!course) return {}
+  const meta = pageMetadata({
+    title: `${course.name} хичээл монгол хэлээр`,
+    description: course.description,
+    path: `/courses/${course.slug}`,
+  })
+  // A course without lessons is a "coming soon" page: keep it out of search results until it has content.
+  return course.lessons.length ? meta : { ...meta, robots: { index: false, follow: true } }
 }
 
 export default async function CoursePage({ params }: Props) {
@@ -24,9 +32,27 @@ export default async function CoursePage({ params }: Props) {
   if (!course) notFound()
   const ready = course.lessons.length > 0
   const available = courses.filter((c) => c.lessons.length)
+  const structured = ready && {
+    '@context': 'https://schema.org',
+    '@type': 'Course',
+    name: `${course.name} хичээл`,
+    description: course.description,
+    url: absoluteUrl(`/courses/${course.slug}`),
+    inLanguage: 'mn',
+    isAccessibleForFree: true,
+    educationalLevel: 'Beginner',
+    provider: { '@id': `${SITE_URL}/#organization` },
+    hasPart: course.lessons.map((l) => ({
+      '@type': 'LearningResource',
+      name: l.title,
+      url: absoluteUrl(lessonHref(l)),
+      position: l.number,
+    })),
+  }
 
   return (
     <div className="mx-auto grid max-w-page px-4 sm:px-6 lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-10">
+      {structured && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(structured) }} />}
       {ready ? (
         <DocsSidebar course={course} />
       ) : (

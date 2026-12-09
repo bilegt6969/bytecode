@@ -2,11 +2,13 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { courses } from '@/lib/curriculum'
 import { CLASSROOM, PARTNER_SCHOOLS } from '@/lib/site/facts'
+import { pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Сургуулиудад',
   description: 'Bytecode-ийн монгол хэл дээрх програмчлалын хөтөлбөрийг сургуульдаа үнэ төлбөргүй ашиглах.',
-}
+  path: '/schools',
+})
 
 const OFFER = [
   { t: 'Үнэ төлбөргүй хөтөлбөр', d: 'Бүх хичээл, жишээ, дасгалыг сургуульдаа төлбөргүй ашиглана.' },

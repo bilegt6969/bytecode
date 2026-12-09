@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { formatDateMn, sortedPosts } from '@/lib/blog/posts'
+import { pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Блог',
   description: 'Bytecode-ийн хөгжүүлэлт, заах арга, суралцахуйн шинжлэх ухааны тухай тэмдэглэлүүд.',
-}
+  path: '/blog',
+})
 
 export default function BlogPage() {
   return (

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { formatDateMn, getPost, posts } from '@/lib/blog/posts'
+import { pageMetadata } from '@/lib/seo'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -14,7 +15,18 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getPost((await params).slug)
   return post
-    ? { title: post.title, description: post.summary, openGraph: { type: 'article', publishedTime: post.date, title: post.title } }
+    ? {
+        ...pageMetadata({ title: post.title, description: post.summary, path: `/blog/${post.slug}`, type: 'article' }),
+        openGraph: {
+          type: 'article',
+          publishedTime: post.date,
+          title: post.title,
+          description: post.summary,
+          url: `/blog/${post.slug}`,
+          siteName: 'Bytecode',
+          locale: 'mn_MN',
+        },
+      }
     : {}
 }
 

@@ -10,6 +10,9 @@ import { Roadmap } from '@/components/home/Roadmap'
 import { SectionHeading } from '@/components/home/SectionHeading'
 import { courses, getCourse, lessonHref, stats } from '@/lib/curriculum'
 import { formatMinutes } from '@/lib/format'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = { alternates: { canonical: '/' } }
 
 export default function HomePage() {
   const html = getCourse('html')!
