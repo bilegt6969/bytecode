@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl('/impact'), changeFrequency: 'monthly', priority: 0.4 },
     { url: absoluteUrl('/blog'), changeFrequency: 'weekly', priority: 0.5 },
     { url: absoluteUrl('/contact-us'), changeFrequency: 'yearly', priority: 0.3 },
+    { url: absoluteUrl('/teachers'), changeFrequency: 'monthly', priority: 0.7 },
     { url: absoluteUrl('/privacy'), changeFrequency: 'yearly', priority: 0.2 },
     { url: absoluteUrl('/en'), changeFrequency: 'monthly', priority: 0.4 },
   ]

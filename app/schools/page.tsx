@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { courses } from '@/lib/curriculum'
 import { CLASSROOM, PARTNER_SCHOOLS } from '@/lib/site/facts'
 import { pageMetadata } from '@/lib/seo'
+import { SchoolJoinForm } from '@/components/teachers/SchoolJoinForm'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Сургуулиудад',
@@ -12,14 +13,15 @@ export const metadata: Metadata = pageMetadata({
 
 const OFFER = [
   { t: 'Үнэ төлбөргүй хөтөлбөр', d: 'Бүх хичээл, жишээ, дасгалыг сургуульдаа төлбөргүй ашиглана.' },
-  { t: 'Хэвлэх боломжтой хичээл', d: 'Интернэт муу ангид хичээлийг хэвлэж тарааж болно. Хөтчийн “Хэвлэх” товчийг дарахад цэвэр хуудас гарна.' },
+  { t: 'Интернэтгүй ажиллана', d: 'Хичээлүүдийг компьютер, утсанд нэг удаа татвал интернэт тасарсан ч нээгдэнэ. Хэвлэж тарааж бас болно.' },
+  { t: 'Ангийн ахиц', d: 'Сурагчид ахицын кодоо илгээж, багш ангийнхаа ахицыг нэг хүснэгтээс харна. Бүртгэл, нууц үг шаардлагагүй.' },
   { t: 'Багшид дэмжлэг', d: 'Хичээлийг хэрхэн заах, хаанаас эхлэх талаар багш нартай хамтран төлөвлөнө.' },
   { t: 'Монгол хэлээр', d: 'Англи нэр томьёог хажууд нь бичсэн тул сурагчид аажмаар цээжилнэ.' },
 ]
 
 const STEPS = [
-  { t: 'Бидэнтэй холбогдох', d: 'Сургууль, анги, сурагчдын тоо, компьютерийн боломжоо бичнэ үү.' },
-  { t: 'Хичээлээ сонгох', d: 'Ихэвчлэн HTML-ээс эхэлж, CSS, JavaScript рүү шилждэг.' },
+  { t: 'Хүсэлт илгээх', d: 'Доорх маягтаар сургууль, сурагчдын тоо, компьютерийн боломжоо бичнэ үү.' },
+  { t: 'Хөтөлбөрөө сонгох', d: 'Багш нарын хуудаснаас долоо хоног бүрийн бэлэн төлөвлөгөө сонгоно. Ихэвчлэн HTML эсвэл Python-оос эхэлдэг.' },
   { t: 'Хичээллэж эхлэх', d: 'Бид багштай тогтмол холбоотой байж, санал хүсэлтийг нь хөтөлбөрт тусгана.' },
 ]
 
@@ -36,9 +38,14 @@ export default function SchoolsPage() {
           Програмчлалын багш, компьютер, монгол хэл дээрх хөтөлбөр хүрэлцээгүй сургууль олон. Bytecode-ийн хөтөлбөрийг сургуульдаа
           үнэ төлбөргүй ашиглаарай.
         </p>
-        <Link href="/contact-us" className="btn-primary mt-8">
-          Хамтран ажиллах
-        </Link>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link href="#join" className="btn-primary">
+            Сургуулиа бүртгүүлэх
+          </Link>
+          <Link href="/teachers" className="btn-ghost">
+            Багш нарт
+          </Link>
+        </div>
       </header>
 
       <section aria-labelledby="partners" className="mt-20 border-t border-hairline pt-12">
@@ -100,9 +107,14 @@ export default function SchoolsPage() {
             </li>
           ))}
         </ol>
-        <Link href="/contact-us" className="btn-ghost mt-10">
-          Холбоо барих
-        </Link>
+      </section>
+
+      <section id="join" aria-labelledby="join-title" className="mt-20 scroll-mt-24 border-t border-hairline pt-12">
+        <h2 id="join-title" className="text-h2">Сургуулиа бүртгүүлэх</h2>
+        <p className="mt-3 max-w-2xl text-muted">Үнэ төлбөргүй. Маягтыг бөглөсний дараа бид имэйлээр холбогдож, эхлэхэд тусална.</p>
+        <div className="mt-8 max-w-3xl">
+          <SchoolJoinForm />
+        </div>
       </section>
     </div>
   )

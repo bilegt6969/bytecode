@@ -35,6 +35,7 @@ export function SiteFooter() {
           <h2 className="text-small font-medium text-fg">Bytecode</h2>
           <ul className="mt-4 space-y-2.5 text-small">
             <li><Link href="/schools" className="transition-colors duration-200 hover:text-fg">Сургуулиуд</Link></li>
+            <li><Link href="/teachers" className="transition-colors duration-200 hover:text-fg">Багш нарт</Link></li>
             <li><Link href="/impact" className="transition-colors duration-200 hover:text-fg">Нөлөө</Link></li>
             <li><Link href="/blog" className="transition-colors duration-200 hover:text-fg">Блог</Link></li>
             <li><Link href="/about-us" className="transition-colors duration-200 hover:text-fg">Бидний тухай</Link></li>

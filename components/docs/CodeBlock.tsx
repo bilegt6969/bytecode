@@ -2,6 +2,8 @@
 
 import { useState } from 'react'
 
+const LABELS: Record<string, string> = { cpp: 'C++', csharp: 'C#', javascript: 'JavaScript', python: 'Python', html: 'HTML', css: 'CSS' }
+
 export function CodeBlock({ code, language, output }: { code: string; language: string; output?: string }) {
   const [copied, setCopied] = useState(false)
   const copy = async () => {
@@ -16,7 +18,7 @@ export function CodeBlock({ code, language, output }: { code: string; language: 
   return (
     <figure className="my-6 overflow-hidden rounded-field bg-surface">
       <figcaption className="flex items-center justify-between border-b border-hairline px-4 py-2">
-        <span className="font-mono text-[0.8rem] text-muted">{language}</span>
+        <span className="font-mono text-[0.8rem] text-muted">{LABELS[language] ?? language}</span>
         <button type="button" onClick={copy} className="rounded-full px-2.5 py-1 text-[0.8rem] text-muted hover:bg-raised hover:text-fg">
           {copied ? 'Хуулагдлаа' : 'Хуулах'}
         </button>

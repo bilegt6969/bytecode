@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { useProgress } from './progress-store'
+import { TeacherCode } from './TeacherCode'
 
 export interface DashCourse {
   slug: string
@@ -62,6 +63,7 @@ export function ProgressDashboard({ courses }: { courses: DashCourse[] }) {
           )
         })}
       </ul>
+      <TeacherCode courses={courses} done={done} />
       {finished > 0 && (
         <button type="button" onClick={reset} className="mt-10 text-small text-faint underline underline-offset-4 hover:text-muted">
           Ахицаа цэвэрлэх

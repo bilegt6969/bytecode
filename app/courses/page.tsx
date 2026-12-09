@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { CourseIcon } from '@/components/brand/CourseIcon'
-import { stats, tracks } from '@/lib/curriculum'
+import { OfflineDownload } from '@/components/offline/OfflineDownload'
+import { courses, stats, tracks } from '@/lib/curriculum'
+import { coursePaths } from '@/lib/offline'
 import { formatMinutes } from '@/lib/format'
 import { pageMetadata } from '@/lib/seo'
 
@@ -22,6 +24,9 @@ export default function CoursesPage() {
         <p className="mx-auto mt-6 max-w-xl text-lead text-muted">
           {stats.lessons} хичээл, {stats.examples} ажиллуулж болох жишээ. Үнэ төлбөргүй, бүртгэлгүй.
         </p>
+        <div className="flex justify-center">
+          <OfflineDownload paths={['/courses', ...courses.flatMap(coursePaths)]} label="Бүх хичээлийг офлайнд татах" />
+        </div>
       </header>
 
       {tracks.map((track) => (

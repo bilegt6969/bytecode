@@ -8,6 +8,7 @@ import { Logo } from '@/components/brand/Logo'
 const links = [
   { href: '/courses', label: 'Хичээлүүд' },
   { href: '/schools', label: 'Сургуулиуд' },
+  { href: '/teachers', label: 'Багш нарт' },
   { href: '/impact', label: 'Нөлөө' },
   { href: '/blog', label: 'Блог' },
   { href: '/about-us', label: 'Бидний тухай' },

@@ -4,6 +4,7 @@ import { Caveat, JetBrains_Mono, Onest } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/react'
 import { SiteHeader } from '@/components/site/SiteHeader'
 import { SiteFooter } from '@/components/site/SiteFooter'
+import { ServiceWorker } from '@/components/offline/ServiceWorker'
 import { jsonLd, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/seo'
 
 // Mongolian needs Ө ө Ү ү (U+04E8–04E9, U+04AE–04AF), which live in the cyrillic-ext subset.
@@ -49,6 +50,7 @@ export const metadata: Metadata = {
   },
   twitter: { card: 'summary_large_image' },
   formatDetection: { telephone: false },
+  appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: 'black' },
 }
 
 const siteJsonLd = {
@@ -88,6 +90,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <SiteFooter />
         <Analytics />
+        <ServiceWorker />
       </body>
     </html>
   )

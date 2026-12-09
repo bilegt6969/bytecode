@@ -4,7 +4,9 @@ import { notFound } from 'next/navigation'
 import { CourseIcon } from '@/components/brand/CourseIcon'
 import { DocsSidebar, MobileCourseNav } from '@/components/docs/CourseNav'
 import { courses, getCourse, lessonHref } from '@/lib/curriculum'
+import { OfflineDownload } from '@/components/offline/OfflineDownload'
 import { formatMinutes } from '@/lib/format'
+import { coursePaths } from '@/lib/offline'
 import { absoluteUrl, jsonLd, pageMetadata, SITE_URL } from '@/lib/seo'
 
 type Props = { params: Promise<{ course: string }> }
@@ -88,6 +90,7 @@ export default async function CoursePage({ params }: Props) {
               >
                 Эхний хичээлээс эхлэх
               </Link>
+              <OfflineDownload paths={coursePaths(course)} label="Офлайнд татах" />
             </>
           ) : (
             <div className="mt-10 max-w-xl rounded-card border border-edge bg-surface p-6">
