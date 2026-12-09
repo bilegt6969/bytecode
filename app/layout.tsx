@@ -35,6 +35,8 @@ export const metadata: Metadata = {
     'CSS',
     'JavaScript',
     'Python',
+    'C++',
+    'програмчлалын олимпиад',
     'вэб хөгжүүлэлт',
   ],
   openGraph: {

@@ -1,0 +1,5389 @@
+[
+  {
+    "slug": "cpp-introduction",
+    "title": "C++ Оршил",
+    "term": "Introduction",
+    "navTitle": "C++ Intro",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "C++ бол 1985 онд Бьярне Страуструпын бүтээсэн програмчлалын хэл юм. Хурдан ажилладаг тул тоглоом, үйлдлийн систем, хөтөч зэрэг том програм бичихэд өргөн хэрэглэгддэг. Монголын сурагчдын програмчлалын олимпиадад ч C++ хамгийн түгээмэл хэл билээ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "C++ ба Python"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Python кодыг шууд ажиллуулдаг бол C++-ийн кодыг эхлээд "
+          },
+          {
+            "type": "strong",
+            "text": "хөрвүүлэгч"
+          },
+          {
+            "type": "text",
+            "text": " (compiler) машины хэлэнд хөрвүүлж, дараа нь ажиллуулна. Ийм учраас C++ програм илүү хурдан ажиллах ч бичиглэлд нь анхаарах дүрэм арай олон."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хөрвүүлэгч суулгах"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Windows: Code::Blocks програмыг MinGW хөрвүүлэгчтэй хамт суулгана."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "macOS: терминалд "
+            },
+            {
+              "type": "code",
+              "text": "xcode-select --install"
+            },
+            {
+              "type": "text",
+              "text": " гэж бичиж суулгана."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Linux: ихэнхдээ "
+            },
+            {
+              "type": "code",
+              "text": "g++"
+            },
+            {
+              "type": "text",
+              "text": " аль хэдийн суусан байдаг."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Суулгасны дараа терминалд дараах тушаалыг бичээд шалгаарай."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "bash",
+        "code": "g++ --version"
+      },
+      {
+        "type": "heading",
+        "text": "Анхны програм"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "hello.cpp"
+          },
+          {
+            "type": "text",
+            "text": " нэртэй файл үүсгээд дараах кодыг бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n\nint main() {\n    std::cout << \"Сайн уу, C++!\" << std::endl;\n    return 0;\n}",
+        "output": "Сайн уу, C++!"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Файлаа хадгалаад терминалаас хөрвүүлж, ажиллуулна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "bash",
+        "code": "g++ hello.cpp -o hello\n./hello"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний тушаал "
+          },
+          {
+            "type": "code",
+            "text": "hello.cpp"
+          },
+          {
+            "type": "text",
+            "text": "-г хөрвүүлж "
+          },
+          {
+            "type": "code",
+            "text": "hello"
+          },
+          {
+            "type": "text",
+            "text": " нэртэй програм үүсгэнэ. Хоёр дахь тушаал тэр програмыг ажиллуулна. Windows дээр "
+          },
+          {
+            "type": "code",
+            "text": "./hello"
+          },
+          {
+            "type": "text",
+            "text": "-ийн оронд "
+          },
+          {
+            "type": "code",
+            "text": "hello"
+          },
+          {
+            "type": "text",
+            "text": " гэж бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Програмын бүтэц"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "#include <iostream>"
+            },
+            {
+              "type": "text",
+              "text": " нь дэлгэцэнд хэвлэх, гараас унших хэрэгслийг програмд оруулна."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "int main()"
+            },
+            {
+              "type": "text",
+              "text": " бол програмын эхлэл. Програм ажиллахад "
+            },
+            {
+              "type": "code",
+              "text": "{"
+            },
+            {
+              "type": "text",
+              "text": " ба "
+            },
+            {
+              "type": "code",
+              "text": "}"
+            },
+            {
+              "type": "text",
+              "text": " хоорондох код дарааллаараа ажиллана."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "std::cout <<"
+            },
+            {
+              "type": "text",
+              "text": " нь араас нь бичсэн утгыг дэлгэцэнд гаргана. "
+            },
+            {
+              "type": "code",
+              "text": "std::endl"
+            },
+            {
+              "type": "text",
+              "text": " мөрийг шилжүүлнэ."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "return 0;"
+            },
+            {
+              "type": "text",
+              "text": " програм амжилттай дууссаныг илэрхийлнэ."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "C++-д заавар бүр цэг таслалаар ("
+          },
+          {
+            "type": "code",
+            "text": ";"
+          },
+          {
+            "type": "text",
+            "text": ") төгсөнө. Цэг таслалаа мартах нь эхлэн суралцагчийн хамгийн түгээмэл алдаа юм."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "using namespace std"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "cout"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "endl"
+          },
+          {
+            "type": "text",
+            "text": " зэрэг нэр бүрийн өмнө "
+          },
+          {
+            "type": "code",
+            "text": "std::"
+          },
+          {
+            "type": "text",
+            "text": " бичих нь кодыг уртасгана. Програмын эхэнд "
+          },
+          {
+            "type": "code",
+            "text": "using namespace std;"
+          },
+          {
+            "type": "text",
+            "text": " гэж бичвэл "
+          },
+          {
+            "type": "code",
+            "text": "std::"
+          },
+          {
+            "type": "text",
+            "text": "-гүйгээр шууд хэрэглэж болно. Цаашдын хичээлүүдэд ингэж бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << \"Сайн уу, C++!\" << endl;\n    cout << \"Би C++ сурч байна.\" << endl;\n    return 0;\n}",
+        "output": "Сайн уу, C++!\nБи C++ сурч байна."
+      },
+      {
+        "type": "heading",
+        "text": "Тоо хэвлэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тоог хашилтгүй бичнэ. C++ үйлдлийг эхлээд бодоод, үр дүнг хэвлэнэ. Нэг "
+          },
+          {
+            "type": "code",
+            "text": "cout"
+          },
+          {
+            "type": "text",
+            "text": "-д хэд хэдэн утгыг "
+          },
+          {
+            "type": "code",
+            "text": "<<"
+          },
+          {
+            "type": "text",
+            "text": "-ээр залгаж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << 7 + 5 << endl;\n    cout << \"7 + 5\" << endl;\n    cout << \"Нийт оноо: \" << 85 + 10 << endl;\n    return 0;\n}",
+        "output": "12\n7 + 5\nНийт оноо: 95"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний мөр "
+          },
+          {
+            "type": "code",
+            "text": "12"
+          },
+          {
+            "type": "text",
+            "text": " гэж хэвлэнэ. Хоёр дахь мөрийн "
+          },
+          {
+            "type": "code",
+            "text": "7 + 5"
+          },
+          {
+            "type": "text",
+            "text": " хашилтад байгаа тул текстийг байгаагаар нь хэвлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Алдааны мэдээллийг унших"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Цэг таслалаа мартвал хөрвүүлэгч програмыг хөрвүүлэхгүй, алдааны мэдээлэл гаргана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << \"Сайн уу\" << endl\n    return 0;\n}",
+        "output": "error: expected ';' after expression"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "expected ';'"
+          },
+          {
+            "type": "text",
+            "text": " нь цэг таслал дутуу байгааг хэлж байна. Алдааны мэдээлэлд мөрийн дугаар бас гардаг тул тэр мөр болон өмнөх мөрийг нь шалгаарай."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "C++ кодыг эхлээд хөрвүүлж, дараа нь ажиллуулна."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Програм "
+            },
+            {
+              "type": "code",
+              "text": "int main()"
+            },
+            {
+              "type": "text",
+              "text": "-ээс эхэлж, дэлгэцэнд "
+            },
+            {
+              "type": "code",
+              "text": "cout"
+            },
+            {
+              "type": "text",
+              "text": "-оор хэвлэнэ."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Заавар бүрийг цэг таслалаар төгсгөнө."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpp-output",
+    "title": "C++ Гаралт ба тайлбар",
+    "term": "Output",
+    "navTitle": "C++ Output",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Програмын үр дүнг хэрэглэгчид харуулахад "
+          },
+          {
+            "type": "code",
+            "text": "cout"
+          },
+          {
+            "type": "text",
+            "text": " ашиглана. Түүний араас "
+          },
+          {
+            "type": "code",
+            "text": "<<"
+          },
+          {
+            "type": "text",
+            "text": " оператор, дараа нь хэвлэх утга тавина."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "cout"
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << \"Сайн уу!\";\n    return 0;\n}",
+        "output": "Сайн уу!"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "cout"
+          },
+          {
+            "type": "text",
+            "text": " нь хашилтад бичсэн текстийг яг тэр хэлбэрээр дэлгэцэнд гаргана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Мөр шилжүүлэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "endl"
+          },
+          {
+            "type": "text",
+            "text": " нь мөрийг шилжүүлдэг. "
+          },
+          {
+            "type": "code",
+            "text": "\"\\n\""
+          },
+          {
+            "type": "text",
+            "text": " escape sequence нь мөн шинэ мөр эхлүүлдэг."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << \"Эхний мөр\" << endl;\n    cout << \"Хоёр дахь мөр\" << endl;\n    return 0;\n}",
+        "output": "Эхний мөр\nХоёр дахь мөр"
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << \"Эхний мөр\\n\";\n    cout << \"Хоёр дахь мөр\\n\";\n    return 0;\n}",
+        "output": "Эхний мөр\nХоёр дахь мөр"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "code",
+            "text": "endl"
+          },
+          {
+            "type": "text",
+            "text": " мөр шилжүүлэхээс гадна гаралтын буферийг цэвэрлэдэг (flush). Олон мөр хэвлэх програмд "
+          },
+          {
+            "type": "code",
+            "text": "\"\\n\""
+          },
+          {
+            "type": "text",
+            "text": " илүү хурдан ажилладаг тул олимпиадад ихэвчлэн "
+          },
+          {
+            "type": "code",
+            "text": "\"\\n\""
+          },
+          {
+            "type": "text",
+            "text": "-г хэрэглэдэг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нэг cout-д олон утга"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг "
+          },
+          {
+            "type": "code",
+            "text": "cout"
+          },
+          {
+            "type": "text",
+            "text": "-д текст, тоо, хувьсагчийг "
+          },
+          {
+            "type": "code",
+            "text": "<<"
+          },
+          {
+            "type": "text",
+            "text": "-ээр залгаж олон утга хэвлэж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << \"Нийт оноо: \" << 85 + 10 << endl;\n    cout << \"Дундаж: \" << 10 << \"/\" << 12 << endl;\n    return 0;\n}",
+        "output": "Нийт оноо: 95\nДундаж: 10/12"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "<<"
+          },
+          {
+            "type": "text",
+            "text": "-ээр залгасан утгууд бичсэн дарааллаараа, хооронд нь зай авалгүй хэвлэгдэнэ. Зай хэрэгтэй бол "
+          },
+          {
+            "type": "code",
+            "text": "\" \""
+          },
+          {
+            "type": "text",
+            "text": "-г өөрөө нэмнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << 7 << \"+\" << 5 << \"=\" << 7 + 5 << endl;\n    cout << \"x = \" << 12 << endl;\n    return 0;\n}",
+        "output": "7+5=12\nx = 12"
+      },
+      {
+        "type": "heading",
+        "text": "Текст доторх escape sequence"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хашилт, налуу зураас, таб зэрэг тусгай тэмдэгтүүдийг текст дотор escape sequence-ээр бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "\\\""
+            },
+            {
+              "type": "text",
+              "text": " нь текст доторх хашилт."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "\\\\"
+            },
+            {
+              "type": "text",
+              "text": " нь текст доторх нэг налуу зураас."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "\\n"
+            },
+            {
+              "type": "text",
+              "text": " нь шинэ мөр."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "\\t"
+            },
+            {
+              "type": "text",
+              "text": " нь таб."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << \"Сэдэв: \\\"C++\\\"\\n\";\n    cout << \"Зам: C:\\\\lessons\\\\cpp\\n\";\n    cout << \"Овог\\tНэр\\nBat\\tBold\\n\";\n    return 0;\n}",
+        "output": "Сэдэв: \"C++\"\nЗам: C:\\lessons\\cpp\nОвог\tНэр\nBat\tBold"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хашилтын өмнө "
+          },
+          {
+            "type": "code",
+            "text": "\\"
+          },
+          {
+            "type": "text",
+            "text": " тавих эсвэл налуу зураасыг хоёр дахин бичихэд анхаарна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тайлбар"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "//"
+          },
+          {
+            "type": "text",
+            "text": "-ийн дараах текстийг хөрвүүлэгч алгасна. Нэг мөрийн тайлбар бичихэд "
+          },
+          {
+            "type": "code",
+            "text": "//"
+          },
+          {
+            "type": "text",
+            "text": " хэрэглэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // Мэндчилгээ хэвлэнэ\n    cout << \"Hello\" << endl;\n    // cout << \"Энэ мөр ажиллахгүй.\" << endl;\n    return 0;\n}",
+        "output": "Hello"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тайлбарыг олон мөрөөр үүсгэхэд "
+          },
+          {
+            "type": "code",
+            "text": "/*"
+          },
+          {
+            "type": "text",
+            "text": " ба "
+          },
+          {
+            "type": "code",
+            "text": "*/"
+          },
+          {
+            "type": "text",
+            "text": " хооронд бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    /*\n       Гаралтын хэсэг\n       дэлгэцэнд Сайн уу гэж хэвлэнэ.\n    */\n    cout << \"Сайн уу\" << endl;\n    return 0;\n}",
+        "output": "Сайн уу"
+      },
+      {
+        "type": "heading",
+        "text": "Кодын мөрийг түр идэвхгүй болгох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Кодын мөрийг түр ажиллуулахгүй байлгахын тулд мөрийн эхэнд "
+          },
+          {
+            "type": "code",
+            "text": "//"
+          },
+          {
+            "type": "text",
+            "text": " нэмнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << 1 << endl;\n    // cout << 2 << endl;\n    cout << 3 << endl;\n    return 0;\n}",
+        "output": "1\n3"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "//"
+          },
+          {
+            "type": "text",
+            "text": " зөвхөн тухайн нэг мөрийг тайлбар болгоно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Мөнгөн дүнг хэвлэх"
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << \"Ном: \" << 2 << \" ширхэг\" << endl;\n    cout << \"Нийт үнэ: \" << 2 * 3500 << \" төгрөг\" << endl;\n    return 0;\n}",
+        "output": "Ном: 2 ширхэг\nНийт үнэ: 7000 төгрөг"
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "cout"
+            },
+            {
+              "type": "text",
+              "text": " нь текст болон тоог "
+            },
+            {
+              "type": "code",
+              "text": "<<"
+            },
+            {
+              "type": "text",
+              "text": "-ээр нэг мөрөнд хэвлэнэ."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "endl"
+            },
+            {
+              "type": "text",
+              "text": " ба "
+            },
+            {
+              "type": "code",
+              "text": "\"\\n\""
+            },
+            {
+              "type": "text",
+              "text": " мөр шилжүүлнэ."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "//"
+            },
+            {
+              "type": "text",
+              "text": " ба "
+            },
+            {
+              "type": "code",
+              "text": "/* */"
+            },
+            {
+              "type": "text",
+              "text": " тайлбар бичихэд хэрэглэгдэнэ."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpp-variables",
+    "title": "C++ Хувьсагч",
+    "term": "Variables",
+    "navTitle": "C++ Variables",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагч нь програм ажиллаж байх үед утга хадгалдаг нэртэй сав юм. C++-д хувьсагчийг хэрэглэхээсээ өмнө ямар төрлийн утга хадгалахыг зарлана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хувьсагч зарлах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхлээд төрлийг, дараа нь хувьсагчийн нэрийг бичээд цэг таслалаар төгсөнө."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int age;\n    age = 15;\n    cout << age << endl;\n    return 0;\n}",
+        "output": "15"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "int age;"
+          },
+          {
+            "type": "text",
+            "text": " нь бүхэл тоо хадгалах "
+          },
+          {
+            "type": "code",
+            "text": "age"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчийг зарлаж байна. Дараагийн мөрөнд түүнд "
+          },
+          {
+            "type": "code",
+            "text": "15"
+          },
+          {
+            "type": "text",
+            "text": " гэсэн утга өгөөд хэвлэв."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Өгөгдлийн төрлүүд"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчийн төрөл нь ямар утга хадгалж болохыг тодорхойлно."
+          }
+        ]
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "type": "text",
+              "text": "Төрөл"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Юу хадгалах вэ"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Жишээ"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "type": "code",
+                "text": "int"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Бүхэл тоо"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "int count = 12;"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "double"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Бутархай тоо"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "double price = 3.5;"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "char"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Нэг тэмдэгт"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "char grade = 'A';"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "bool"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Үнэн эсвэл худал"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "bool ready = true;"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "string"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Тэмдэгт мөр"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "string name = \"Bat\";"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "string"
+          },
+          {
+            "type": "text",
+            "text": " төрөл ашиглахын тулд "
+          },
+          {
+            "type": "code",
+            "text": "#include <string>"
+          },
+          {
+            "type": "text",
+            "text": " мөрийг нэмнэ. Тэмдэгт мөрийг давхар хашилтад, "
+          },
+          {
+            "type": "code",
+            "text": "char"
+          },
+          {
+            "type": "text",
+            "text": "-ыг дан хашилтад бичдэг."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    int age = 15;\n    double height = 1.62;\n    char grade = 'A';\n    bool ready = true;\n    string name = \"Bat\";\n    cout << name << \", \" << age << endl;\n    cout << height << \" \" << grade << \" \" << ready << endl;\n    return 0;\n}",
+        "output": "Bat, 15\n1.62 A 1"
+      },
+      {
+        "type": "heading",
+        "text": "Утга оноох ба өөрчлөх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "="
+          },
+          {
+            "type": "text",
+            "text": " тэмдэг хувьсагчид утга онооно. Зарласны дараа утгыг нь дахин өөрчилж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int score = 10;\n    cout << score << endl;\n    score = 25;\n    cout << score << endl;\n    return 0;\n}",
+        "output": "10\n25"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний хэвлэлтэд "
+          },
+          {
+            "type": "code",
+            "text": "10"
+          },
+          {
+            "type": "text",
+            "text": ", дараагийнх нь "
+          },
+          {
+            "type": "code",
+            "text": "25"
+          },
+          {
+            "type": "text",
+            "text": " гарна. Хувьсагчийн шинэ утга хуучин утгыг орлоно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хэд хэдэн хувьсагч"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Ижил төрлийн хэд хэдэн хувьсагчийг нэг мөрөнд таслалаар тусгаарлан зарлаж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int apples = 3, pears = 4, total = 0;\n    total = apples + pears;\n    cout << total << endl;\n    return 0;\n}",
+        "output": "7"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ хэлбэрт зарласан хувьсагч бүр тусдаа нэртэй бөгөөд "
+          },
+          {
+            "type": "code",
+            "text": "int"
+          },
+          {
+            "type": "text",
+            "text": " төрлийн утга хадгална."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тогтмол утга"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Өөрчлөгдөх ёсгүй утгыг "
+          },
+          {
+            "type": "code",
+            "text": "const"
+          },
+          {
+            "type": "text",
+            "text": " гэж зарлана. "
+          },
+          {
+            "type": "code",
+            "text": "const"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчид эхний утгыг заавал өгнө."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    const int days_in_week = 7;\n    cout << days_in_week << endl;\n    return 0;\n}",
+        "output": "7"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тогтмол утгыг өөрчлөхийг хөрвүүлэгч зөвшөөрөхгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    const int days_in_week = 7;\n    days_in_week = 8;\n    cout << days_in_week << endl;\n    return 0;\n}",
+        "output": "error: cannot assign to variable 'days_in_week' with const-qualified type 'const int'"
+      },
+      {
+        "type": "heading",
+        "text": "Нэр сонгох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчийн нэрийг утгыг нь ойлгомжтой илэрхийлэхээр сонгоорой. Англи үсгээр эхлүүлж, олон үгтэй нэрэнд "
+          },
+          {
+            "type": "code",
+            "text": "snake_case"
+          },
+          {
+            "type": "text",
+            "text": " хэрэглэж болно."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "score"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "total_price"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "student_age"
+            },
+            {
+              "type": "text",
+              "text": " зэрэг нэр зөв."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Нэр тоогоор эхэлж болохгүй: "
+            },
+            {
+              "type": "code",
+              "text": "2nd_score"
+            },
+            {
+              "type": "text",
+              "text": " буруу."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Зай, цэг таслал болон "
+            },
+            {
+              "type": "code",
+              "text": "int"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "if"
+            },
+            {
+              "type": "text",
+              "text": " зэрэг түлхүүр үгийг нэрэнд хэрэглэж болохгүй."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Эхний утгыг заавал өгөөрэй"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зарлахдаа утга өгөөгүй хувьсагчийн утга тодорхойгүй, санамсаргүй мэт харагдаж болно. Түүнийг хэвлэх эсвэл тооцоонд ашиглахаасаа өмнө заавал утга оноогоорой."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int count = 0;\n    cout << count << endl;\n    return 0;\n}",
+        "output": "0"
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Хувьсагчийг төрөл, нэрээр нь зарлаж, утга онооно."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "int"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "double"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "char"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "bool"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "string"
+            },
+            {
+              "type": "text",
+              "text": " өөр өөр төрлийн утга хадгална."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "const"
+            },
+            {
+              "type": "text",
+              "text": " хувьсагчийг өөрчилж болохгүй; бусад хувьсагчид эхний утгыг өг."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpp-input",
+    "title": "C++ Оролт",
+    "term": "Input",
+    "navTitle": "C++ Input",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Програм хэрэглэгчээс утга авахдаа "
+          },
+          {
+            "type": "code",
+            "text": "cin"
+          },
+          {
+            "type": "text",
+            "text": " ашиглана. "
+          },
+          {
+            "type": "code",
+            "text": "cin >>"
+          },
+          {
+            "type": "text",
+            "text": "-ийн дараа хувьсагчийн нэрийг бичиж, утгыг түүнд хадгална."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нэг утга унших"
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int age;\n    cin >> age;\n    cout << \"Нас: \" << age << endl;\n    return 0;\n}",
+        "output": "15\nНас: 15"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гараас "
+          },
+          {
+            "type": "code",
+            "text": "15"
+          },
+          {
+            "type": "text",
+            "text": " гэж оруулахад програм "
+          },
+          {
+            "type": "code",
+            "text": "age"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчид хадгалаад хэвлэнэ. "
+          },
+          {
+            "type": "code",
+            "text": "cin"
+          },
+          {
+            "type": "text",
+            "text": " өөрөө дэлгэцэнд юу ч хэвлэхгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Олон утга унших"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг "
+          },
+          {
+            "type": "code",
+            "text": "cin"
+          },
+          {
+            "type": "text",
+            "text": "-д хэд хэдэн хувьсагчийг "
+          },
+          {
+            "type": "code",
+            "text": ">>"
+          },
+          {
+            "type": "text",
+            "text": "-ээр залгаж уншиж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int width, height;\n    cin >> width >> height;\n    cout << width << \" x \" << height << endl;\n    return 0;\n}",
+        "output": "8 5\n8 x 5"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхлээд "
+          },
+          {
+            "type": "code",
+            "text": "width"
+          },
+          {
+            "type": "text",
+            "text": ", дараа нь "
+          },
+          {
+            "type": "code",
+            "text": "height"
+          },
+          {
+            "type": "text",
+            "text": " утгаа авна. Утгууд нэг мөрөнд эсвэл тус тусын мөрөнд байсан ч "
+          },
+          {
+            "type": "code",
+            "text": "cin"
+          },
+          {
+            "type": "text",
+            "text": " уншиж чадна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Хоёр тооны нийлбэр"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Олимпиадын бодлогод оролтод өгсөн тоонуудыг уншаад хариуг тооцох нь элбэг."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n    cout << a + b << endl;\n    return 0;\n}",
+        "output": "18 24\n42"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Програм "
+          },
+          {
+            "type": "code",
+            "text": "18"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "24"
+          },
+          {
+            "type": "text",
+            "text": " гэсэн хоёр утгыг уншаад нийлбэр болох "
+          },
+          {
+            "type": "code",
+            "text": "42"
+          },
+          {
+            "type": "text",
+            "text": "-ыг хэвлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Бутархай тоо унших"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бутархай тоо уншихдаа "
+          },
+          {
+            "type": "code",
+            "text": "double"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагч хэрэглэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    double price;\n    cin >> price;\n    cout << price << endl;\n    return 0;\n}",
+        "output": "12.5\n12.5"
+      },
+      {
+        "type": "heading",
+        "text": "Нэг үг унших"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "cin >>"
+          },
+          {
+            "type": "text",
+            "text": " нь хоосон зай, мөр шилжүүлэлтийг алгасаад дараагийн үгийг уншина. Тиймээс нэр шиг нэг үг авахад тохиромжтой."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string name;\n    cin >> name;\n    cout << \"Сайн уу, \" << name << \"!\" << endl;\n    return 0;\n}",
+        "output": "Bat\nСайн уу, Bat!"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ програмд "
+          },
+          {
+            "type": "code",
+            "text": "Bat Bold"
+          },
+          {
+            "type": "text",
+            "text": " гэж оруулбал зөвхөн "
+          },
+          {
+            "type": "code",
+            "text": "Bat"
+          },
+          {
+            "type": "text",
+            "text": " нь "
+          },
+          {
+            "type": "code",
+            "text": "name"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчид орно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Бүтэн мөр унших"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Зайтай өгүүлбэрийг бүтнээр нь авахын тулд "
+          },
+          {
+            "type": "code",
+            "text": "getline"
+          },
+          {
+            "type": "text",
+            "text": " хэрэглэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string message;\n    getline(cin, message);\n    cout << message << endl;\n    return 0;\n}",
+        "output": "Hello, C++ world!\nHello, C++ world!"
+      },
+      {
+        "type": "heading",
+        "text": "cin ба getline-ийг хамт хэрэглэх"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "code",
+            "text": "cin >>"
+          },
+          {
+            "type": "text",
+            "text": " тоо уншсаны дараа тухайн мөрийн төгсгөлийн шинэ мөр оролтод үлдэнэ. Үүний дараа шууд "
+          },
+          {
+            "type": "code",
+            "text": "getline"
+          },
+          {
+            "type": "text",
+            "text": " дуудвал тэр хоосон мөрийг уншиж магадгүй. Иймд "
+          },
+          {
+            "type": "code",
+            "text": "getline"
+          },
+          {
+            "type": "text",
+            "text": "-ийн өмнө "
+          },
+          {
+            "type": "code",
+            "text": "cin.ignore();"
+          },
+          {
+            "type": "text",
+            "text": " гэж бичиж тэр шинэ мөрийг алгасна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    int age;\n    string city;\n    cin >> age;\n    cin.ignore();\n    getline(cin, city);\n    cout << age << \": \" << city << endl;\n    return 0;\n}",
+        "output": "16\nUlaanbaatar hot\n16: Ulaanbaatar hot"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ жишээнд "
+          },
+          {
+            "type": "code",
+            "text": "cin.ignore()"
+          },
+          {
+            "type": "text",
+            "text": " нь тооны дараах шинэ мөрийг алгасаж, "
+          },
+          {
+            "type": "code",
+            "text": "getline"
+          },
+          {
+            "type": "text",
+            "text": "-д хотын бүтэн нэрийг унших боломж олгож байна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Олимпиадын оролтын хэв маяг"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бодлогын өгүүлбэр оролтын дарааллыг заана. Ихэнхдээ тоонуудыг зай эсвэл шинэ мөрөөр тусгаарлан өгдөг бөгөөд програм нэмэлт тайлбар хэвлэх шаардлагагүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n    cout << a + b << endl;\n    return 0;\n}",
+        "output": "7\n9\n16"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дээрх оролтод хоёр тоо тус тусын мөрөнд байгаа ч "
+          },
+          {
+            "type": "code",
+            "text": "cin >> a >> b"
+          },
+          {
+            "type": "text",
+            "text": " хоёуланг нь уншина. Олимпиадад хариуг шаардсан хэлбэрээр нь хэвлээрэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "cin >>"
+            },
+            {
+              "type": "text",
+              "text": " тоо болон нэг үг уншина; нэг мөрөнд олон хувьсагч уншиж болно."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "getline(cin, text)"
+            },
+            {
+              "type": "text",
+              "text": " зайтай бүтэн мөр уншина."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "cin >>"
+            },
+            {
+              "type": "text",
+              "text": "-ийн дараа "
+            },
+            {
+              "type": "code",
+              "text": "getline"
+            },
+            {
+              "type": "text",
+              "text": " дуудахдаа үлдсэн шинэ мөрийг "
+            },
+            {
+              "type": "code",
+              "text": "cin.ignore()"
+            },
+            {
+              "type": "text",
+              "text": "-оор алгас."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpp-operators",
+    "title": "C++ Оператор",
+    "term": "Operators",
+    "navTitle": "C++ Operators",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Оператор нь тоо, хувьсагч дээр үйлдэл хийж шинэ утга гаргана. Эхлээд арифметикийн үндсэн операторуудыг суръя."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Арифметикийн оператор"
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "type": "text",
+              "text": "Оператор"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Үйлдэл"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Жишээ"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "type": "code",
+                "text": "+"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Нэмэх"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "7 + 2"
+              },
+              {
+                "type": "text",
+                "text": " нь "
+              },
+              {
+                "type": "code",
+                "text": "9"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "-"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Хасах"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "7 - 2"
+              },
+              {
+                "type": "text",
+                "text": " нь "
+              },
+              {
+                "type": "code",
+                "text": "5"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "*"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Үржих"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "7 * 2"
+              },
+              {
+                "type": "text",
+                "text": " нь "
+              },
+              {
+                "type": "code",
+                "text": "14"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "/"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Хуваах"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "8 / 2"
+              },
+              {
+                "type": "text",
+                "text": " нь "
+              },
+              {
+                "type": "code",
+                "text": "4"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "%"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Үлдэгдэл олох"
+              }
+            ],
+            [
+              {
+                "type": "code",
+                "text": "7 % 2"
+              },
+              {
+                "type": "text",
+                "text": " нь "
+              },
+              {
+                "type": "code",
+                "text": "1"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эдгээр үйлдлээр тооцоолж, үр дүнг хувьсагчид хадгалж эсвэл шууд хэвлэж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << 7 + 2 << endl;\n    cout << 7 - 2 << endl;\n    cout << 7 * 2 << endl;\n    cout << 8 / 2 << endl;\n    cout << 7 % 2 << endl;\n    return 0;\n}",
+        "output": "9\n5\n14\n4\n1"
+      },
+      {
+        "type": "heading",
+        "text": "Бүхэл тоон хуваалт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хоёр тал нь бүхэл тоо байвал "
+          },
+          {
+            "type": "code",
+            "text": "/"
+          },
+          {
+            "type": "text",
+            "text": " хуваалтын бутархай хэсгийг хаяна. Тиймээс "
+          },
+          {
+            "type": "code",
+            "text": "7 / 2"
+          },
+          {
+            "type": "text",
+            "text": "-ын үр дүн "
+          },
+          {
+            "type": "code",
+            "text": "3"
+          },
+          {
+            "type": "text",
+            "text": " болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << 7 / 2 << endl;\n    cout << 7.0 / 2 << endl;\n    return 0;\n}",
+        "output": "3\n3.5"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бутархай хариу хэрэгтэй бол ядаж нэг утгыг "
+          },
+          {
+            "type": "code",
+            "text": "double"
+          },
+          {
+            "type": "text",
+            "text": " буюу бутархай тоогоор бичээрэй. "
+          },
+          {
+            "type": "code",
+            "text": "7.0 / 2"
+          },
+          {
+            "type": "text",
+            "text": " нь "
+          },
+          {
+            "type": "code",
+            "text": "3.5"
+          },
+          {
+            "type": "text",
+            "text": " гаргана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Үлдэгдэл олох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "%"
+          },
+          {
+            "type": "text",
+            "text": " нь бүхэл тоог хуваахад үлдэх үлдэгдлийг олно. Жишээ нь тэгш тоог шалгахдаа "
+          },
+          {
+            "type": "code",
+            "text": "n % 2"
+          },
+          {
+            "type": "text",
+            "text": "-ыг хэрэглэж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 14;\n    cout << n % 2 << endl;\n    cout << 17 % 5 << endl;\n    return 0;\n}",
+        "output": "0\n2"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "code",
+            "text": "%"
+          },
+          {
+            "type": "text",
+            "text": " оператор бүхэл тоонд хэрэглэгдэнэ. "
+          },
+          {
+            "type": "code",
+            "text": "double"
+          },
+          {
+            "type": "text",
+            "text": " тоон дээр үлдэгдэл бодохдоо бүү ашигла."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Үйлдлийн дараалал"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Үржих, хуваах үйлдлийг нэмэх, хасахаас түрүүлж бодно. Ижил эрэмбийн үйлдлийг зүүнээс баруун тийш гүйцэтгэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << 2 + 3 * 4 << endl;\n    cout << (2 + 3) * 4 << endl;\n    return 0;\n}",
+        "output": "14\n20"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний илэрхийлэлд "
+          },
+          {
+            "type": "code",
+            "text": "3 * 4"
+          },
+          {
+            "type": "text",
+            "text": " түрүүлж бодогдож "
+          },
+          {
+            "type": "code",
+            "text": "14"
+          },
+          {
+            "type": "text",
+            "text": " гарна. Хаалт тавибал эхлээд "
+          },
+          {
+            "type": "code",
+            "text": "2 + 3"
+          },
+          {
+            "type": "text",
+            "text": "-ыг бодож, "
+          },
+          {
+            "type": "code",
+            "text": "20"
+          },
+          {
+            "type": "text",
+            "text": " гарна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Утгатай нь хамт үйлдэл хийх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хувьсагчийн утга дээр тоо нэмэх, хасахдаа богино бичлэг хэрэглэж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int score = 10;\n    score += 5;\n    cout << score << endl;\n    score -= 2;\n    cout << score << endl;\n    return 0;\n}",
+        "output": "15\n13"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "score += 5"
+          },
+          {
+            "type": "text",
+            "text": " нь "
+          },
+          {
+            "type": "code",
+            "text": "score = score + 5"
+          },
+          {
+            "type": "text",
+            "text": " гэсэнтэй адил. "
+          },
+          {
+            "type": "code",
+            "text": "-="
+          },
+          {
+            "type": "text",
+            "text": " нь хасах үйлдлийг богино бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int count = 3;\n    count *= 4;\n    cout << count << endl;\n    count /= 2;\n    cout << count << endl;\n    return 0;\n}",
+        "output": "12\n6"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "*="
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "/="
+          },
+          {
+            "type": "text",
+            "text": " нь үржүүлэх, хуваах үйлдлийн дараа үр дүнг тухайн хувьсагчид хадгална."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нэгээр нэмэх, хасах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "++"
+          },
+          {
+            "type": "text",
+            "text": " хувьсагчийн утгыг нэгээр нэмнэ. "
+          },
+          {
+            "type": "code",
+            "text": "--"
+          },
+          {
+            "type": "text",
+            "text": " нэгээр хасна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int level = 4;\n    level++;\n    cout << level << endl;\n    level--;\n    cout << level << endl;\n    return 0;\n}",
+        "output": "5\n4"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энэ хичээлд "
+          },
+          {
+            "type": "code",
+            "text": "level++"
+          },
+          {
+            "type": "text",
+            "text": " ба "
+          },
+          {
+            "type": "code",
+            "text": "level = level + 1"
+          },
+          {
+            "type": "text",
+            "text": "-ийг ижил утгаар хэрэглэнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Бүхэл тооны хязгаар"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "code",
+            "text": "int"
+          },
+          {
+            "type": "text",
+            "text": " төрлийн хадгалах хязгаараас давсан тооцоонд найдваргүй үр дүн гарч болно. Бодлогын өгөгдөл том тоо шаардаж байвал тохирох өргөн төрлийг сонгох хэрэгтэй; том тоонд хэрэглэх "
+          },
+          {
+            "type": "code",
+            "text": "long long"
+          },
+          {
+            "type": "text",
+            "text": " төрлийг 12-р хичээлд үзнэ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "+"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "-"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "*"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "/"
+            },
+            {
+              "type": "text",
+              "text": " тооцоолж, "
+            },
+            {
+              "type": "code",
+              "text": "%"
+            },
+            {
+              "type": "text",
+              "text": " бүхэл тооны үлдэгдэл олно."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Бүхэл тоонуудыг хуваахад бутархай хэсэг хаягдана; "
+            },
+            {
+              "type": "code",
+              "text": "double"
+            },
+            {
+              "type": "text",
+              "text": " хэрэглэвэл бутархай хариу гарна."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Хаалт үйлдлийн дарааллыг тодорхой болгож, "
+            },
+            {
+              "type": "code",
+              "text": "+="
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "++"
+            },
+            {
+              "type": "text",
+              "text": " зэрэг нь бичлэгийг товчилно."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpp-conditions",
+    "title": "C++ Нөхцөл",
+    "term": "Conditions",
+    "navTitle": "C++ If...Else",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нөхцөлийн тусламжтай програм аль кодыг ажиллуулахаа сонгоно. "
+          },
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": " нь нөхцөл үнэн үед "
+          },
+          {
+            "type": "code",
+            "text": "{}"
+          },
+          {
+            "type": "text",
+            "text": " хаалтад бичсэн кодыг ажиллуулдаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Харьцуулах оператор"
+      },
+      {
+        "type": "table",
+        "head": [
+          [
+            {
+              "type": "text",
+              "text": "Оператор"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Утга"
+            }
+          ]
+        ],
+        "rows": [
+          [
+            [
+              {
+                "type": "code",
+                "text": "=="
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Тэнцүү"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "!="
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Тэнцүү биш"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": ">"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Их"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "<"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Бага"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": ">="
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Их буюу тэнцүү"
+              }
+            ]
+          ],
+          [
+            [
+              {
+                "type": "code",
+                "text": "<="
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Бага буюу тэнцүү"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Харьцуулалтын үр дүн "
+          },
+          {
+            "type": "code",
+            "text": "true"
+          },
+          {
+            "type": "text",
+            "text": " эсвэл "
+          },
+          {
+            "type": "code",
+            "text": "false"
+          },
+          {
+            "type": "text",
+            "text": " байна. C++ "
+          },
+          {
+            "type": "code",
+            "text": "bool"
+          },
+          {
+            "type": "text",
+            "text": " утгыг энгийнээр хэвлэхэд "
+          },
+          {
+            "type": "code",
+            "text": "true"
+          },
+          {
+            "type": "text",
+            "text": " нь "
+          },
+          {
+            "type": "code",
+            "text": "1"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "false"
+          },
+          {
+            "type": "text",
+            "text": " нь "
+          },
+          {
+            "type": "code",
+            "text": "0"
+          },
+          {
+            "type": "text",
+            "text": " гэж гарна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (8 > 3) << endl;\n    cout << (8 == 3) << endl;\n    return 0;\n}",
+        "output": "1\n0"
+      },
+      {
+        "type": "heading",
+        "text": "if"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "if"
+          },
+          {
+            "type": "text",
+            "text": "-ийн дараах хаалтад нөхцөл бичнэ. Нөхцөл үнэн бол "
+          },
+          {
+            "type": "code",
+            "text": "{}"
+          },
+          {
+            "type": "text",
+            "text": " хаалтад байгаа код ажиллана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int age = 16;\n    if (age >= 13) {\n        cout << \"Сурагч\" << endl;\n    }\n    return 0;\n}",
+        "output": "Сурагч"
+      },
+      {
+        "type": "heading",
+        "text": "if ба else"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нөхцөл үнэн болон худал хоёр тохиолдолд өөр өөр код ажиллуулахдаа "
+          },
+          {
+            "type": "code",
+            "text": "else"
+          },
+          {
+            "type": "text",
+            "text": " нэмнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int number = 7;\n    if (number % 2 == 0) {\n        cout << \"Тэгш\" << endl;\n    } else {\n        cout << \"Сондгой\" << endl;\n    }\n    return 0;\n}",
+        "output": "Сондгой"
+      },
+      {
+        "type": "heading",
+        "text": "Олон нөхцөл шалгах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний нөхцөл худал бол дараагийнхыг "
+          },
+          {
+            "type": "code",
+            "text": "else if"
+          },
+          {
+            "type": "text",
+            "text": "-ээр шалгана. Аль нь ч үнэн биш бол "
+          },
+          {
+            "type": "code",
+            "text": "else"
+          },
+          {
+            "type": "text",
+            "text": " ажиллана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int temperature = 18;\n    if (temperature >= 25) {\n        cout << \"Дулаан\" << endl;\n    } else if (temperature >= 10) {\n        cout << \"Сэрүүхэн\" << endl;\n    } else {\n        cout << \"Хүйтэн\" << endl;\n    }\n    return 0;\n}",
+        "output": "Сэрүүхэн"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нөхцөлийг дээрээс доош шалгадаг. Эхний үнэн нөхцөлийн кодыг ажиллуулаад бусад салааг алгасана."
+          }
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Сонголт бүрийн кодыг "
+          },
+          {
+            "type": "code",
+            "text": "{"
+          },
+          {
+            "type": "text",
+            "text": " ба "
+          },
+          {
+            "type": "code",
+            "text": "}"
+          },
+          {
+            "type": "text",
+            "text": " хаалтад бичээрэй. Хаалтыг орхивол зөвхөн дараагийн нэг заавар нөхцөлд хамаарч, бусад мөр хүссэнээс өөр үед ажиллаж магадгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нөхцөлүүдийг холбох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "&&"
+          },
+          {
+            "type": "text",
+            "text": " нь хоёр нөхцөл хоёулаа үнэн үед үнэн. "
+          },
+          {
+            "type": "code",
+            "text": "||"
+          },
+          {
+            "type": "text",
+            "text": " нь дор хаяж нэг нөхцөл үнэн үед үнэн. "
+          },
+          {
+            "type": "code",
+            "text": "!"
+          },
+          {
+            "type": "text",
+            "text": " нөхцөлийн утгыг эсрэг болгоно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int age = 16;\n    bool has_ticket = true;\n    cout << (age >= 13 && has_ticket) << endl;\n    cout << (age < 10 || age > 60) << endl;\n    cout << !has_ticket << endl;\n    return 0;\n}",
+        "output": "1\n0\n0"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хаалтаар тус тусын нөхцөлийг бүлэглэв. Ингэснээр урт нөхцөлийг унших, шалгахад хялбар болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Үсгэн дүн"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Онооны завсрыг дарааллаар шалгаж үсгэн дүн гаргаж болно. Энэ жишээнд "
+          },
+          {
+            "type": "code",
+            "text": "A"
+          },
+          {
+            "type": "text",
+            "text": "-аас "
+          },
+          {
+            "type": "code",
+            "text": "F"
+          },
+          {
+            "type": "text",
+            "text": " хүртэлх латин үсэг хэвлэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int score;\n    cin >> score;\n    if (score >= 90) {\n        cout << \"A\" << endl;\n    } else if (score >= 80) {\n        cout << \"B\" << endl;\n    } else if (score >= 70) {\n        cout << \"C\" << endl;\n    } else if (score >= 60) {\n        cout << \"D\" << endl;\n    } else {\n        cout << \"F\" << endl;\n    }\n    return 0;\n}",
+        "output": "85\nB"
+      },
+      {
+        "type": "heading",
+        "text": "switch"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг хувьсагчийн тодорхой утгуудыг сонгоход "
+          },
+          {
+            "type": "code",
+            "text": "switch"
+          },
+          {
+            "type": "text",
+            "text": " тохиромжтой. Таарсан "
+          },
+          {
+            "type": "code",
+            "text": "case"
+          },
+          {
+            "type": "text",
+            "text": "-ийн дараа "
+          },
+          {
+            "type": "code",
+            "text": "break"
+          },
+          {
+            "type": "text",
+            "text": " тавьж тухайн сонголтыг дуусгана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int day = 2;\n    switch (day) {\n        case 1:\n            cout << \"Даваа\" << endl;\n            break;\n        case 2:\n            cout << \"Мягмар\" << endl;\n            break;\n        default:\n            cout << \"Бусад өдөр\" << endl;\n    }\n    return 0;\n}",
+        "output": "Мягмар"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "code",
+            "text": "break"
+          },
+          {
+            "type": "text",
+            "text": "-ийг мартвал програм дараагийн "
+          },
+          {
+            "type": "code",
+            "text": "case"
+          },
+          {
+            "type": "text",
+            "text": "-ийн код руу үргэлжлэн орж болно. Аль ч "
+          },
+          {
+            "type": "code",
+            "text": "case"
+          },
+          {
+            "type": "text",
+            "text": " таарахгүй үед "
+          },
+          {
+            "type": "code",
+            "text": "default"
+          },
+          {
+            "type": "text",
+            "text": " ажиллана."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "= ба == хоёрын ялгаа"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "="
+          },
+          {
+            "type": "text",
+            "text": " нь хувьсагчид утга оноодог бол "
+          },
+          {
+            "type": "code",
+            "text": "=="
+          },
+          {
+            "type": "text",
+            "text": " хоёр утга тэнцүү эсэхийг шалгана. Нөхцөлд тэнцүү эсэхийг шалгахдаа "
+          },
+          {
+            "type": "code",
+            "text": "=="
+          },
+          {
+            "type": "text",
+            "text": " бичээрэй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 5;\n    if (x == 5) {\n        cout << \"x нь 5\" << endl;\n    }\n    return 0;\n}",
+        "output": "x нь 5"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "code",
+            "text": "if (x = 5)"
+          },
+          {
+            "type": "text",
+            "text": " нь хөрвүүлэлтийн алдаа биш: "
+          },
+          {
+            "type": "code",
+            "text": "x"
+          },
+          {
+            "type": "text",
+            "text": "-д "
+          },
+          {
+            "type": "code",
+            "text": "5"
+          },
+          {
+            "type": "text",
+            "text": " оноогоод, тэгээс ялгаатай утгыг үнэн гэж үздэг тул салаа үргэлж ажиллана. Ихэнхдээ энэ нь "
+          },
+          {
+            "type": "code",
+            "text": "=="
+          },
+          {
+            "type": "text",
+            "text": "-ийн оронд "
+          },
+          {
+            "type": "code",
+            "text": "="
+          },
+          {
+            "type": "text",
+            "text": " бичсэн алдаа байдаг."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 0;\n    if (x = 5) {\n        cout << \"Нөхцөл үнэн\" << endl;\n    }\n    cout << \"x = \" << x << endl;\n    return 0;\n}",
+        "output": "Нөхцөл үнэн\nx = 5"
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "if"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "else if"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "else"
+            },
+            {
+              "type": "text",
+              "text": " нөхцөлөөс хамаарч өөр код ажиллуулна."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "=="
+            },
+            {
+              "type": "text",
+              "text": " тэнцүү эсэхийг шалгадаг; "
+            },
+            {
+              "type": "code",
+              "text": "="
+            },
+            {
+              "type": "text",
+              "text": " утга оноодог."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "&&"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "||"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "!"
+            },
+            {
+              "type": "text",
+              "text": " нөхцөлүүдийг холбож, эсрэг утга гаргана; "
+            },
+            {
+              "type": "code",
+              "text": "switch"
+            },
+            {
+              "type": "text",
+              "text": " сонголт бүрт "
+            },
+            {
+              "type": "code",
+              "text": "break"
+            },
+            {
+              "type": "text",
+              "text": " хэрэглэнэ."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpp-loops",
+    "title": "C++ Давталт",
+    "term": "Loops",
+    "navTitle": "C++ Loops",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Давталт нь ижил үйлдлийг олон удаа гүйцэтгэнэ. Тоо тоолох, нийлбэр олох, өгөгдөл шалгахад давталт их хэрэгтэй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "for давталт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "for"
+          },
+          {
+            "type": "text",
+            "text": " хаалтад эхлэх утга, үргэлжлэх нөхцөл, алхмыг энэ дарааллаар бичнэ. Нөхцөл үнэн байх бүрд бие доторх код ажиллаад, дараа нь алхам ажиллана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    for (int i = 1; i <= 5; i++) {\n        cout << i << endl;\n    }\n    return 0;\n}",
+        "output": "1\n2\n3\n4\n5"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энд "
+          },
+          {
+            "type": "code",
+            "text": "i"
+          },
+          {
+            "type": "text",
+            "text": " эхлээд 1 байна. Давталт бүрийн дараа нэгээр нэмэгдэнэ. "
+          },
+          {
+            "type": "code",
+            "text": "i"
+          },
+          {
+            "type": "text",
+            "text": " 6 болоход нөхцөл худал болж, давталт дуусна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Буурахаар тоолох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тоолуурыг хасах алхмаар өөрчилж болно. Эхлэх утга нь нөхцөлийг хангаж байгаа эсэхийг шалгаарай."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    for (int i = 5; i >= 1; i--) {\n        cout << i << endl;\n    }\n    cout << \"Эхэл!\" << endl;\n    return 0;\n}",
+        "output": "5\n4\n3\n2\n1\nЭхэл!"
+      },
+      {
+        "type": "heading",
+        "text": "1-ээс n хүртэлх нийлбэр"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Оролтоор "
+          },
+          {
+            "type": "code",
+            "text": "n"
+          },
+          {
+            "type": "text",
+            "text": " авч, 1-ээс "
+          },
+          {
+            "type": "code",
+            "text": "n"
+          },
+          {
+            "type": "text",
+            "text": " хүртэлх бүх тоог нийлбэрт нэмье. Нийлбэрийг давталтаас өмнө 0 болгож эхлүүлнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    int sum = 0;\n    for (int i = 1; i <= n; i++) {\n        sum += i;\n    }\n    cout << sum << endl;\n    return 0;\n}",
+        "output": "5\n15"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Оролтод 5 өгсөн тул програм "
+          },
+          {
+            "type": "code",
+            "text": "1 + 2 + 3 + 4 + 5"
+          },
+          {
+            "type": "text",
+            "text": "-ыг бодож, 15 гэж хэвлэв."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "while давталт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "while"
+          },
+          {
+            "type": "text",
+            "text": " нь хаалтад байгаа нөхцөл үнэн үед давтана. Нөхцөлд оролцож байгаа утга давталт бүрд өөрчлөгдөж байгааг нягтлаарай."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int i = 1;\n    while (i <= 3) {\n        cout << i << endl;\n        i++;\n    }\n    return 0;\n}",
+        "output": "1\n2\n3"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Тоолуурыг нэмэхгүй бол "
+          },
+          {
+            "type": "code",
+            "text": "i <= 3"
+          },
+          {
+            "type": "text",
+            "text": " үргэлж үнэн хэвээр үлдэж, давталт зогсохгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "do-while давталт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "do-while"
+          },
+          {
+            "type": "text",
+            "text": " эхлээд биеийг нь ажиллуулаад дараа нь нөхцөлийг шалгадаг. Тиймээс нөхцөл эхнээсээ худал байсан ч нэг удаа ажиллана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int i = 5;\n    do {\n        cout << i << endl;\n        i++;\n    } while (i <= 3);\n    return 0;\n}",
+        "output": "5"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нөхцөл худал тул давталт дахин ажиллахгүй. "
+          },
+          {
+            "type": "code",
+            "text": "do-while"
+          },
+          {
+            "type": "text",
+            "text": "-ийн нөхцөлийн төгсгөлд цэг таслал тавина."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Давталтаас гарах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "break"
+          },
+          {
+            "type": "text",
+            "text": " нь хамгийн доторх давталтыг шууд дуусгана. Тодорхой утга олоод хайлтыг зогсооход хэрэглэж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    for (int i = 1; i <= 10; i++) {\n        if (i == 4) {\n            break;\n        }\n        cout << i << endl;\n    }\n    return 0;\n}",
+        "output": "1\n2\n3"
+      },
+      {
+        "type": "heading",
+        "text": "Нэг алхмыг алгасах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "continue"
+          },
+          {
+            "type": "text",
+            "text": " тухайн алхмын үлдсэн кодыг алгасаад дараагийн алхам руу шилжинэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    for (int i = 1; i <= 5; i++) {\n        if (i == 3) {\n            continue;\n        }\n        cout << i << endl;\n    }\n    return 0;\n}",
+        "output": "1\n2\n4\n5"
+      },
+      {
+        "type": "heading",
+        "text": "Давхар давталт"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нэг давталтын дотор өөр давталт бичиж болно. Гаднах давталтын алхам бүрд доторх давталт бүтэн ажиллана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    for (int row = 1; row <= 4; row++) {\n        for (int col = 1; col <= row; col++) {\n            cout << \"*\";\n        }\n        cout << endl;\n    }\n    return 0;\n}",
+        "output": "*\n**\n***\n****"
+      },
+      {
+        "type": "heading",
+        "text": "Зогсохгүй давталтаас болгоомжил"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Давталтын нөхцөл хэзээ ч худал болохгүй бол програм зогсохгүй. Ийм алдаа гаргахгүйн тулд давталтын хувьсагч хаана, хэрхэн өөрчлөгдөж байгааг шалгаарай."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int i = 1;\n    while (i > 0) {\n        cout << i << endl;\n    }\n    return 0;\n}"
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "for"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "while"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": "do-while"
+            },
+            {
+              "type": "text",
+              "text": " нь үйлдлийг давтан ажиллуулна."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "break"
+            },
+            {
+              "type": "text",
+              "text": " давталтыг дуусгаж, "
+            },
+            {
+              "type": "code",
+              "text": "continue"
+            },
+            {
+              "type": "text",
+              "text": " дараагийн алхам руу шилжүүлнэ."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Нөхцөл хэзээ худал болох, тоолуур хэрхэн өөрчлөгдөхийг шалга."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpp-arrays",
+    "title": "C++ Массив",
+    "term": "Arrays",
+    "navTitle": "C++ Arrays",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Массив нэг төрлийн олон утгыг нэг нэрээр хадгална. Эхлээд тогтмол хэмжээтэй массивтай ажиллая."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Массив зарлах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "int a[5]"
+          },
+          {
+            "type": "text",
+            "text": " нь таван бүхэл тоо хадгалах массив үүсгэнэ. Эхлэх утгуудыг "
+          },
+          {
+            "type": "code",
+            "text": "{}"
+          },
+          {
+            "type": "text",
+            "text": " хаалтад өгч болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {4, 7, 2, 9, 1};\n    cout << a[0] << endl;\n    cout << a[4] << endl;\n    return 0;\n}",
+        "output": "4\n1"
+      },
+      {
+        "type": "heading",
+        "text": "Индекс тэгээс эхэлнэ"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний элемент "
+          },
+          {
+            "type": "code",
+            "text": "a[0]"
+          },
+          {
+            "type": "text",
+            "text": ", хоёр дахь нь "
+          },
+          {
+            "type": "code",
+            "text": "a[1]"
+          },
+          {
+            "type": "text",
+            "text": " байна. Таван элементтэй массивын зөв индекс 0-оос 4 хүртэл."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {4, 7, 2, 9, 1};\n    for (int i = 0; i < 5; i++) {\n        cout << i << \": \" << a[i] << endl;\n    }\n    return 0;\n}",
+        "output": "0: 4\n1: 7\n2: 2\n3: 9\n4: 1"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Массивын утгыг индексээр нь сонгож өөрчилнө."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[3] = {10, 20, 30};\n    a[1] = 25;\n    cout << a[1] << endl;\n    return 0;\n}",
+        "output": "25"
+      },
+      {
+        "type": "heading",
+        "text": "Массивын элементүүдээр давтах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Индекс 0-оос эхэлдэг тул "
+          },
+          {
+            "type": "code",
+            "text": "i = 0"
+          },
+          {
+            "type": "text",
+            "text": "-оос эхлээд хэмжээ хүрэхээс өмнө зогсоно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {4, 7, 2, 9, 1};\n    for (int i = 0; i < 5; i++) {\n        cout << a[i] << endl;\n    }\n    return 0;\n}",
+        "output": "4\n7\n2\n9\n1"
+      },
+      {
+        "type": "heading",
+        "text": "Нийлбэр олох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Элемент бүрийг давталтаар нийлбэрт нэмнэ. "
+          },
+          {
+            "type": "code",
+            "text": "sum"
+          },
+          {
+            "type": "text",
+            "text": "-ийг 0-оос эхлүүлэхээ бүү мартаарай."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {4, 7, 2, 9, 1};\n    int sum = 0;\n    for (int i = 0; i < 5; i++) {\n        sum += a[i];\n    }\n    cout << sum << endl;\n    return 0;\n}",
+        "output": "23"
+      },
+      {
+        "type": "heading",
+        "text": "Хамгийн их утга"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний элементээ одоогийн хамгийн их утга гэж авч, бусадтай нь харьцуулна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {4, 7, 2, 9, 1};\n    int maximum = a[0];\n    for (int i = 1; i < 5; i++) {\n        if (a[i] > maximum) {\n            maximum = a[i];\n        }\n    }\n    cout << maximum << endl;\n    return 0;\n}",
+        "output": "9"
+      },
+      {
+        "type": "heading",
+        "text": "Дундаж олох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Дундаж нь нийлбэрийг элементийн тоонд хуваасантай тэнцүү. Бутархай хариу гаргахын тулд хуваагчийг "
+          },
+          {
+            "type": "code",
+            "text": "5.0"
+          },
+          {
+            "type": "text",
+            "text": " гэж бичив."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {4, 7, 2, 9, 1};\n    int sum = 0;\n    for (int i = 0; i < 5; i++) {\n        sum += a[i];\n    }\n    double average = sum / 5.0;\n    cout << average << endl;\n    return 0;\n}",
+        "output": "4.6"
+      },
+      {
+        "type": "heading",
+        "text": "Оролтоор массив дүүргэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Массивын хэмжээг урьдчилан тогтооно. Энэ жишээнд "
+          },
+          {
+            "type": "code",
+            "text": "n"
+          },
+          {
+            "type": "text",
+            "text": " 100-аас ихгүй гэсэн нөхцөлтэй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    int a[100];\n    for (int i = 0; i < n; i++) {\n        cin >> a[i];\n    }\n    for (int i = 0; i < n; i++) {\n        cout << a[i] << endl;\n    }\n    return 0;\n}",
+        "output": "4\n8 3 6 2\n8\n3\n6\n2"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхний мөрөнд "
+          },
+          {
+            "type": "code",
+            "text": "n"
+          },
+          {
+            "type": "text",
+            "text": ", дараагийн мөрөнд массивын утгуудыг өгнө. Програм утгуудыг тус бүр нэг мөрөөр хэвлэв."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Индексийн хязгаар"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Массивын гаднах индексийг ашиглаж болохгүй. Жишээ нь "
+          },
+          {
+            "type": "code",
+            "text": "int a[5]"
+          },
+          {
+            "type": "text",
+            "text": " массивт "
+          },
+          {
+            "type": "code",
+            "text": "a[5]"
+          },
+          {
+            "type": "text",
+            "text": " гэж хандах нь тодорхойгүй үйлдэл бөгөөд буруу үр дүн гаргах эсвэл програмыг доголдуулж болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Массивын хэмжээ тогтмол"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энгийн C++ массивын хэмжээг зарлахдаа тогтооно. Оролтын хэмжээ өөрчлөгддөг бодлогод дараагийн хичээлээр үзэх "
+          },
+          {
+            "type": "code",
+            "text": "vector"
+          },
+          {
+            "type": "text",
+            "text": " илүү тохиромжтой."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Массив ижил төрлийн олон утгыг хадгална."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Индекс 0-оос эхэлдэг; хэмжээ нь 5 бол индекс 0-4 байна."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Давталтаар элемент бүрийг уншиж, нийлбэр эсвэл хамгийн их утгыг олж болно."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpp-strings",
+    "title": "C++ Тэмдэгт мөр",
+    "term": "Strings",
+    "navTitle": "C++ Strings",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "string"
+          },
+          {
+            "type": "text",
+            "text": " нь үсэг, тэмдэгтүүдийн дарааллыг хадгална. Ашиглахын тулд "
+          },
+          {
+            "type": "code",
+            "text": "<string>"
+          },
+          {
+            "type": "text",
+            "text": " санг оруулна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Тэмдэгт мөр зарлах"
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string greeting = \"Hello\";\n    cout << greeting << endl;\n    return 0;\n}",
+        "output": "Hello"
+      },
+      {
+        "type": "heading",
+        "text": "Мөрүүдийг залгах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "+"
+          },
+          {
+            "type": "text",
+            "text": " оператор хоёр мөрийг залгана. Үгсийн хооронд зай хэрэгтэй бол зайг тусад нь залгаарай."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string first = \"Bat\";\n    string last = \"Bold\";\n    string full_name = first + \" \" + last;\n    cout << full_name << endl;\n    return 0;\n}",
+        "output": "Bat Bold"
+      },
+      {
+        "type": "heading",
+        "text": "Урт олох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": ".length()"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": ".size()"
+          },
+          {
+            "type": "text",
+            "text": " нь мөрийн уртыг буцаана. Эдгээр нь ижил утгатай."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string word = \"hello\";\n    cout << word.length() << endl;\n    cout << word.size() << endl;\n    return 0;\n}",
+        "output": "5\n5"
+      },
+      {
+        "type": "heading",
+        "text": "Индексээр тэмдэгт авах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Мөрийн эхний тэмдэгтийн индекс 0 байна. Индексээр авах жишээнд латин үсэг хэрэглэе."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string word = \"hello\";\n    cout << word[0] << endl;\n    cout << word[4] << endl;\n    return 0;\n}",
+        "output": "h\no"
+      },
+      {
+        "type": "heading",
+        "text": "Тэмдэгт бүрээр давтах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "i"
+          },
+          {
+            "type": "text",
+            "text": "-г 0-ээс мөрийн урт хүртэл өөрчлөөд "
+          },
+          {
+            "type": "code",
+            "text": "word[i]"
+          },
+          {
+            "type": "text",
+            "text": " тэмдэгтийг нэг нэгээр нь авч болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string word = \"hello\";\n    for (int i = 0; i < word.length(); i++) {\n        cout << word[i] << endl;\n    }\n    return 0;\n}",
+        "output": "h\ne\nl\nl\no"
+      },
+      {
+        "type": "heading",
+        "text": "Мөрийн хэсэг авах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": ".substr(эхлэх_индекс, урт)"
+          },
+          {
+            "type": "text",
+            "text": " нь заасан хэсгийг буцаана. Индекс нь 0-ээс эхэлнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string word = \"computer\";\n    cout << word.substr(0, 3) << endl;\n    cout << word.substr(3, 4) << endl;\n    return 0;\n}",
+        "output": "com\npute"
+      },
+      {
+        "type": "heading",
+        "text": "Дэд мөр хайх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": ".find()"
+          },
+          {
+            "type": "text",
+            "text": " олсон хэсгийн эхлэх индексийг буцаана. Олдоогүй бол "
+          },
+          {
+            "type": "code",
+            "text": "string::npos"
+          },
+          {
+            "type": "text",
+            "text": " утгыг буцаадаг."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string sentence = \"hello world\";\n    size_t position = sentence.find(\"world\");\n    if (position != string::npos) {\n        cout << position << endl;\n    }\n    return 0;\n}",
+        "output": "6"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хайлтын үр дүнг "
+          },
+          {
+            "type": "code",
+            "text": "string::npos"
+          },
+          {
+            "type": "text",
+            "text": "-той харьцуулж байж олдсон эсэхийг шийднэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string sentence = \"hello world\";\n    if (sentence.find(\"cat\") == string::npos) {\n        cout << \"Олдсонгүй\" << endl;\n    }\n    return 0;\n}",
+        "output": "Олдсонгүй"
+      },
+      {
+        "type": "heading",
+        "text": "Хоёр мөр харьцуулах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "=="
+          },
+          {
+            "type": "text",
+            "text": " нь хоёр мөр ижил эсэхийг шалгана. Том, жижиг үсгийг ялгадаг."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string answer = \"yes\";\n    if (answer == \"yes\") {\n        cout << \"Зөв\" << endl;\n    }\n    return 0;\n}",
+        "output": "Зөв"
+      },
+      {
+        "type": "heading",
+        "text": "Кирилл үсгийн урт"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "UTF-8 кодчилолд монгол кирилл үсэг ихэвчлэн 2 байт эзэлдэг. Тиймээс "
+          },
+          {
+            "type": "code",
+            "text": "string(\"Сайн\").length()"
+          },
+          {
+            "type": "text",
+            "text": " нь 4 биш 8 гэж хэвлэнэ; кирилл мөрийг индексээр авах, хэмжихдээ болгоомжлоорой. Энд урт тоолох, индекс хэрэглэх жишээнд латин текст ашигласан."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    cout << string(\"Сайн\").length() << endl;\n    return 0;\n}",
+        "output": "8"
+      },
+      {
+        "type": "heading",
+        "text": "Мөрөөр бүтэн мөр унших"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "cin >> name"
+          },
+          {
+            "type": "text",
+            "text": " зай хүртэл уншдаг. Зайтай бүтэн мөр авах бол "
+          },
+          {
+            "type": "code",
+            "text": "getline(cin, line)"
+          },
+          {
+            "type": "text",
+            "text": " хэрэглэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n    cout << line << endl;\n    return 0;\n}",
+        "output": "hello world\nhello world"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эхлээд "
+          },
+          {
+            "type": "code",
+            "text": "cin >> n"
+          },
+          {
+            "type": "text",
+            "text": " хэрэглэсний дараа шууд "
+          },
+          {
+            "type": "code",
+            "text": "getline"
+          },
+          {
+            "type": "text",
+            "text": " дуудах үед үлдсэн шинэ мөрийг уншиж болзошгүй. Тэгвэл "
+          },
+          {
+            "type": "code",
+            "text": "getline"
+          },
+          {
+            "type": "text",
+            "text": "-ийн өмнө "
+          },
+          {
+            "type": "code",
+            "text": "cin.ignore()"
+          },
+          {
+            "type": "text",
+            "text": " гэж бичиж тэр тэмдэгтийг алгасна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "string"
+            },
+            {
+              "type": "text",
+              "text": " мөр хадгалж, "
+            },
+            {
+              "type": "code",
+              "text": "+"
+            },
+            {
+              "type": "text",
+              "text": "-ээр залгана."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": ".length()"
+            },
+            {
+              "type": "text",
+              "text": ", индекс, "
+            },
+            {
+              "type": "code",
+              "text": ".substr()"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "code",
+              "text": ".find()"
+            },
+            {
+              "type": "text",
+              "text": " нь мөрийн урт, хэсэг, тэмдэгтийг боловсруулахад тусална."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Кирилл үсгийн байтын урт өөр байдаг тул индекс, уртын жишээнд латин текст хэрэглэ."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpp-functions",
+    "title": "C++ Функц",
+    "term": "Functions",
+    "navTitle": "C++ Functions",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функц нь тодорхой ажлыг гүйцэтгэх нэртэй кодын хэсэг юм. Давтагдах үйлдлийг функцэд оруулбал код эмх цэгцтэй болно."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Функц тодорхойлох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функцийг "
+          },
+          {
+            "type": "code",
+            "text": "main"
+          },
+          {
+            "type": "text",
+            "text": "-ээс өмнө тодорхойлбол "
+          },
+          {
+            "type": "code",
+            "text": "main"
+          },
+          {
+            "type": "text",
+            "text": " дотроос шууд дуудаж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid greet() {\n    cout << \"Сайн уу!\" << endl;\n}\n\nint main() {\n    greet();\n    return 0;\n}",
+        "output": "Сайн уу!"
+      },
+      {
+        "type": "heading",
+        "text": "Утга буцаадаггүй функц"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "void"
+          },
+          {
+            "type": "text",
+            "text": " гэдэг нь функц утга буцаахгүй гэсэн үг. Ажиллуулахдаа нэрийнх нь ард хаалт бичиж дуудна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid show_message() {\n    cout << \"Програм эхэллээ.\" << endl;\n}\n\nint main() {\n    show_message();\n    show_message();\n    return 0;\n}",
+        "output": "Програм эхэллээ.\nПрограм эхэллээ."
+      },
+      {
+        "type": "heading",
+        "text": "Параметр дамжуулах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Параметр нь функцэд гаднаас утга өгөх боломж олгоно. Функцийн тодорхойлолтод төрлийг нь хамт бичнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid print_number(int number) {\n    cout << number << endl;\n}\n\nint main() {\n    print_number(7);\n    print_number(12);\n    return 0;\n}",
+        "output": "7\n12"
+      },
+      {
+        "type": "heading",
+        "text": "Утга буцаах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "int"
+          },
+          {
+            "type": "text",
+            "text": " зэрэг төрлийг функцийн өмнө бичвэл тухайн төрөлтэй утга буцаана. "
+          },
+          {
+            "type": "code",
+            "text": "return"
+          },
+          {
+            "type": "text",
+            "text": " буцаах утгыг заана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint square(int number) {\n    return number * number;\n}\n\nint main() {\n    cout << square(5) << endl;\n    return 0;\n}",
+        "output": "25"
+      },
+      {
+        "type": "heading",
+        "text": "Буцаасан утгыг ашиглах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функцийн үр дүнг хувьсагчид хадгалах эсвэл өөр үйлдэлд шууд ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint add(int first, int second) {\n    return first + second;\n}\n\nint main() {\n    int total = add(8, 6);\n    cout << total << endl;\n    return 0;\n}",
+        "output": "14"
+      },
+      {
+        "type": "heading",
+        "text": "Утгаар дамжуулах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Энгийн параметрийг утгаар дамжуулахад функц өөрийн хуулбарыг авна. Функц доторх өөрчлөлт эх хувьсагчид нөлөөлөхгүй."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid change_number(int number) {\n    number = 99;\n}\n\nint main() {\n    int value = 5;\n    change_number(value);\n    cout << value << endl;\n    return 0;\n}",
+        "output": "5"
+      },
+      {
+        "type": "heading",
+        "text": "Лавлагаагаар дамжуулах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Параметрийн төрлийн ард "
+          },
+          {
+            "type": "code",
+            "text": "&"
+          },
+          {
+            "type": "text",
+            "text": " тавибал функц эх хувьсагчтай ажиллана. Тэгэхээр функцийн өөрчлөлт гаднаас харагдана."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid change_number(int& number) {\n    number = 99;\n}\n\nint main() {\n    int value = 5;\n    change_number(value);\n    cout << value << endl;\n    return 0;\n}",
+        "output": "99"
+      },
+      {
+        "type": "heading",
+        "text": "Хоёр утгыг солих"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Лавлагаа ашиглан хоёр хувьсагчийн утгыг функц дотор сольж болно. Түр хадгалах хувьсагч нэг утгыг алдахаас сэргийлнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid swap_values(int& first, int& second) {\n    int temporary = first;\n    first = second;\n    second = temporary;\n}\n\nint main() {\n    int a = 3;\n    int b = 8;\n    swap_values(a, b);\n    cout << a << \" \" << b << endl;\n    return 0;\n}",
+        "output": "8 3"
+      },
+      {
+        "type": "heading",
+        "text": "Функцийн зарлал"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функцийг "
+          },
+          {
+            "type": "code",
+            "text": "main"
+          },
+          {
+            "type": "text",
+            "text": "-ийн дараа тодорхойлох бол өмнө нь зарлалыг нь бичнэ. Зарлалын төгсгөлд цэг таслал тавина."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint multiply(int first, int second);\n\nint main() {\n    cout << multiply(4, 6) << endl;\n    return 0;\n}\n\nint multiply(int first, int second) {\n    return first * second;\n}",
+        "output": "24"
+      },
+      {
+        "type": "heading",
+        "text": "Хоёр тооны ихийг олох"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Нөхцөлийг функцэд нэг удаа бичээд өөр өөр утгаар дахин ашиглаж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint maximum_of_two(int first, int second) {\n    if (first > second) {\n        return first;\n    }\n    return second;\n}\n\nint main() {\n    cout << maximum_of_two(7, 11) << endl;\n    return 0;\n}",
+        "output": "11"
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Функцийн зарлал, тодорхойлолтын параметрийн төрөл болон дараалал ижил байх ёстой. "
+          },
+          {
+            "type": "code",
+            "text": "return"
+          },
+          {
+            "type": "text",
+            "text": "-ийн дараах код тухайн дуудалтад ажиллахгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Функц тодорхой ажлыг нэрлэж, дахин ашиглах боломж олгоно."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "void"
+            },
+            {
+              "type": "text",
+              "text": " утга буцаахгүй; бусад төрөлтэй функц "
+            },
+            {
+              "type": "code",
+              "text": "return"
+            },
+            {
+              "type": "text",
+              "text": "-ээр утга буцаана."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "&"
+            },
+            {
+              "type": "text",
+              "text": " параметрээр дамжуулбал функц эх хувьсагчийн утгыг өөрчилж чадна."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpp-vectors",
+    "title": "C++ Vector",
+    "term": "Vectors",
+    "navTitle": "C++ Vector",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "vector"
+          },
+          {
+            "type": "text",
+            "text": " нь массив шиг олон ижил төрлийн утга хадгална. Харин ажиллаж байх үед хэмжээгээ өөрчилж чаддаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Vector зарлах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "vector"
+          },
+          {
+            "type": "text",
+            "text": " ашиглахын тулд "
+          },
+          {
+            "type": "code",
+            "text": "<vector>"
+          },
+          {
+            "type": "text",
+            "text": " санг оруулна. Доорх жишээнд дөрвөн бүхэл тоотой vector үүсгэв."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> numbers = {4, 7, 2, 9};\n    cout << numbers[0] << endl;\n    return 0;\n}",
+        "output": "4"
+      },
+      {
+        "type": "heading",
+        "text": "Элемент нэмэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": ".push_back()"
+          },
+          {
+            "type": "text",
+            "text": " нь vector-ийн төгсгөлд шинэ элемент нэмнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> numbers;\n    numbers.push_back(5);\n    numbers.push_back(8);\n    cout << numbers[0] << \" \" << numbers[1] << endl;\n    return 0;\n}",
+        "output": "5 8"
+      },
+      {
+        "type": "heading",
+        "text": "Хэмжээг авах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": ".size()"
+          },
+          {
+            "type": "text",
+            "text": " нь одоогийн элементийн тоог буцаана. Энэ утгаар давталтын төгсгөлийг тохируулж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> numbers = {3, 6, 9};\n    cout << numbers.size() << endl;\n    for (int i = 0; i < numbers.size(); i++) {\n        cout << numbers[i] << endl;\n    }\n    return 0;\n}",
+        "output": "3\n3\n6\n9"
+      },
+      {
+        "type": "heading",
+        "text": "Индексээр хандах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Массивын адил vector-ийн индекс 0-оос эхэлнэ. "
+          },
+          {
+            "type": "code",
+            "text": "numbers[i]"
+          },
+          {
+            "type": "text",
+            "text": " нь "
+          },
+          {
+            "type": "code",
+            "text": "i"
+          },
+          {
+            "type": "text",
+            "text": " дугаартай элементийг авна."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> numbers = {10, 20, 30};\n    numbers[1] = 25;\n    cout << numbers[1] << endl;\n    return 0;\n}",
+        "output": "25"
+      },
+      {
+        "type": "heading",
+        "text": "Range-based for"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бүх элементийг индекс бичилгүйгээр авахдаа range-based "
+          },
+          {
+            "type": "code",
+            "text": "for"
+          },
+          {
+            "type": "text",
+            "text": " хэрэглэж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> numbers = {4, 7, 2};\n    for (int number : numbers) {\n        cout << number << endl;\n    }\n    return 0;\n}",
+        "output": "4\n7\n2"
+      },
+      {
+        "type": "heading",
+        "text": "Оролтын тоогоор утга унших"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэмжээг оролтоор авч, утга бүрийг "
+          },
+          {
+            "type": "code",
+            "text": ".push_back()"
+          },
+          {
+            "type": "text",
+            "text": "-ээр нэмнэ. Эхлээд хоосон vector үүсгэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    vector<int> numbers;\n    for (int i = 0; i < n; i++) {\n        int value;\n        cin >> value;\n        numbers.push_back(value);\n    }\n    for (int number : numbers) {\n        cout << number << endl;\n    }\n    return 0;\n}",
+        "output": "3\n6 1 4\n6\n1\n4"
+      },
+      {
+        "type": "heading",
+        "text": "Эрэмбэлэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "sort"
+          },
+          {
+            "type": "text",
+            "text": " функцийг "
+          },
+          {
+            "type": "code",
+            "text": "<algorithm>"
+          },
+          {
+            "type": "text",
+            "text": " сангаас авна. Өсөхөөр эрэмбэлэхдээ эхний элементээс төгсгөлийн дараах байрлал хүртэлх хязгаарыг өгнө."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <algorithm>\n#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> numbers = {7, 2, 5, 1};\n    sort(numbers.begin(), numbers.end());\n    for (int number : numbers) {\n        cout << number << \" \";\n    }\n    cout << endl;\n    return 0;\n}",
+        "output": "1 2 5 7 "
+      },
+      {
+        "type": "heading",
+        "text": "Хязгаартай хандах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "[]"
+          },
+          {
+            "type": "text",
+            "text": " индексийн хязгаарыг шалгадаггүй. Харин "
+          },
+          {
+            "type": "code",
+            "text": ".at()"
+          },
+          {
+            "type": "text",
+            "text": " шалгаж, хязгаараас гарвал "
+          },
+          {
+            "type": "code",
+            "text": "out_of_range"
+          },
+          {
+            "type": "text",
+            "text": " алдаа үүсгэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\n#include <stdexcept>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> numbers = {2, 4};\n    try {\n        cout << numbers.at(5) << endl;\n    } catch (const out_of_range&) {\n        cout << \"Индекс хязгаараас гарлаа\" << endl;\n    }\n    return 0;\n}",
+        "output": "Индекс хязгаараас гарлаа"
+      },
+      {
+        "type": "heading",
+        "text": "Массив ба vector"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Энгийн массивын хэмжээ зарлах үед тогтдог."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "vector"
+            },
+            {
+              "type": "text",
+              "text": "-ийн хэмжээг "
+            },
+            {
+              "type": "code",
+              "text": ".push_back()"
+            },
+            {
+              "type": "text",
+              "text": "-ээр нэмэгдүүлж болно."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Оролтын тоо өөрчлөгдөх бодлогод "
+            },
+            {
+              "type": "code",
+              "text": "vector"
+            },
+            {
+              "type": "text",
+              "text": " ихэвчлэн тохиромжтой."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Хэмжээ нь урьдчилан мэдэгдэж байвал энгийн массив хангалттай. Vector сонгосон бол элемент нэмэх, тоолохдоо түүний "
+          },
+          {
+            "type": "code",
+            "text": ".push_back()"
+          },
+          {
+            "type": "text",
+            "text": " болон "
+          },
+          {
+            "type": "code",
+            "text": ".size()"
+          },
+          {
+            "type": "text",
+            "text": "-ийг ашигла."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "code",
+              "text": "vector"
+            },
+            {
+              "type": "text",
+              "text": " хэмжээ нь өөрчлөгдөх боломжтой элементүүдийн цуваа."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": ".push_back()"
+            },
+            {
+              "type": "text",
+              "text": " нэмнэ, "
+            },
+            {
+              "type": "code",
+              "text": ".size()"
+            },
+            {
+              "type": "text",
+              "text": " хэмжээг өгнө, индексээр элементэд хандана."
+            }
+          ],
+          [
+            {
+              "type": "code",
+              "text": "sort(numbers.begin(), numbers.end())"
+            },
+            {
+              "type": "text",
+              "text": " өсөхөөр эрэмбэлнэ; "
+            },
+            {
+              "type": "code",
+              "text": ".at()"
+            },
+            {
+              "type": "text",
+              "text": " хязгаарыг шалгана."
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpp-problem-solving",
+    "title": "C++ Бодлого бодох арга",
+    "term": "Problem Solving",
+    "navTitle": "C++ Problem Solving",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Олимпиадын бодлогод ихэвчлэн бодлогын тайлбар, оролтын формат, гаралтын формат, хязгаар гэсэн хэсэг байна. Код бичихээсээ өмнө эдгээрийг анхааралтай унш."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Оролт ба гаралт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "strong",
+              "text": "Оролт:"
+            },
+            {
+              "type": "text",
+              "text": " програмын унших өгөгдөл, түүний дараалал ба төрөл."
+            }
+          ],
+          [
+            {
+              "type": "strong",
+              "text": "Гаралт:"
+            },
+            {
+              "type": "text",
+              "text": " хэвлэх ёстой хариу болон мөрийн формат."
+            }
+          ],
+          [
+            {
+              "type": "strong",
+              "text": "Хязгаар:"
+            },
+            {
+              "type": "text",
+              "text": " утгын боломжит хэмжээ; энэ нь алгоритм, өгөгдлийн төрлөө сонгоход тусална."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ бодлого"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "n"
+          },
+          {
+            "type": "text",
+            "text": " бүхэл тоо өгөгдөнө. Тэдгээрээс тэгш тооны тоо болон нийлбэрийг хэвлэ. Эхлээд юуг тоолох, юуг нэмэхээ тодорхойлъё."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Давталт бүрд нэг тоо уншина. Тэгш эсэхийг "
+          },
+          {
+            "type": "code",
+            "text": "x % 2 == 0"
+          },
+          {
+            "type": "text",
+            "text": "-ээр шалгаж, тэгш бол тоолуурыг нэмээд нийлбэрт оруулна."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Жишээ оролтыг бодож шалгах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Оролт "
+          },
+          {
+            "type": "code",
+            "text": "5"
+          },
+          {
+            "type": "text",
+            "text": " ба "
+          },
+          {
+            "type": "code",
+            "text": "2 7 4 9 6"
+          },
+          {
+            "type": "text",
+            "text": " байвал тэгш тоо нь 2, 4, 6. Иймээс тоо нь 3, нийлбэр нь 12 болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    int even_count = 0;\n    int even_sum = 0;\n    for (int i = 0; i < n; i++) {\n        int value;\n        cin >> value;\n        if (value % 2 == 0) {\n            even_count++;\n            even_sum += value;\n        }\n    }\n    cout << even_count << endl;\n    cout << even_sum << endl;\n    return 0;\n}",
+        "output": "5\n2 7 4 9 6\n3\n12"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Програм эхлээд тэгш тооны тоог, дараагийн мөрөнд тэдгээрийн нийлбэрийг хэвлэв. Гаралтын дарааллыг бодлогын шаардлагатай яг тааруул."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Бодлогыг алхам болгох"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Унших өгөгдөл, хэвлэх хариугаа тодорхойл."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Шаардлагатай тоолуур, нийлбэрийг зөв утгаар эхлүүл."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Өгөгдөл бүрийг шалгаад тохирох хариунд нэм."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Оролт, гаралтыг хурдлуулах"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Олон өгөгдөл уншдаг олимпиадын бодлогод "
+          },
+          {
+            "type": "code",
+            "text": "main"
+          },
+          {
+            "type": "text",
+            "text": "-ийн эхэнд дараах хоёр мөрийг бичиж болно."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n    int n;\n    cin >> n;\n    cout << n << endl;\n    return 0;\n}",
+        "output": "5\n5"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Эдгээр тохиргоо "
+          },
+          {
+            "type": "code",
+            "text": "cin"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "cout"
+          },
+          {
+            "type": "text",
+            "text": "-ийн ажиллагааг хурдлуулна. Ингэсний дараа "
+          },
+          {
+            "type": "code",
+            "text": "cin"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "cout"
+          },
+          {
+            "type": "text",
+            "text": "-ийг "
+          },
+          {
+            "type": "code",
+            "text": "scanf"
+          },
+          {
+            "type": "text",
+            "text": ", "
+          },
+          {
+            "type": "code",
+            "text": "printf"
+          },
+          {
+            "type": "text",
+            "text": "-тэй хольж хэрэглэж болохгүй."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Том нийлбэрт long long"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "code",
+            "text": "int"
+          },
+          {
+            "type": "text",
+            "text": "-ийн хязгаар ойролцоогоор 2 тэрбум. Олон том тоог нэмэхэд нийлбэр үүнээс давах бол "
+          },
+          {
+            "type": "code",
+            "text": "long long"
+          },
+          {
+            "type": "text",
+            "text": " хэрэглэнэ."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "language": "cpp",
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    long long first = 1500000000;\n    long long second = 1500000000;\n    long long sum = first + second;\n    cout << sum << endl;\n    return 0;\n}",
+        "output": "3000000000"
+      },
+      {
+        "type": "heading",
+        "text": "Жишээгээр тестлэх"
+      },
+      {
+        "type": "paragraph",
+        "content": [
+          {
+            "type": "text",
+            "text": "Бодлогын жишээ оролтыг програмдаа өгч, гарсан үр дүнг жишээ гаралттай харьцуул. Дараа нь хамгийн бага хэмжээ, нэг элемент, зөвхөн тэгш эсвэл зөвхөн сондгой утгатай тохиолдлыг шалга."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Нийтлэг алдааны жагсаалт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Оролтыг бодлогод заасан дарааллаар уншсан эсэхээ шалга."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Гаралтын мөр, хоосон зай, утгын дарааллыг жишээтэй тулга."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Утгын хязгаарт тохирох төрөл сонгож, бүх хувьсагчаа эхлүүл."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Давталтын эхлэл, төгсгөл болон массивын индексийг шалга."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Хамгийн бага, хамгийн их, тэг болон давтагдсан утгаар туршиж үз."
+            }
+          ]
+        ]
+      },
+      {
+        "type": "note",
+        "content": [
+          {
+            "type": "text",
+            "text": "Гаралтын нэмэлт тайлбар, асуулт зэрэг бодлогод шаардаагүй зүйл хэвлэж болохгүй. Шалгах систем гаралтыг яг тулгадаг."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Дүгнэлт"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "type": "text",
+              "text": "Кодлохоосоо өмнө оролт, гаралт, хязгаарыг ойлго."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Алгоритмаа жижиг жишээгээр гараар шалгаад кодод буулга."
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Хязгаарыг харгалзан төрөл сонгож, жишээ болон захын тохиолдлоор туршиж үз."
+            }
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+CONTEXT:
+- You are writing C++ lessons in Mongolian (Khalkha Cyrillic) for secondary-school students (13-18). Many of them will take part in programming olympiads.
+- Files are Python modules that use the helper ../mk.py: H (heading, PLAIN TEXT ONLY, never backticks), P (paragraph), N (note), L (list), T (table), C (code block), lesson(). Inline markup `code` and **bold** works in P, N, L and T.
+- Every C++ example: C('...full program...', language="cpp"). The helper COMPILES (clang++ -std=c++17) and RUNS it when the lesson is built and stores the real output, so never write output by hand. Every C++ block must be a complete program with #include lines and int main(). Use error=True for a deliberate compile error (the lesson then shows the compiler's "error: ..." line). Programs that read input need stdin="..." AND output="..." with the full terminal transcript including what the learner typed, each answer on its own line (read ../mk.py). Shell commands use language="bash", run=False.
+- Read ../mk.py and l01_introduction.py (the model lesson by the senior developer) first. Match its structure, tone and length (25-35 blocks). Use `using namespace std;` in every example after lesson 1, as lesson 1 introduces it. Only use concepts taught in earlier lessons plus the new topic. The course outline:
+  1 Оршил (done) | 2 Гаралт ба тайлбар | 3 Хувьсагч ба өгөгдлийн төрөл | 4 Оролт | 5 Оператор | 6 Нөхцөл | 7 Давталт | 8 Массив | 9 Тэмдэгт мөр | 10 Функц | 11 Vector | 12 Бодлого бодох арга
+
+C++ TRAPS TO HANDLE CORRECTLY:
+- Mongolian Cyrillic letters are 2 bytes in UTF-8: "Сайн".length() is 8, s[0] is half a letter. In any example that indexes, measures or slices a string, use Latin text ("hello", "Bat"). Mongolian text is fine when only printed. Mention this once in the strings lesson.
+- Integer division: 7 / 2 is 3; show 7.0 / 2. % only for integers.
+- Uninitialized variables have garbage values: never print one; say to always initialize.
+- No undefined behaviour in examples (no out-of-range array access that runs; describe it in a note instead, or use .at() on vector which throws).
+- Output must be deterministic: no random numbers, no time, no addresses.
+
+STYLE:
+- Mongolian like a good Mongolian teacher wrote it: real verbs (not noun + хийх/хийгдэх), no plural after quantifiers, no strings of sentences starting with Мөн / Иймд, no chatbot phrases, no "текстэн", no calques like "орон нутгийн" for local. Dative of хаалт is "хаалтад". Keep English only for code, keywords and error messages.
+- Variable names English (snake_case or short: n, sum, total_score); printed text may be Mongolian.
+- End each lesson with H("Дүгнэлт") and a 3-item L([...]).
+- Each file defines a module-level LESSON. Do not modify existing files. Create only the files listed. No shell, no network.
+
+PYTHON STRING ESCAPING (important): the C++ code sits inside a Python string. A C++ escape like \n, \t, \" or \\ must be written with a doubled backslash in the Python source: "\\n" in C++ is '\\\\n' in Python, \" is '\\\\"'. Write C++ blocks as Python triple-quoted raw strings to avoid this: C(r'''#include <iostream>
+...''', language="cpp"). l02_output.py had this bug; do not copy its escaping style.

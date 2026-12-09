@@ -5,7 +5,7 @@ import type { Block, Inline } from '@/lib/curriculum'
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://bytecode-smoky.vercel.app').replace(/\/+$/, '')
 export const SITE_NAME = 'Bytecode'
 export const SITE_DESCRIPTION =
-  'HTML, CSS, JavaScript, Python хичээлүүдийг монгол хэлээр, үнэ төлбөргүй. Програмчлалыг эхнээс нь алхам алхмаар сур.'
+  'HTML, CSS, JavaScript, Python, C++ хичээлүүдийг монгол хэлээр, үнэ төлбөргүй. Програмчлалыг эхнээс нь алхам алхмаар сур.'
 
 export function absoluteUrl(path: string): string {
   return `${SITE_URL}${path.startsWith('/') ? path : `/${path}`}`

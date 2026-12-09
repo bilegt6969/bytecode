@@ -7,7 +7,7 @@ import { pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Хичээлүүд',
-  description: 'HTML, CSS, JavaScript, Python-ийн үнэ төлбөргүй хичээлүүд монгол хэлээр. Вэб хөгжүүлэлт болон програмчлалын үндсийг эхнээс нь сур.',
+  description: 'HTML, CSS, JavaScript, Python, C++-ийн үнэ төлбөргүй хичээлүүд монгол хэлээр. Вэб хөгжүүлэлт, програмчлалын үндэс, олимпиадын бодлогыг эхнээс нь сур.',
   path: '/courses',
 })
 

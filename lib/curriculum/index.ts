@@ -3,6 +3,7 @@ import htmlLessons from '@/content/curriculum/html.lessons.json'
 import cssLessons from '@/content/curriculum/css.lessons.json'
 import javascriptLessons from '@/content/curriculum/javascript.lessons.json'
 import pythonLessons from '@/content/curriculum/python.lessons.json'
+import cppLessons from '@/content/curriculum/cpp.lessons.json'
 import { lessonSchema, type Block, type Inline, type LessonSource } from './schema'
 
 export type { Block, Inline } from './schema'
@@ -179,8 +180,9 @@ export const courses: Course[] = [
     mark: '++',
     poster: 'grid',
     summary: 'Хурд ба систем',
-    description: 'Програм хангамж, тоглоом, системийн програмчлалд хэрэглэгддэг хурдан, хүчирхэг хэл.',
-  }),
+    description:
+      'Програм хангамж, тоглоом, системийн програмчлалд хэрэглэгддэг хурдан, хүчирхэг хэл. Хувьсагч, нөхцөл, давталт, массив, функцээс эхэлж олимпиадын бодлого бодох арга хүртэл.',
+  }, cppLessons),
   course({
     slug: 'csharp',
     name: 'C#',
@@ -202,7 +204,7 @@ export const tracks: Track[] = [
   {
     slug: 'languages',
     title: 'Програмчлалын хэлүүд',
-    description: 'Python-оос эхэлж, програмчлалын үндсийг сурна. C++, C# хэлний хичээлүүд бэлтгэгдэж байна.',
+    description: 'Python-оос эхэлж програмчлалын үндсийг сурна. Дараа нь олимпиадад хэрэглэгддэг C++ руу шилжинэ. C# хэлний хичээлүүд бэлтгэгдэж байна.',
     courses: courses.filter((c) => ['python', 'cpp', 'csharp'].includes(c.slug)),
   },
 ]

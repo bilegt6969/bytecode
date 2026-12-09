@@ -70,14 +70,14 @@ def _run_cpp(code, stdin=None):
         if c.returncode != 0:
             first = next((l for l in c.stderr.splitlines() if "error:" in l), c.stderr.strip())
             return _Result(1, "", first[first.index("error:"):] if "error:" in first else first)
-        r = subprocess.run([exe], input=stdin, capture_output=True, text=True, timeout=10)
+        r = subprocess.run([exe], input=stdin or "", capture_output=True, text=True, timeout=10)
         return _Result(r.returncode, r.stdout, r.stderr)
 
 
 def _run(code, stdin=None, language="python"):
     if language == "cpp":
         return _run_cpp(code, stdin)
-    return subprocess.run([sys.executable, "-c", code], input=stdin, capture_output=True, text=True, timeout=10)
+    return subprocess.run([sys.executable, "-c", code], input=stdin or "", capture_output=True, text=True, timeout=10)
 
 
 def C(code, language="python", stdin=None, run=True, output=None, error=False):
@@ -89,6 +89,9 @@ def C(code, language="python", stdin=None, run=True, output=None, error=False):
     run=False: show the code without running it (shell commands, infinite loops).
     """
     block = {"type": "code", "language": language, "code": code}
+    reads_input = ("cin" in code or "getline" in code) if language == "cpp" else "input(" in code
+    if language in RUNNABLE and run and not error and reads_input and stdin is None:
+        raise SystemExit(f"this example reads input: give stdin= and the transcript as output=\n{code}")
     if language in RUNNABLE and run and stdin is not None:
         r = _run(code, stdin, language)
         if r.returncode != 0 or output is None:
@@ -102,7 +105,7 @@ def C(code, language="python", stdin=None, run=True, output=None, error=False):
             expected = expected.replace(answer + "\n", "", 1)
         if expected.rstrip("\n") != r.stdout.rstrip("\n"):
             raise SystemExit(f"transcript differs from the real output:\n{code}\nreal: {r.stdout!r}\ntranscript minus answers: {expected!r}")
-        block["output"] = output
+        block["output"] = output.rstrip("\n")
         return block
     if language in RUNNABLE and run:
         r = _run(code, language=language)

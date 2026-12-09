@@ -3,6 +3,7 @@ import htmlLessons from '@/content/curriculum/html.lessons.json'
 import cssLessons from '@/content/curriculum/css.lessons.json'
 import javascriptLessons from '@/content/curriculum/javascript.lessons.json'
 import pythonLessons from '@/content/curriculum/python.lessons.json'
+import cppLessons from '@/content/curriculum/cpp.lessons.json'
 import { lessonSchema } from '@/lib/curriculum/schema'
 import {
   allLessons,
@@ -15,7 +16,7 @@ import {
   stats,
 } from '@/lib/curriculum'
 
-const sources = { html: htmlLessons, css: cssLessons, javascript: javascriptLessons, python: pythonLessons }
+const sources = { html: htmlLessons, css: cssLessons, javascript: javascriptLessons, python: pythonLessons, cpp: cppLessons }
 
 describe('content files', () => {
   for (const [name, lessons] of Object.entries(sources)) {
@@ -24,8 +25,8 @@ describe('content files', () => {
     })
   }
 
-  it('has 72 lessons with unique slugs per course', () => {
-    expect(allLessons).toHaveLength(72)
+  it('has 84 lessons with unique slugs per course', () => {
+    expect(allLessons).toHaveLength(84)
     for (const c of courses) {
       const slugs = c.lessons.map((l) => l.slug)
       expect(new Set(slugs).size).toBe(slugs.length)
@@ -45,7 +46,7 @@ describe('legacy URLs', () => {
   })
 
   it('new courses have no legacy path', () => {
-    for (const l of allLessons.filter((x) => x.course === 'python')) expect(l.legacyPath).toBeUndefined()
+    for (const l of allLessons.filter((x) => ['python', 'cpp'].includes(x.course))) expect(l.legacyPath).toBeUndefined()
   })
 })
 
@@ -79,7 +80,7 @@ describe('navigation', () => {
 
   it('reports counts derived from content, not hard-coded', () => {
     expect(stats.lessons).toBe(allLessons.length)
-    expect(stats.availableCourses).toBe(4)
+    expect(stats.availableCourses).toBe(5)
   })
 })
 
