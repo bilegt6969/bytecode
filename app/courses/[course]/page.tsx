@@ -1,8 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { Poster } from '@/components/brand/Poster'
-import { Sticker } from '@/components/brand/Sticker'
+import { CourseIcon } from '@/components/brand/CourseIcon'
 import { DocsSidebar, MobileCourseNav } from '@/components/docs/CourseNav'
 import { courses, getCourse, lessonHref } from '@/lib/curriculum'
 import { formatMinutes } from '@/lib/format'
@@ -36,49 +35,44 @@ export default async function CoursePage({ params }: Props) {
       <div className="min-w-0 pb-8">
         {ready && <MobileCourseNav course={course} label={`${course.name}: ${course.lessons.length} хичээл`} />}
 
-        <header className="pt-8 sm:pt-12">
-          <div className="relative">
-            <Poster course={course} className="aspect-[16/6] rounded-frame" />
-            <Sticker color={course.color} tilt={-5} className="absolute -bottom-4 left-6 text-[1.1rem]">
-              {course.mark}
-            </Sticker>
-          </div>
-          <h1 className="mt-12 text-display">{course.name}</h1>
-          <p className="mt-5 max-w-2xl text-body-lg text-graphite">{course.description}</p>
+        <header className="pt-10 sm:pt-16">
+          <CourseIcon course={course} size="lg" />
+          <h1 className="mt-6 text-display">{course.name}</h1>
+          <p className="mt-5 max-w-2xl text-lead text-muted">{course.description}</p>
 
           {ready ? (
             <>
               <dl className="mt-8 flex flex-wrap gap-x-10 gap-y-4">
                 <div>
-                  <dt className="text-[0.85rem] text-graphite">Хичээл</dt>
-                  <dd className="text-h3">{course.lessons.length}</dd>
+                  <dt className="text-small text-faint">Хичээл</dt>
+                  <dd className="mt-0.5 text-h2">{course.lessons.length}</dd>
                 </div>
                 <div>
-                  <dt className="text-[0.85rem] text-graphite">Жишээ</dt>
-                  <dd className="text-h3">{course.lessons.reduce((s, l) => s + l.examples, 0)}</dd>
+                  <dt className="text-small text-faint">Жишээ</dt>
+                  <dd className="mt-0.5 text-h2">{course.lessons.reduce((s, l) => s + l.examples, 0)}</dd>
                 </div>
                 <div>
-                  <dt className="text-[0.85rem] text-graphite">Унших хугацаа</dt>
-                  <dd className="text-h3">≈ {formatMinutes(course.minutes)}</dd>
+                  <dt className="text-small text-faint">Унших хугацаа</dt>
+                  <dd className="mt-0.5 text-h2">≈ {formatMinutes(course.minutes)}</dd>
                 </div>
               </dl>
               <Link
                 href={lessonHref(course.lessons[0])}
-                className="mt-9 inline-flex rounded-full bg-ink px-6 py-3.5 font-medium text-paper transition-transform active:scale-[0.98]"
+                className="mt-9 inline-flex rounded-full bg-fg px-6 py-3.5 font-medium text-fg press"
               >
                 Эхний хичээлээс эхлэх
               </Link>
             </>
           ) : (
-            <div className="mt-10 max-w-xl rounded-card border border-line bg-white p-6">
+            <div className="mt-10 max-w-xl rounded-card border border-edge bg-surface p-6">
               <h2 className="text-h3">Энэ хичээл бэлтгэгдэж байна</h2>
-              <p className="mt-2 text-graphite">
+              <p className="mt-2 text-muted">
                 {course.name}-ийн хичээлүүдийг монгол хэлээр бичиж байна. Тэр хооронд бэлэн байгаа хичээлүүдээс эхлээрэй.
               </p>
               <ul className="mt-5 flex flex-wrap gap-2">
                 {available.map((c) => (
                   <li key={c.slug}>
-                    <Link href={`/courses/${c.slug}`} className="inline-flex rounded-full border border-line px-4 py-2 text-[0.95rem] hover:border-ink/30">
+                    <Link href={`/courses/${c.slug}`} className="inline-flex rounded-full border border-hairline px-4 py-2 text-[0.95rem] hover:border-faint">
                       {c.name}
                     </Link>
                   </li>
@@ -93,20 +87,20 @@ export default async function CoursePage({ params }: Props) {
             <h2 id="contents-title" className="text-h2">
               Агуулга
             </h2>
-            <ol className="mt-6 border-t border-line">
+            <ol className="mt-6 overflow-hidden rounded-panel border border-edge bg-surface">
               {course.lessons.map((lesson) => (
-                <li key={lesson.slug} className="border-b border-line">
-                  <Link href={lessonHref(lesson)} className="group grid grid-cols-[2.5rem_1fr_auto] items-baseline gap-3 py-4">
-                    <span className="font-mono text-[0.85rem] text-graphite">{String(lesson.number).padStart(2, '0')}</span>
+                <li key={lesson.slug} className="border-b border-hairline last:border-0">
+                  <Link href={lessonHref(lesson)} className="grid grid-cols-[2.5rem_1fr_auto] items-baseline gap-3 px-5 py-4 transition-colors duration-150 hover:bg-raised">
+                    <span className="font-mono text-[0.8rem] text-faint">{String(lesson.number).padStart(2, '0')}</span>
                     <span>
-                      <span className="font-medium group-hover:underline group-hover:underline-offset-4">{lesson.title}</span>
+                      <span className="font-medium">{lesson.title}</span>
                       {lesson.term && (
-                        <span lang="en" className="ml-2.5 font-mono text-[0.85rem] text-graphite">
+                        <span lang="en" className="ml-2.5 font-mono text-[0.85rem] text-muted">
                           {lesson.term}
                         </span>
                       )}
                     </span>
-                    <span className="text-[0.85rem] text-graphite">≈ {lesson.minutes} мин</span>
+                    <span className="text-small text-faint">≈ {lesson.minutes} мин</span>
                   </Link>
                 </li>
               ))}

@@ -1,9 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { Poster } from '@/components/brand/Poster'
+import { CourseIcon } from '@/components/brand/CourseIcon'
 import { stats, tracks } from '@/lib/curriculum'
 import { formatMinutes } from '@/lib/format'
-import { pathClasses } from '@/lib/path-colors'
 
 export const metadata: Metadata = {
   title: 'Хичээлүүд',
@@ -12,44 +11,47 @@ export const metadata: Metadata = {
 
 export default function CoursesPage() {
   return (
-    <div className="mx-auto max-w-page px-4 pb-8 pt-16 sm:px-6 sm:pt-24">
-      <header className="max-w-3xl">
-        <h1 className="text-display">Хичээлүүд</h1>
-        <p className="mt-5 max-w-xl text-body-lg text-graphite">
-          {stats.lessons} хичээл, {stats.examples} ажиллуулж болох жишээ. Бүгд монгол хэлээр, үнэ төлбөргүй, бүртгэлгүйгээр.
+    <div className="mx-auto max-w-[56rem] px-4 pb-16 pt-20 sm:px-6 sm:pt-28">
+      <header className="text-center">
+        <h1 className="text-display">
+          Хичээлүүд.
+          <span className="block text-faint">Монгол хэлээр.</span>
+        </h1>
+        <p className="mx-auto mt-6 max-w-xl text-lead text-muted">
+          {stats.lessons} хичээл, {stats.examples} ажиллуулж болох жишээ. Үнэ төлбөргүй, бүртгэлгүй.
         </p>
       </header>
 
       {tracks.map((track) => (
         <section key={track.slug} aria-labelledby={`track-${track.slug}`} className="mt-20">
-          <div className="flex flex-col gap-2 border-b border-line pb-5 sm:flex-row sm:items-baseline sm:justify-between">
+          <div className="flex flex-col gap-1 pb-4 sm:flex-row sm:items-baseline sm:justify-between">
             <h2 id={`track-${track.slug}`} className="text-h2">
               {track.title}
             </h2>
-            <p className="max-w-md text-graphite">{track.description}</p>
+            <p className="text-small text-faint">{track.description}</p>
           </div>
-          <ul>
+          <ul className="overflow-hidden rounded-panel border border-edge bg-surface">
             {track.courses.map((course) => (
-              <li key={course.slug} className="border-b border-line">
-                <Link href={`/courses/${course.slug}`} className="group grid items-center gap-5 py-6 sm:grid-cols-[9rem_1fr_auto]">
-                  <Poster course={course} className="hidden aspect-[16/10] rounded-[10px] sm:block" />
-                  <div>
-                    <h3 className="flex items-center gap-2.5 text-h3">
-                      <span className={`h-2.5 w-2.5 rounded-full ${pathClasses[course.color].dot}`} aria-hidden="true" />
-                      {course.name}
-                    </h3>
-                    <p className="mt-2 max-w-2xl text-graphite">{course.description}</p>
-                  </div>
-                  <p className="text-[0.95rem] sm:text-right">
+              <li key={course.slug} className="border-b border-hairline last:border-0">
+                <Link
+                  href={`/courses/${course.slug}`}
+                  className="grid grid-cols-[auto_1fr] items-center gap-x-4 gap-y-1 p-5 transition-colors duration-150 hover:bg-raised sm:grid-cols-[auto_1fr_auto]"
+                >
+                  <CourseIcon course={course} size="lg" />
+                  <span>
+                    <span className="block text-h3">{course.name}</span>
+                    <span className="mt-0.5 block text-small text-muted">{course.summary}</span>
+                  </span>
+                  <span className="col-start-2 text-small text-faint sm:col-start-auto sm:text-right">
                     {course.lessons.length ? (
                       <>
-                        <span className="block font-medium">{course.lessons.length} хичээл</span>
-                        <span className="text-graphite">≈ {formatMinutes(course.minutes)}</span>
+                        {course.lessons.length} хичээл
+                        <span className="block">≈ {formatMinutes(course.minutes)}</span>
                       </>
                     ) : (
-                      <span className="text-graphite">Тун удахгүй</span>
+                      'Тун удахгүй'
                     )}
-                  </p>
+                  </span>
                 </Link>
               </li>
             ))}

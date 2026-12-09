@@ -44,14 +44,14 @@ export function ContactForm() {
     }
   }
 
-  const field = 'mt-2 block w-full rounded-field border border-line bg-white px-4 py-3 text-[1rem] outline-none transition-colors focus:border-ink'
+  const field = 'mt-2 block w-full rounded-field border border-edge bg-surface px-4 py-3 text-[1rem] outline-none transition-colors focus:border-muted'
 
   if (status.kind === 'sent') {
     return (
-      <div role="status" className="rounded-card border border-leaf bg-leaf-tint p-6">
+      <div role="status" className="rounded-card border border-leaf bg-leaf-wash p-6">
         <h2 className="text-h3">Зурвас илгээгдлээ</h2>
-        <p className="mt-2 text-graphite">Баярлалаа. Бид таны имэйл рүү хариу бичнэ.</p>
-        <button type="button" onClick={() => setStatus({ kind: 'idle' })} className="mt-5 rounded-full border border-ink px-5 py-2.5 font-medium">
+        <p className="mt-2 text-muted">Баярлалаа. Бид таны имэйл рүү хариу бичнэ.</p>
+        <button type="button" onClick={() => setStatus({ kind: 'idle' })} className="mt-5 rounded-full border border-edge px-5 py-2.5 font-medium">
           Өөр зурвас бичих
         </button>
       </div>
@@ -64,25 +64,25 @@ export function ContactForm() {
         <label htmlFor="fullname" className="font-medium">Нэр</label>
         <input id="fullname" name="fullname" autoComplete="name" value={fullname} onChange={(e) => setFullname(e.target.value)}
           aria-invalid={!!errors.fullname} aria-describedby={errors.fullname ? 'fullname-error' : undefined} className={field} />
-        {errors.fullname && <p id="fullname-error" className="mt-2 text-[0.92rem] text-coral-deep">{errors.fullname}</p>}
+        {errors.fullname && <p id="fullname-error" className="mt-2 text-[0.92rem] text-coral-soft">{errors.fullname}</p>}
       </div>
       <div>
         <label htmlFor="email" className="font-medium">Имэйл</label>
         <input id="email" name="email" type="email" autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)}
           aria-invalid={!!errors.email} aria-describedby={errors.email ? 'email-error' : undefined} className={field} />
-        {errors.email && <p id="email-error" className="mt-2 text-[0.92rem] text-coral-deep">{errors.email}</p>}
+        {errors.email && <p id="email-error" className="mt-2 text-[0.92rem] text-coral-soft">{errors.email}</p>}
       </div>
       <div>
         <label htmlFor="message" className="font-medium">Зурвас</label>
         <textarea id="message" name="message" rows={6} value={message} onChange={(e) => setMessage(e.target.value)}
           aria-invalid={!!errors.message} aria-describedby={errors.message ? 'message-error' : undefined} className={`${field} resize-y`} />
-        {errors.message && <p id="message-error" className="mt-2 text-[0.92rem] text-coral-deep">{errors.message}</p>}
+        {errors.message && <p id="message-error" className="mt-2 text-[0.92rem] text-coral-soft">{errors.message}</p>}
       </div>
       {status.kind === 'error' && (
-        <p role="alert" className="rounded-field border border-coral bg-coral-tint px-4 py-3 text-[0.95rem]">{status.message}</p>
+        <p role="alert" className="rounded-field border border-coral bg-coral-wash px-4 py-3 text-[0.95rem]">{status.message}</p>
       )}
       <button type="submit" disabled={status.kind === 'sending'}
-        className="rounded-full bg-ink px-6 py-3.5 font-medium text-paper transition-opacity disabled:opacity-60">
+        className="rounded-full bg-fg px-6 py-3.5 font-medium text-fg transition-opacity disabled:opacity-60">
         {status.kind === 'sending' ? 'Илгээж байна…' : 'Зурвас илгээх'}
       </button>
     </form>

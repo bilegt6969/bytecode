@@ -24,14 +24,14 @@ export function TableOfContents({ headings }: { headings: Heading[] }) {
 
   return (
     <nav aria-label="Энэ хуудсанд" className="text-[0.88rem]">
-      <p className="font-medium text-ink">Энэ хуудсанд</p>
+      <p className="font-medium text-fg">Энэ хуудсанд</p>
       <ul className="mt-3 space-y-2">
         {headings.map((h) => (
           <li key={h.id}>
             <a
               href={`#${h.id}`}
               aria-current={active === h.id ? 'location' : undefined}
-              className={`block leading-snug transition-colors ${active === h.id ? 'text-ink' : 'text-graphite hover:text-ink'}`}
+              className={`block leading-snug transition-colors ${active === h.id ? 'text-fg' : 'text-muted hover:text-fg'}`}
             >
               {h.text}
             </a>

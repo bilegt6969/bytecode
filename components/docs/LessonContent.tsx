@@ -26,7 +26,7 @@ function Inlines({ content }: { content: Inline[] }) {
             return <strong key={i} className="font-semibold">{inline.text}</strong>
           case 'code':
             return (
-              <code key={i} className="mx-[0.1em] rounded-md [overflow-wrap:anywhere] bg-line/70 px-1.5 py-[0.1em] font-mono text-[0.86em] text-ink">
+              <code key={i} className="mx-[0.1em] rounded-md [overflow-wrap:anywhere] bg-surface/[0.08] px-1.5 py-[0.1em] font-mono text-[0.86em] text-fg">
                 {inline.text}
               </code>
             )
@@ -38,7 +38,7 @@ function Inlines({ content }: { content: Inline[] }) {
                 key={i}
                 href={href}
                 {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                className="font-medium underline decoration-line decoration-2 underline-offset-4 hover:decoration-ink"
+                className="font-medium underline decoration-edge decoration-2 underline-offset-4 hover:decoration-fg"
               >
                 {inline.text || href}
               </a>
@@ -61,23 +61,23 @@ export function LessonContent({ blocks, color }: { blocks: Block[]; color: PathC
     if (block.type === 'embed') exampleNumbers.set(index, exampleNumbers.size + 1)
   })
   return (
-    <div className="text-body-lg text-ink/90">
+    <div className="text-body text-fg/90">
       {blocks.map((block, index) => {
         switch (block.type) {
           case 'heading': {
             if (isExampleLabel(block.text)) {
               return (
-                <p key={index} className="mt-8 flex items-center gap-2 font-mono text-[0.85rem] text-graphite">
-                  <span className={`h-1.5 w-1.5 rounded-full ${pathClasses[color].dot}`} aria-hidden="true" />
+                <p key={index} className="mt-8 flex items-center gap-2 font-mono text-[0.85rem] text-muted">
+                  <span className={`h-1.5 w-1.5 rounded-full ${pathClasses[color].fill}`} aria-hidden="true" />
                   {block.text.replace(/[:.]\s*$/, '')}
                 </p>
               )
             }
             const id = ids.get(index)
             return (
-              <h2 key={index} id={id} className="group mt-14 scroll-mt-24 text-h2 text-ink first:mt-0">
+              <h2 key={index} id={id} className="group mt-14 scroll-mt-24 text-h2 text-fg first:mt-0">
                 {block.text}
-                <a href={`#${id}`} className="ml-2 text-graphite opacity-0 transition-opacity focus:opacity-100 group-hover:opacity-100" aria-label={`«${block.text}» хэсгийн холбоос`}>
+                <a href={`#${id}`} className="ml-2 text-muted opacity-0 transition-opacity focus:opacity-100 group-hover:opacity-100" aria-label={`«${block.text}» хэсгийн холбоос`}>
                   #
                 </a>
               </h2>
@@ -91,8 +91,8 @@ export function LessonContent({ blocks, color }: { blocks: Block[]; color: PathC
             )
           case 'note':
             return (
-              <aside key={index} className={`mt-6 rounded-card border-l-4 ${pathClasses[color].border} ${pathClasses[color].tint} px-5 py-4`}>
-                <p className="font-mono text-[0.8rem] text-graphite">Тэмдэглэл</p>
+              <aside key={index} className={`mt-6 rounded-card border-l-4 ${pathClasses[color].border} ${pathClasses[color].wash} px-5 py-4`}>
+                <p className="font-mono text-[0.8rem] text-muted">Тэмдэглэл</p>
                 <p className="mt-1">
                   <Inlines content={block.content} />
                 </p>
@@ -101,7 +101,7 @@ export function LessonContent({ blocks, color }: { blocks: Block[]; color: PathC
           case 'list': {
             const List = block.ordered ? 'ol' : 'ul'
             return (
-              <List key={index} className={`mt-5 space-y-2 pl-6 ${block.ordered ? 'list-decimal' : 'list-disc'} marker:text-graphite`}>
+              <List key={index} className={`mt-5 space-y-2 pl-6 ${block.ordered ? 'list-decimal' : 'list-disc'} marker:text-faint`}>
                 {block.items.map((item, i) => (
                   <li key={i} className="pl-1">
                     <Inlines content={item} />
@@ -126,19 +126,19 @@ export function LessonContent({ blocks, color }: { blocks: Block[]; color: PathC
                   height={block.height}
                   loading="lazy"
                   decoding="async"
-                  className="h-auto max-w-full rounded-card border border-line bg-white"
+                  className="h-auto max-w-full rounded-card border border-edge bg-surface"
                 />
               </figure>
             )
           case 'table':
             return (
-              <div key={index} className="my-6 overflow-x-auto rounded-card border border-line bg-white">
+              <div key={index} className="my-6 overflow-x-auto rounded-card border border-edge bg-surface">
                 <table className="w-full border-collapse text-left text-[0.95rem]">
                   {block.head.length > 0 && (
-                    <thead className="bg-paper">
+                    <thead className="bg-canvas">
                       <tr>
                         {block.head.map((cell, i) => (
-                          <th key={i} scope="col" className="border-b border-line px-4 py-3 font-semibold">
+                          <th key={i} scope="col" className="border-b border-hairline px-4 py-3 font-semibold">
                             <Inlines content={cell} />
                           </th>
                         ))}
@@ -147,7 +147,7 @@ export function LessonContent({ blocks, color }: { blocks: Block[]; color: PathC
                   )}
                   <tbody>
                     {block.rows.map((row, r) => (
-                      <tr key={r} className="border-b border-line last:border-0">
+                      <tr key={r} className="border-b border-hairline last:border-0">
                         {row.map((cell, c) => (
                           <td key={c} className="px-4 py-3 align-top">
                             <Inlines content={cell} />

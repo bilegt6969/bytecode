@@ -17,10 +17,10 @@ export function CourseNav({ course, currentSlug }: { course: Course; currentSlug
                 href={`/courses/${c.slug}`}
                 aria-current={active ? 'true' : undefined}
                 className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[0.85rem] transition-colors ${
-                  active ? 'border-ink bg-ink text-paper' : 'border-line bg-white text-graphite hover:text-ink'
+                  active ? 'border-fg bg-fg text-canvas' : 'border-edge bg-surface text-muted hover:text-fg'
                 }`}
               >
-                <span className={`h-1.5 w-1.5 rounded-full ${pathClasses[c.color].dot}`} aria-hidden="true" />
+                <span className={`h-1.5 w-1.5 rounded-full ${pathClasses[c.color].fill}`} aria-hidden="true" />
                 {c.name}
               </Link>
             </li>
@@ -31,12 +31,12 @@ export function CourseNav({ course, currentSlug }: { course: Course; currentSlug
       <Link
         href={`/courses/${course.slug}`}
         aria-current={!currentSlug ? 'page' : undefined}
-        className={`mt-6 block text-[0.95rem] font-semibold ${!currentSlug ? 'text-ink' : 'text-ink/80 hover:text-ink'}`}
+        className={`mt-6 block text-[0.95rem] font-semibold ${!currentSlug ? 'text-fg' : 'text-fg/80 hover:text-fg'}`}
       >
         {course.name}: тойм
       </Link>
 
-      <ol className="mt-3 space-y-0.5 border-l border-line">
+      <ol className="mt-3 space-y-0.5 border-l border-hairline">
         {course.lessons.map((lesson) => {
           const active = lesson.slug === currentSlug
           return (
@@ -46,11 +46,11 @@ export function CourseNav({ course, currentSlug }: { course: Course; currentSlug
                 aria-current={active ? 'page' : undefined}
                 className={`-ml-px flex gap-3 border-l-2 py-1.5 pl-4 pr-2 text-[0.92rem] leading-snug transition-colors ${
                   active
-                    ? `${pathClasses[course.color].border} font-medium text-ink`
-                    : 'border-transparent text-graphite hover:border-line hover:text-ink'
+                    ? `${pathClasses[course.color].border} font-medium text-fg`
+                    : 'border-transparent text-muted hover:border-edge hover:text-fg'
                 }`}
               >
-                <span className="w-5 shrink-0 font-mono text-[0.78rem] leading-[1.6] text-graphite/80">{lesson.number}</span>
+                <span className="w-5 shrink-0 font-mono text-[0.78rem] leading-[1.6] text-faint">{lesson.number}</span>
                 <span>{lesson.title}</span>
               </Link>
             </li>
@@ -74,10 +74,10 @@ export function DocsSidebar({ course, currentSlug }: { course: Course; currentSl
 /** Mobile: native <details>, works without JavaScript. */
 export function MobileCourseNav({ course, currentSlug, label }: { course: Course; currentSlug?: string; label: string }) {
   return (
-    <details className="group sticky top-16 z-30 -mx-4 border-b border-line bg-paper/95 backdrop-blur-md sm:-mx-6 lg:hidden">
+    <details className="group sticky top-16 z-30 -mx-4 border-b border-hairline bg-canvas/85 backdrop-blur-md sm:-mx-6 lg:hidden">
       <summary className="flex cursor-pointer list-none items-center justify-between px-4 py-3 text-[0.95rem] sm:px-6 [&::-webkit-details-marker]:hidden">
         <span className="flex items-center gap-2">
-          <span className={`h-2 w-2 rounded-full ${pathClasses[course.color].dot}`} aria-hidden="true" />
+          <span className={`h-2 w-2 rounded-full ${pathClasses[course.color].fill}`} aria-hidden="true" />
           {label}
         </span>
         <svg viewBox="0 0 20 20" className="h-4 w-4 transition-transform group-open:rotate-180" aria-hidden="true">

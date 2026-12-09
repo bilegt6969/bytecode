@@ -45,23 +45,23 @@ export default async function LessonPage({ params }: Props) {
         />
 
         <div className="mx-auto max-w-[44rem] pt-8 sm:pt-12">
-          <nav aria-label="Байршил" className="text-[0.9rem] text-graphite">
+          <nav aria-label="Байршил" className="text-[0.9rem] text-muted">
             <ol className="flex flex-wrap items-center gap-1.5">
               <li>
-                <Link href="/courses" className="hover:text-ink">Хичээлүүд</Link>
+                <Link href="/courses" className="hover:text-fg">Хичээлүүд</Link>
               </li>
               <li aria-hidden="true">/</li>
               <li>
-                <Link href={`/courses/${course.slug}`} className="hover:text-ink">{course.name}</Link>
+                <Link href={`/courses/${course.slug}`} className="hover:text-fg">{course.name}</Link>
               </li>
             </ol>
           </nav>
 
           <header className="mt-6">
-            <h1 className="text-h1">{lesson.title}</h1>
-            <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.92rem] text-graphite">
+            <h1 className="text-title">{lesson.title}</h1>
+            <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.92rem] text-muted">
               {lesson.term && (
-                <span lang="en" className={`rounded-full px-2.5 py-0.5 font-mono text-[0.85rem] ${colors.tint} ${colors.text}`}>
+                <span lang="en" className={`rounded-full px-2.5 py-0.5 font-mono text-[0.85rem] ${colors.wash} ${colors.text}`}>
                   {lesson.term}
                 </span>
               )}

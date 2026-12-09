@@ -2,21 +2,21 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Bytecode Ultra base layer. Tokens live in tailwind.config.ts. */
+/* Tokens live in tailwind.config.ts. */
 @layer base {
   :root {
-    color-scheme: light;
+    color-scheme: dark;
     --header-h: 4rem;
   }
 
   html {
     -webkit-text-size-adjust: 100%;
     scroll-padding-top: calc(var(--header-h) + 1.5rem);
+    -webkit-tap-highlight-color: transparent;
   }
 
   body {
-    @apply bg-paper font-sans text-ink antialiased;
-    text-rendering: optimizeLegibility;
+    @apply bg-canvas font-sans text-fg antialiased;
   }
 
   h1, h2, h3, h4 {
@@ -27,35 +27,54 @@
     text-wrap: pretty;
   }
 
+  /* Beginners must see the characters they type: no => / != ligatures in code. */
+  code, pre, kbd, samp, textarea, .font-mono {
+    font-variant-ligatures: none;
+  }
+
   ::selection {
-    @apply bg-violet-tint text-ink;
+    background: rgba(139, 92, 246, 0.45);
+    color: #fff;
   }
 
   :focus-visible {
-    outline: 2px solid theme('colors.ink');
-    outline-offset: 2px;
+    outline: 2px solid theme('colors.fg');
+    outline-offset: 3px;
     border-radius: 6px;
-  }
-
-  .on-night :focus-visible {
-    outline-color: theme('colors.paper');
   }
 }
 
 @layer components {
-  /* Film grain used on night bands and course posters. */
-  .grain::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    opacity: 0.18;
-    mix-blend-mode: overlay;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* Dotted canvas behind product diagrams. Fades out at the edges. */
+  .dot-grid {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+    background-size: 14px 14px;
+    -webkit-mask-image: radial-gradient(ellipse 70% 65% at 50% 50%, #000 45%, transparent 100%);
+    mask-image: radial-gradient(ellipse 70% 65% at 50% 50%, #000 45%, transparent 100%);
+  }
+
+  /* Pressable: instant feedback on press, quick release. */
+  .press {
+    transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 200ms ease, color 200ms ease,
+      border-color 200ms ease;
+  }
+  .press:active {
+    transform: scale(0.97);
+  }
+
+  .btn-primary {
+    @apply press inline-flex h-11 items-center justify-center rounded-full bg-fg px-5 text-[0.9375rem] font-medium tracking-[-0.01em] text-canvas hover:bg-white;
+  }
+  .btn-ghost {
+    @apply press inline-flex h-11 items-center justify-center rounded-full border border-edge px-5 text-[0.9375rem] font-medium tracking-[-0.01em] text-fg hover:border-faint;
+  }
+
+  .eyebrow-number {
+    @apply font-mono text-[1.125rem] tracking-[0.06em] text-fg;
   }
 
   .skip-link {
-    @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-3 focus:z-[100] focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-paper;
+    @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-3 focus:z-[100] focus:rounded-full focus:bg-fg focus:px-4 focus:py-2 focus:text-canvas;
   }
 }
 
@@ -66,5 +85,8 @@
     animation-iteration-count: 1 !important;
     transition-duration: 1ms !important;
     scroll-behavior: auto !important;
+  }
+  .press:active {
+    transform: none;
   }
 }
