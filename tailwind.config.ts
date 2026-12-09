@@ -6,6 +6,7 @@ const config = {
     './pages/**/*.{ts,tsx}',
     './components/**/*.{ts,tsx}',
     './app/**/*.{ts,tsx}',
+    './data/**/*.json',
     './src/**/*.{ts,tsx}',
 	],
   prefix: "",

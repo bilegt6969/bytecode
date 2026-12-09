@@ -1,5 +1,5 @@
 import React from 'react';
-import { a11yDark, CopyBlock, dracula, monokai } from 'react-code-blocks';
+import { a11yDark, CopyBlock, dracula, monokai } from '@/components/CodeBlock';
 
 
 function data() {

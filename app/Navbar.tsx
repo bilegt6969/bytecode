@@ -1,5 +1,6 @@
 'use client'
 import React from 'react';
+import Link from 'next/link';
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
@@ -83,12 +84,12 @@ const Navbar = () => {
                     >
                       <Popover.Panel className="absolute z-10 w-48 p-2 mt-2 bg-white rounded-md shadow-lg outline outline-black ring-offset-1 outline-1">
                         <div className="flex flex-col space-y-2">
-                          <a
+                          <Link
                             href="/cources/html/html-introduction"
                             className="block px-4 py-2 text-sm text-gray-700 font-medium hover:bg-yellow-500 rounded-md"
                           >
                             Html
-                          </a>
+                          </Link>
                           <a
                             href="/cources/css/css-syntax"
                             className="block px-4 py-2 text-sm text-gray-700 font-medium hover:bg-yellow-500 rounded-md"
@@ -191,12 +192,12 @@ const Navbar = () => {
             </div>
             {isSubmenuOpen && (
               <div className="pl-6">
-                <a
+                <Link
                   href="/cources/html/html-introduction"
                   className="block px-4 py-2 text-2xl text-white font-medium hover:bg-yellow-500 rounded-md"
                 >
                   Html
-                </a>
+                </Link>
                 <a
                   href="/cources/css/css-syntax"
                   className="block px-4 py-2 text-2xl text-white font-medium hover:bg-yellow-500 rounded-md"

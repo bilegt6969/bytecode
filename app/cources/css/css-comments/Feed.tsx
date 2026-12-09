@@ -1,5 +1,5 @@
 import React from 'react';
-import {  CopyBlock, dracula} from 'react-code-blocks';
+import { CopyBlock, dracula } from '@/components/CodeBlock';
 
 
 function Feed() {
